@@ -6,7 +6,7 @@ Juego del 8-puzzle en C++ con raylib, desarrollado como proyecto para las materi
 
     Diego Alejandro Rodriguez Garcia
     Caroll Alexa Virgen Rivera 
-    Alexa Dileny
+    Alexa Dileny González Nieto
 
 Requisitos
 Lo que debe estar instalado antes de compilar:
