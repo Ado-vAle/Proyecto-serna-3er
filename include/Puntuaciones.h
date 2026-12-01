@@ -1,50 +1,64 @@
-#pragma once
+#pragma once // Evita inclusiones múltiples de este encabezado en la misma unidad de traducción
 #include <string>
 
-// Datos de un jugador: alias, puntos acumulados y fecha de su última partida
+// Registro individual de un jugador dentro del ranking/historial
 struct Puntuacion
 {
-    std::string alias;
-    int puntos;
-    std::string fecha;
-};
+    std::string alias; // Nombre o alias del jugador
+    int puntos;        // Puntos acumulados del jugador
+    std::string fecha; // Fecha de la última partida registrada 
 
-// Elemento de la lista enlazada propia que guarda las puntuaciones
+// Nodo de una lista enlazada simple implementada manualmente (sin std::list/std::vector)
 struct Nodo
 {
-    Puntuacion dato;
-    Nodo *siguiente;
+    Puntuacion dato; // Información de puntuación almacenada en este nodo
+    Nodo *siguiente; // Puntero al siguiente nodo en la secuencia (nullptr si es el último)
 };
 
-// Guarda las puntuaciones en una lista enlazada y las sincroniza con un archivo de texto
+/**
+ * Administra un historial/ranking de puntuaciones mediante una lista enlazada simple
+ * y permite cargarlo o guardarlo en disco como archivo de texto plano.
+ * Aplica RAII: reserva/libera nodos dinámicos en constructor y destructor, y deshabilita
+ * la copia para evitar dobles liberaciones o punteros colgantes.
+ */
 class RegistroPuntuaciones
 {
 public:
+    // Inicializa la lista vacía 
     RegistroPuntuaciones();
+
+    // Libera todos los nodos de la lista enlazada para evitar fugas de memoria
     ~RegistroPuntuaciones();
 
-    // La lista posee su memoria, así que no se puede copiar
+    // Constructor de copia eliminado: impide copiar la lista y compartir punteros crudos
     RegistroPuntuaciones(const RegistroPuntuaciones &) = delete;
+
+    // Operador de asignación por copia eliminado por la misma regla de propiedad única
     RegistroPuntuaciones &operator=(const RegistroPuntuaciones &) = delete;
 
-    // Carga las puntuaciones desde el archivo. Si no existe, la lista queda vacía
+    // Lee registros desde `ruta`; si el archivo no existe o no puede abrirse,
+    // deja la lista vacía y devuelve false (o true si carga correctamente según implementación)
     bool Cargar(const std::string &ruta);
 
-    // Escribe todas las puntuaciones en el archivo, una por línea
+    // Serializa todos los nodos de la lista en ruta, un registro por línea
+    // Es const porque guardar no modifica la lista en memoria
     bool Guardar(const std::string &ruta) const;
 
-    // Suma los puntos si el alias ya existe; si no, agrega un jugador nuevo al final
+    // Si alias ya existe en la lista, acumula `puntos` y actualiza `fecha`;
+    // si no existe, crea un nuevo Nodo al final con esos datos
     void Registrar(const std::string &alias, int puntos, const std::string &fecha);
 
-    // Ordena la lista de mayor a menor puntuación
+    // Reordena los nodos o sus datos en orden descendente por `puntos` (mayor a menor)
     void Ordenar();
 
-    // Primer elemento de la lista (nullptr si está vacía)
+    // Expone puntero constante al primer nodo para recorrer la lista desde fuera
+    // sin permitir modificar los enlaces ni los nodos directamente
     const Nodo *Primero() const;
 
-    // Fecha de hoy con formato AAAA-MM-DD
+    
     static std::string FechaActual();
 
 private:
-    Nodo *primero;
+    Nodo *primero; // Cabeza de la lista enlazada simple (`nullptr` cuando está vacía)
+};
 };

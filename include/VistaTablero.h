@@ -1,43 +1,56 @@
-#pragma once
-#include "Tablero.h"
+#pragma once // Evita inclusiones múltiples de este encabezado en la misma unidad de traducción
+#include "Tablero.h" // Provee el estado del tablero y las operaciones válidas de movimiento
 
-// Dibuja el tablero en la ventana y convierte los clics en movimientos
+/**
+ * Controlador de vista e interacción para el modo de juego manual del 8-puzzle.
+ * Dibuja el tablero, traduce los clics del jugador en movimientos legales, lleva el
+ * conteo de pasos y calcula la puntuación final al resolver el puzzle.
+ */
 class VistaTablero
 {
 public:
-    // Recibe el tablero que va a mostrar; no lo copia
+    // Enlaza la vista al Tablero de la partida mediante referencia
+    // para que los movimientos se reflejen directamente sobre el estado compartido.
+    // explicit evita conversiones implícitas accidentales desde un Tablero.
     explicit VistaTablero(Tablero &tableroJuego);
 
-    // Mezcla el tablero y reinicia el contador de movimientos
+    // Prepara una nueva partida: mezcla el tablero, reinicia movimientos a 0
+    // y limpia las banderas de salida/confirmación .
     void IniciarPartida();
 
-    // Procesa el clic del mouse, ESC y ENTER del frame actual
+    // Procesa la entrada del frame actual: clic izquierdo sobre el tablero,
+    // tecla ESC para volver al menú y ENTER para confirmar la victoria cuando esté resuelto.
     void Update();
 
-    // Dibuja el tablero, el contador y las instrucciones
+    // Renderiza el tablero completo, el contador de movimientos, el mensaje de victoria
+    // y las instrucciones de control. Es const porque dibujar no altera el estado de la vista.
     void Draw() const;
 
-    // Indica si el usuario pidió regresar al menú principal
+    // Devuelve true si el usuario presionó ESC para abandonar la partida y volver al menú
     bool VolverAlMenuSolicitado() const;
 
-    // true cuando la partida está resuelta y el usuario confirmó con ENTER
+    // Devuelve true únicamente cuando el tablero ya está resuelto y el jugador
+    // presionó ENTER para confirmar el cierre y pasar al registro/resumen.
     bool FinConfirmado() const;
 
-    // Puntos de la partida actual según sus movimientos
+    // Calcula y devuelve los puntos ganados según los `movimientos` acumulados en la partida
     int PuntosObtenidos() const;
 
-    // Regla de puntuación: 1000 puntos menos 10 por movimiento, con mínimo de 100
+    // Regla estática de puntuación: base de 1000 puntos, resta 10 puntos por cada movimiento
+    // realizado y aplica un piso mínimo de 100 puntos (evita puntuaciones negativas o nulas).
     static int CalcularPuntos(int movimientos);
 
 private:
-    // Convierte la posición del clic en fila y columna y mueve la pieza
+    // Traduce las coordenadas del clic del mouse a índices (fila, columna) de la cuadrícula;
+    // si el movimiento es válido, actualiza tablero e incrementa movimientos.
     void ProcesarClic();
 
-    // Dibuja una casilla; resalta las fichas que sí se pueden mover
+    // Dibuja una celda individual (fila, columna), mostrando su valor y destacando visualmente
+    // las fichas adyacentes al espacio vacío que pueden moverse en el turno actual.
     void DibujarCelda(int fila, int columna) const;
 
-    Tablero &tablero;   // Estado del juego (referencia, no copia)
-    int movimientos;    // Movimientos realizados en la partida actual
-    bool volverAlMenu;  // true cuando el usuario presiona ESC
-    bool finConfirmado; // true cuando el usuario confirma el fin de la partida
+    Tablero &tablero;   // Referencia al tablero activo de la partida (propiedad externa)
+    int movimientos;    // Contador de movimientos válidos ejecutados desde IniciarPartida()
+    bool volverAlMenu;  // Bandera activada al solicitar retorno al menú con ESC
+    bool finConfirmado; // Bandera activada al confirmar con ENTER una vez resuelto el tablero
 };

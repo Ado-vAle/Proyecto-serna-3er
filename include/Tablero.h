@@ -1,50 +1,59 @@
-#pragma once
+#pragma once // Evita inclusiones múltiples de este encabezado en la misma unidad de traducción
 
-// Estado del tablero del 8-puzzle (3x3).
-// El espacio vacío se representa con el valor 0.
+/**
+ * Representa el estado y las reglas de movimiento de un tablero de 8-puzzle 
+ * Utiliza el valor 0 (`kVacio`) para modelar el hueco o espacio libre donde se deslizan fichas
+ * ortogonalmente adyacentes 
+ */
 class Tablero
 {
 public:
-    static constexpr int kFilas = 3;    // Número de filas del tablero
-    static constexpr int kColumnas = 3; // Número de columnas del tablero
-    static constexpr int kVacio = 0;    // Valor que representa el espacio libre
+    static constexpr int kFilas = 3;    // Cantidad de filas de la cuadrícula 
+    static constexpr int kColumnas = 3; // Cantidad de columnas de la cuadrícula 
+    static constexpr int kVacio = 0;    // Valor centinela que identifica la casilla vacía
 
-    // Crea el tablero en estado meta: 1 2 3 / 4 5 6 / 7 8 _
+    // Construye el tablero inicializado en el estado objetivo estándar:
+    // [1, 2, 3]
+    // [4, 5, 6]
+    // [7, 8, 0]
     Tablero();
 
-    // Regresa el valor de la casilla indicada (kVacio si es el espacio libre)
+    // Devuelve el valor almacenado en (fila, columna) (o `kVacio` si está vacía).
+    // Es const porque consultar el tablero no modifica su estado.
     int ObtenerPieza(int fila, int columna) const;
 
-    // Indica si la casilla indicada está al lado del espacio libre
+    // Comprueba que `(fila, columna)` esté dentro de límites y sea ortogonalmente
+    // adyacente a kVacio (distancia Manhattan de 1 respecto al hueco).
     bool EsMovimientoValido(int fila, int columna) const;
 
-    // Mueve la pieza de la casilla indicada al espacio libre, si es adyacente.
-    // Regresa true si el movimiento se realizó.
+    // Si `EsMovimientoValido(fila, columna)` es true, intercambia la ficha en
+    // con el hueco kVacio y devuelve true; si no es válido, deja el tablero intacto y devuelve false.
     bool MoverPieza(int fila, int columna);
 
-    // Indica si el tablero está en la configuración meta
+    // Verifica si todas las casillas coinciden con la configuración meta esperada
     bool EstaResuelto() const;
 
-    // Indica si la configuración actual puede llegar a la meta
+    // Evalúa si el estado actual pertenece a la componente conexa resoluble del 8-puzzle
+    // (mediante paridad de inversiones en la secuencia lineal sin el 0)
     bool EsResoluble() const;
 
-    // Deja el tablero en la configuración meta
+    // Restaura el tablero a la configuración meta
     void Reiniciar();
 
-    // Mezcla el tablero con movimientos legales a partir de la meta.
-    // Como parte de la meta, el resultado siempre es resoluble.
+    // Aplica cantidadMovimientos válidos consecutivos desde la meta; al partir de un estado
+    // resoluble y mover legalmente, garantiza que el tablero resultante siempre tenga solución
     void MezclarAleatorio(int cantidadMovimientos);
 
-    // Indica si dos tableros tienen las mismas piezas en las mismas casillas
+    // Compara casilla por casilla si este tablero y otro tienen exactamente la misma distribución
     bool EsIgualA(const Tablero &otro) const;
 
-    // Carga una configuración de 9 valores (0 a 8, cada uno una sola vez).
-    // Regresa false si la lista no es válida y en ese caso no cambia el tablero.
+    // Valida e instala un arreglo plano de 9 enteros (debe contener cada dígito 0..8 exactamente una vez).
+    // Si la entrada es inválida o incompleta, rechaza el cambio y devuelve false sin alterar piezas.
     bool EstablecerPiezas(const int valores[kFilas * kColumnas]);
 
 private:
-    // Busca la fila y columna del espacio libre y las guarda en los parámetros
+    // Localiza las coordenadas `(fila, columna)` donde se encuentra `kVacio`
     void BuscarVacio(int &fila, int &columna) const;
 
-    int piezas[kFilas][kColumnas]; // Valor de cada casilla
+    int piezas[kFilas][kColumnas]; // Matriz 3x3 con el estado actual de fichas y espacio vacío
 };

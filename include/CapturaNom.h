@@ -1,28 +1,34 @@
-#pragma once
+#pragma once // Evita que este archivo de cabecera se incluya más de una vez en la misma unidad de traducción
 #include <string>
 
-// Pantalla donde el usuario escribe su alias antes de jugar
+/**
+ * Pantalla/componente de entrada para capturar el alias del jugador antes de iniciar partida.
+ * Gestiona el texto ingresado, el límite de longitud, la confirmación con ENTER y el reinicio.
+ */
 class CapturaAlias
 {
 public:
-    static constexpr int kLongitudMaxima = 12; // Caracteres máximos del alias
+    // Límite máximo de caracteres permitidos en el alias para mantener el diseño de la UI
+    static constexpr int kLongitudMaxima = 12;
 
-    // Borra el texto anterior y deja la captura lista para una nueva partida
+    // Limpia el texto acumulado y restablece `confirmado` a false para una nueva captura
     void Reiniciar();
 
-    // Lee las teclas del frame: escritura, borrar y confirmar con ENTER
+    // Procesa la entrada del teclado en el frame actual: caracteres imprimibles,
+    // retroceso (backspace) para borrar y ENTER para validar y confirmar el alias
     void Update();
 
-    // Dibuja el cuadro de texto y las instrucciones
+    // Renderiza el campo de texto, el cursor/borde y las indicaciones para el jugador
+    // Es const porque dibujar no modifica el estado de CapturaAlias
     void Draw() const;
 
-    // true cuando el alias tiene texto y el usuario presionó ENTER
+    // Indica si el usuario ya validó su entrada (texto no vacío + tecla ENTER)
     bool Confirmado() const;
 
-    // Alias escrito por el usuario
+    // Devuelve una referencia constante al alias actual sin copiar la cadena completa
     const std::string &Alias() const;
 
 private:
-    std::string texto = "";
-    bool confirmado = false;
+    std::string texto = "";  // Contenido actual del alias escrito por el usuario
+    bool confirmado = false; // Bandera que pasa a true al confirmar un alias válido con ENTER
 };
