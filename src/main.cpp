@@ -2,6 +2,7 @@
 #include "MenuManager.h"
 #include "Tablero.h"
 #include "VistaTablero.h"
+#include "VistaInteligente.h"
 #include "CapturaNom.h"
 #include "Puntuaciones.h"
 #include "VerPuntos.h"
@@ -16,15 +17,16 @@ namespace
     {
         Menu,
         PedirAlias,
-        Partida,
+        Juego,
+        Inteligente,
         Puntuaciones
     };
 }
 
 int main()
 {
-    const int screenHeight = 600;
-    InitWindow(MenuManager::kScreenWidth, screenHeight, "Puzzle 8-Piezas");
+    const int alturaVentana = 600;
+    InitWindow(MenuManager::kScreenWidth, alturaVentana, "Puzzle 8-Piezas");
 
     // ESC regresa al menú en lugar de cerrar la ventana
     SetExitKey(KEY_NULL);
@@ -33,7 +35,8 @@ int main()
     MenuManager menu;
     Tablero tablero;
     VistaTablero vistaManual(tablero);
-    CapturaAlias captura;
+    VistaInteligente vistaInteligente;
+    CapturaAlias capturaAlias;
     RegistroPuntuaciones registro;
     VistaPuntuaciones vistaPuntuaciones;
     Estado estado = Estado::Menu;
@@ -48,7 +51,7 @@ int main()
             Accion accion = menu.TomarAccion();
             if (accion == Accion::NuevaPartida)
             {
-                captura.Reiniciar();
+                capturaAlias.Reiniciar();
                 estado = Estado::PedirAlias;
             }
             else if (accion == Accion::VerPuntuaciones)
@@ -56,34 +59,48 @@ int main()
                 registro.Ordenar();
                 estado = Estado::Puntuaciones;
             }
+            else if (accion == Accion::IniciarInteligente)
+            {
+                vistaInteligente.Iniciar(menu.InicioAleatorio(), menu.MetaEstandar());
+                estado = Estado::Inteligente;
+            }
         }
         else if (estado == Estado::PedirAlias)
         {
-            captura.Update();
+            capturaAlias.Update();
             if (IsKeyPressed(KEY_ESCAPE))
             {
                 menu.BackToMain();
                 estado = Estado::Menu;
             }
-            else if (captura.Confirmado())
+            else if (capturaAlias.Confirmado())
             {
                 vistaManual.IniciarPartida();
-                estado = Estado::Partida;
+                estado = Estado::Juego;
             }
         }
-        else if (estado == Estado::Partida)
+        else if (estado == Estado::Juego)
         {
             vistaManual.Update();
             if (vistaManual.FinConfirmado())
             {
                 // Guarda el puntaje del alias y regresa al menú
-                registro.Registrar(captura.Alias(), vistaManual.PuntosObtenidos(),
+                registro.Registrar(capturaAlias.Alias(), vistaManual.PuntosObtenidos(),
                                    RegistroPuntuaciones::FechaActual());
                 registro.Guardar(kArchivoPuntuaciones);
                 menu.BackToMain();
                 estado = Estado::Menu;
             }
             else if (vistaManual.VolverAlMenuSolicitado())
+            {
+                menu.BackToMain();
+                estado = Estado::Menu;
+            }
+        }
+        else if (estado == Estado::Inteligente)
+        {
+            vistaInteligente.Update();
+            if (vistaInteligente.VolverAlMenuSolicitado())
             {
                 menu.BackToMain();
                 estado = Estado::Menu;
@@ -106,11 +123,15 @@ int main()
         }
         else if (estado == Estado::PedirAlias)
         {
-            captura.Draw();
+            capturaAlias.Draw();
         }
-        else if (estado == Estado::Partida)
+        else if (estado == Estado::Juego)
         {
             vistaManual.Draw();
+        }
+        else if (estado == Estado::Inteligente)
+        {
+            vistaInteligente.Draw();
         }
         else
         {
