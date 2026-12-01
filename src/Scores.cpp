@@ -1,26 +1,26 @@
-#include "Puntuaciones.h"
+#include "Scores.h"
 #include <cstdlib>
 #include <ctime>
 #include <fstream>
 #include <utility>
 
-RegistroPuntuaciones::RegistroPuntuaciones() : primero(nullptr) {}
+ScoreRegistry::ScoreRegistry() : head(nullptr) {}
 
-RegistroPuntuaciones::~RegistroPuntuaciones()
+ScoreRegistry::~ScoreRegistry()
 {
     // Libera cada nodo de la lista para no dejar memoria sin liberar
-    Nodo *actual = primero;
+    Node *actual = head;
     while (actual != nullptr)
     {
-        Nodo *siguiente = actual->siguiente;
+        Node *siguiente = actual->next;
         delete actual;
         actual = siguiente;
     }
 }
 
-bool RegistroPuntuaciones::Cargar(const std::string &ruta)
+bool ScoreRegistry::Load(const std::string &path)
 {
-    std::ifstream archivo(ruta);
+    std::ifstream archivo(path);
     if (!archivo)
     {
         // Si el archivo todavía no existe, no es un error: se crea al guardar
@@ -43,60 +43,60 @@ bool RegistroPuntuaciones::Cargar(const std::string &ruta)
         }
 
         std::string alias = linea.substr(0, separador1);
-        int puntos = std::atoi(linea.substr(separador1 + 1, separador2 - separador1 - 1).c_str());
-        std::string fecha = linea.substr(separador2 + 1);
-        Registrar(alias, puntos, fecha);
+        int points = std::atoi(linea.substr(separador1 + 1, separador2 - separador1 - 1).c_str());
+        std::string date = linea.substr(separador2 + 1);
+        Register(alias, points, date);
     }
     return true;
 }
 
-bool RegistroPuntuaciones::Guardar(const std::string &ruta) const
+bool ScoreRegistry::Save(const std::string &path) const
 {
-    std::ofstream archivo(ruta); // Sobrescribe el archivo completo
+    std::ofstream archivo(path); // Sobrescribe el archivo completo
     if (!archivo)
     {
         return false;
     }
 
-    for (const Nodo *actual = primero; actual != nullptr; actual = actual->siguiente)
+    for (const Node *actual = head; actual != nullptr; actual = actual->next)
     {
-        archivo << actual->dato.alias << ';'
-                << actual->dato.puntos << ';'
-                << actual->dato.fecha << '\n';
+        archivo << actual->data.alias << ';'
+                << actual->data.points << ';'
+                << actual->data.date << '\n';
     }
     return true;
 }
 
-void RegistroPuntuaciones::Registrar(const std::string &alias, int puntos, const std::string &fecha)
+void ScoreRegistry::Register(const std::string &alias, int points, const std::string &date)
 {
     // Busca el alias; si ya existe, acumula los puntos y actualiza la fecha
-    Nodo *actual = primero;
-    Nodo *ultimo = nullptr;
+    Node *actual = head;
+    Node *ultimo = nullptr;
     while (actual != nullptr)
     {
-        if (actual->dato.alias == alias)
+        if (actual->data.alias == alias)
         {
-            actual->dato.puntos += puntos;
-            actual->dato.fecha = fecha;
+            actual->data.points += points;
+            actual->data.date = date;
             return;
         }
         ultimo = actual;
-        actual = actual->siguiente;
+        actual = actual->next;
     }
 
     // No existe: se agrega un nodo nuevo al final de la lista
-    Nodo *nuevo = new Nodo{Puntuacion{alias, puntos, fecha}, nullptr};
+    Node *nuevo = new Node{ScoreEntry{alias, points, date}, nullptr};
     if (ultimo != nullptr)
     {
-        ultimo->siguiente = nuevo;
+        ultimo->next = nuevo;
     }
     else
     {
-        primero = nuevo;
+        head = nuevo;
     }
 }
 
-void RegistroPuntuaciones::Ordenar()
+void ScoreRegistry::Sort()
 {
     // Ordenamiento de burbuja sobre los datos de los nodos:
     // repite recorridos hasta que no haya intercambios
@@ -104,25 +104,25 @@ void RegistroPuntuaciones::Ordenar()
     while (huboCambios)
     {
         huboCambios = false;
-        for (Nodo *actual = primero;
-             actual != nullptr && actual->siguiente != nullptr;
-             actual = actual->siguiente)
+        for (Node *actual = head;
+             actual != nullptr && actual->next != nullptr;
+             actual = actual->next)
         {
-            if (actual->dato.puntos < actual->siguiente->dato.puntos)
+            if (actual->data.points < actual->next->data.points)
             {
-                std::swap(actual->dato, actual->siguiente->dato);
+                std::swap(actual->data, actual->next->data);
                 huboCambios = true;
             }
         }
     }
 }
 
-const Nodo *RegistroPuntuaciones::Primero() const
+const Node *ScoreRegistry::First() const
 {
-    return primero;
+    return head;
 }
 
-std::string RegistroPuntuaciones::FechaActual()
+std::string ScoreRegistry::CurrentDate()
 {
     std::time_t ahora = std::time(nullptr);
     std::tm *local = std::localtime(&ahora);

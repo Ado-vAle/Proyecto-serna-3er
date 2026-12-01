@@ -1,23 +1,23 @@
 #include "raylib.h"
 #include "MenuManager.h"
-#include "Tablero.h"
-#include "VistaTablero.h"
-#include "CapturaNom.h"
-#include "Puntuaciones.h"
-#include "VerPuntos.h"
+#include "Board.h"
+#include "ViewBoard.h"
+#include "CaptureName.h"
+#include "Scores.h"
+#include "ViewScores.h"
 
 namespace
 {
     // Archivo de puntuaciones; se crea en la carpeta desde donde se ejecuta el programa
-    const char *const kArchivoPuntuaciones = "puntuaciones.txt";
+    const char *const kScoresFile = "puntuaciones.txt";
 
     // Pantalla que se está mostrando
-    enum class Estado
+    enum class State
     {
         Menu,
-        PedirAlias,
-        Partida,
-        Puntuaciones
+        AskAlias,
+        Game,
+        Scores
     };
 }
 
@@ -31,62 +31,62 @@ int main()
     SetTargetFPS(60);
 
     MenuManager menu;
-    Tablero tablero;
-    VistaTablero vistaManual(tablero);
-    CapturaAlias captura;
-    RegistroPuntuaciones registro;
-    VistaPuntuaciones vistaPuntuaciones;
-    Estado estado = Estado::Menu;
+    Board board;
+    BoardView manualView(board);
+    AliasInput aliasInput;
+    ScoreRegistry registry;
+    ScoresView scoresView;
+    State state = State::Menu;
 
-    registro.Cargar(kArchivoPuntuaciones);
+    registry.Load(kScoresFile);
 
     while (!WindowShouldClose() && !menu.IsExitRequested())
     {
-        if (estado == Estado::Menu)
+        if (state == State::Menu)
         {
             menu.Update();
-            Accion accion = menu.TomarAccion();
-            if (accion == Accion::NuevaPartida)
+            Action action = menu.GetAction();
+            if (action == Action::NewGame)
             {
-                captura.Reiniciar();
-                estado = Estado::PedirAlias;
+                aliasInput.Reset();
+                state = State::AskAlias;
             }
-            else if (accion == Accion::VerPuntuaciones)
+            else if (action == Action::ViewScores)
             {
-                registro.Ordenar();
-                estado = Estado::Puntuaciones;
+                registry.Sort();
+                state = State::Scores;
             }
         }
-        else if (estado == Estado::PedirAlias)
+        else if (state == State::AskAlias)
         {
-            captura.Update();
+            aliasInput.Update();
             if (IsKeyPressed(KEY_ESCAPE))
             {
                 menu.BackToMain();
-                estado = Estado::Menu;
+                state = State::Menu;
             }
-            else if (captura.Confirmado())
+            else if (aliasInput.IsConfirmed())
             {
-                vistaManual.IniciarPartida();
-                estado = Estado::Partida;
+                manualView.StartGame();
+                state = State::Game;
             }
         }
-        else if (estado == Estado::Partida)
+        else if (state == State::Game)
         {
-            vistaManual.Update();
-            if (vistaManual.FinConfirmado())
+            manualView.Update();
+            if (manualView.IsFinishConfirmed())
             {
                 // Guarda el puntaje del alias y regresa al menú
-                registro.Registrar(captura.Alias(), vistaManual.PuntosObtenidos(),
-                                   RegistroPuntuaciones::FechaActual());
-                registro.Guardar(kArchivoPuntuaciones);
+                registry.Register(aliasInput.GetAlias(), manualView.GetPointsEarned(),
+                                  ScoreRegistry::CurrentDate());
+                registry.Save(kScoresFile);
                 menu.BackToMain();
-                estado = Estado::Menu;
+                state = State::Menu;
             }
-            else if (vistaManual.VolverAlMenuSolicitado())
+            else if (manualView.IsReturnToMenuRequested())
             {
                 menu.BackToMain();
-                estado = Estado::Menu;
+                state = State::Menu;
             }
         }
         else
@@ -95,26 +95,26 @@ int main()
             if (IsKeyPressed(KEY_ESCAPE))
             {
                 menu.BackToMain();
-                estado = Estado::Menu;
+                state = State::Menu;
             }
         }
 
         BeginDrawing();
-        if (estado == Estado::Menu)
+        if (state == State::Menu)
         {
             menu.Draw();
         }
-        else if (estado == Estado::PedirAlias)
+        else if (state == State::AskAlias)
         {
-            captura.Draw();
+            aliasInput.Draw();
         }
-        else if (estado == Estado::Partida)
+        else if (state == State::Game)
         {
-            vistaManual.Draw();
+            manualView.Draw();
         }
         else
         {
-            vistaPuntuaciones.Draw(registro);
+            scoresView.Draw(registry);
         }
         EndDrawing();
     }
