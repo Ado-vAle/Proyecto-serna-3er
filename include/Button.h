@@ -1,21 +1,25 @@
-#pragma once
+#pragma once // Evita que este archivo de cabecera se incluya más de una vez al compilar
 #include <string>
-#include "raylib.h"
+#include "raylib.h" // Provee Rectangle y funciones de dibujo/entrada (DrawRectangleRec, GetMousePosition, etc.)
 
-// Botón rectangular que se dibuja en pantalla y detecta clics del mouse
+/**
+ * Componente de interfaz (UI) para un botón rectangular interactivo en raylib.
+ * Encapsula la geometría del botón, su etiqueta de texto y la lógica de renderizado y clic.
+ */
 class Button
 {
 public:
-    // Crea un botón con su área (posición y tamaño) y su texto
+    // Construye el botón definiendo su rectángulo (x, y, ancho, alto) y el texto visible
     Button(Rectangle bounds, std::string label);
-
-    // Dibuja el botón; cambia de color cuando el mouse está encima
+    // Renderiza el botón en el frame actual; cambia de aspecto cuando el cursor está encima (hover)
+    // Es const porque dibujar no modifica el estado interno de Button
     void Draw() const;
 
-    // Regresa true si el usuario hizo clic izquierdo sobre el botón en este frame
+    // Evalúa en el frame actual si hubo hover y clic izquierdo (p. ej. IsMouseButtonPressed(MOUSE_BUTTON_LEFT))
+    // Es const porque consultar la entrada del usuario no altera los miembros del botón
     bool IsClicked() const;
 
 private:
-    Rectangle bounds;  // Área del botón en pantalla
-    std::string label; // Texto que muestra el botón
+    Rectangle bounds;  // Coordenadas (x, y) y dimensiones (width, height) en píxeles dentro de la ventana
+    std::string label; // Texto centrado o alineado dentro del rectángulo del botón
 };
