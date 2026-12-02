@@ -1,6 +1,6 @@
 #include "AlgorithmAstar.h"
-#include <set>
-#include <algorithm>
+#include <set>       // Para llevar el registro de estados ya expandidos (conjunto cerrado)
+#include <algorithm> // Para std::reverse al reconstruir el camino
 
 // Convierte el tablero en un texto como "123456780" para identificarlo
 std::string AStarSolver::BoardToString(const Board &b)
@@ -26,11 +26,12 @@ std::vector<Board> AStarSolver::BuildPath(const AStarNode *end)
         camino.push_back(temporal->board);
         temporal = temporal->parent;
     }
-    std::reverse(camino.begin(), camino.end());
+    std::reverse(camino.begin(), camino.end()); // Deja el orden de inicio -> meta
     return camino;
 }
 
 // Algoritmo A*: siempre expande el nodo con menor f = g + h
+// nodeLimit == 0 significa búsqueda sin límite de expansiones
 std::vector<Board> AStarSolver::Search(const Board &start, const Board &goal,
                                        const Heuristic &heuristic, int nodeLimit,
                                        bool &reachedGoal)
@@ -43,15 +44,16 @@ std::vector<Board> AStarSolver::Search(const Board &start, const Board &goal,
         return std::vector<Board>();
     }
 
+    // Cola de prioridad mínima (según NodeComparator) para extraer el mejor candidato f = g + h
     std::priority_queue<AStarNode *, std::vector<AStarNode *>, NodeComparator> abiertos;
-    std::set<std::string> visitados;
+    std::set<std::string> visitados;       // Estados ya expandidos para evitar ciclos y trabajo repetido
     std::vector<AStarNode *> todosLosNodos; // Aquí se guardan todos para liberarlos al final
 
     // Direcciones en las que se puede mover el vacío: arriba, abajo, izquierda, derecha
     const int cambioFila[4] = {-1, 1, 0, 0};
     const int cambioColumna[4] = {0, 0, -1, 1};
 
-    // Nodo raíz
+    // Nodo raíz: costo real g = 0 y costo heurístico h desde el inicio a la meta
     AStarNode *raiz = new AStarNode(start, 0, heuristic.Calculate(start, goal), nullptr);
     todosLosNodos.push_back(raiz);
     abiertos.push(raiz);
@@ -82,6 +84,7 @@ std::vector<Board> AStarSolver::Search(const Board &start, const Board &goal,
         visitados.insert(llave);
         nodosExpandidos++;
 
+        // Actualiza la mejor aproximación encontrada hasta ahora según la heurística h
         if (actual->h < nodoMasCercano->h)
         {
             nodoMasCercano = actual;
@@ -108,6 +111,7 @@ std::vector<Board> AStarSolver::Search(const Board &start, const Board &goal,
             int nuevaFila = filaVacio + cambioFila[i];
             int nuevaColumna = columnaVacio + cambioColumna[i];
 
+            // Verifica que la casilla vecina esté dentro de los límites del tablero
             bool dentroDelTablero = nuevaFila >= 0 && nuevaFila < Board::kRows &&
                                     nuevaColumna >= 0 && nuevaColumna < Board::kCols;
             if (!dentroDelTablero)
@@ -116,11 +120,12 @@ std::vector<Board> AStarSolver::Search(const Board &start, const Board &goal,
             }
 
             Board sucesor = actual->board;
+            // Mueve la ficha adyacente al espacio vacío y comprueba que el nuevo estado no esté visitado
             if (sucesor.MoveTile(nuevaFila, nuevaColumna) &&
                 visitados.count(BoardToString(sucesor)) == 0)
             {
-                int g = actual->g + 1;
-                int h = heuristic.Calculate(sucesor, goal);
+                int g = actual->g + 1;                        // Un movimiento adicional desde el inicio
+                int h = heuristic.Calculate(sucesor, goal); // Estimación restante hacia la meta
                 AStarNode *nuevo = new AStarNode(sucesor, g, h, actual);
                 todosLosNodos.push_back(nuevo);
                 abiertos.push(nuevo);
@@ -128,7 +133,7 @@ std::vector<Board> AStarSolver::Search(const Board &start, const Board &goal,
         }
     }
 
-    // Armamos el camino antes de liberar la memoria
+    // Armamos el camino antes de liberar la memoria de los nodos
     std::vector<Board> camino;
     if (nodoMeta != nullptr)
     {
@@ -141,7 +146,7 @@ std::vector<Board> AStarSolver::Search(const Board &start, const Board &goal,
         camino = BuildPath(nodoMasCercano);
     }
 
-    // Liberamos todos los nodos creados
+    // Liberamos todos los nodos creados con new para evitar fugas de memoria
     for (size_t i = 0; i < todosLosNodos.size(); i++)
     {
         delete todosLosNodos[i];
@@ -150,7 +155,7 @@ std::vector<Board> AStarSolver::Search(const Board &start, const Board &goal,
     return camino;
 }
 
-// Resuelve con la heurística de Manhattan
+// Resuelve con la heurística de Manhattan por defecto
 std::vector<Board> AStarSolver::Solve(const Board &start, const Board &goal)
 {
     ManhattanHeuristic manhattan;
