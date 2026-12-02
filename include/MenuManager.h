@@ -27,7 +27,6 @@ enum class ManualOption
 {
     None,          // Ninguna opción elegida
     NewRandom,     // Generar un tablero inicial aleatorio nuevo
-    ContinueSaved  // Continuar desde una partida guardada previamente
 };
 
 // Configuración del estado inicial para el modo inteligente

@@ -1,5 +1,6 @@
 #include "ViewBoard.h"
 #include <string>
+#include "AlgorithmAstar.h" // Motor A* usado para sugerir jugadas
 #include "raylib.h"
 
 namespace
@@ -18,17 +19,27 @@ namespace
     }
 }
 
+// Inicializa la vista con el botón Sugerir debajo del contador de movimientos
 BoardView::BoardView(Board &gameBoard)
-    : board(gameBoard), moves(0), returnToMenu(false), finishConfirmed(false) {}
+    : board(gameBoard),
+      moves(0),
+      returnToMenu(false),
+      finishConfirmed(false),
+      suggestButton(Rectangle{300.0f, 500.0f, 200.0f, 36.0f}, "Sugerir"),
+      suggestedRow(-1),
+      suggestedCol(-1) {}
 
+// Mezcla el tablero y reinicia contadores, banderas y sugerencia
 void BoardView::StartGame()
 {
     board.ShuffleRandom(kShuffleMoves);
     moves = 0;
     returnToMenu = false;
     finishConfirmed = false;
+    ClearSuggestion();
 }
 
+// Revisa ESC, el botón Sugerir o la tecla H, el resultado y los clics del frame actual
 void BoardView::Update()
 {
     if (IsKeyPressed(KEY_ESCAPE))
@@ -47,12 +58,20 @@ void BoardView::Update()
         return;
     }
 
+    // Pedir sugerencia no mueve ninguna ficha, por eso se atiende antes que los clics
+    if (suggestButton.IsClicked() || IsKeyPressed(KEY_H))
+    {
+        RequestSuggestion();
+        return;
+    }
+
     if (IsMouseButtonPressed(MOUSE_BUTTON_LEFT))
     {
         ProcessClick();
     }
 }
 
+// Dibuja el tablero, la sugerencia activa y los controles inferiores
 void BoardView::Draw() const
 {
     ClearBackground(RAYWHITE);
@@ -66,6 +85,17 @@ void BoardView::Draw() const
         }
     }
 
+    // Marco naranja alrededor de la ficha que A* sugiere mover
+    if (suggestedRow >= 0)
+    {
+        Rectangle area{
+            static_cast<float>(kOriginX + suggestedCol * kCellSize),
+            static_cast<float>(kOriginY + suggestedRow * kCellSize),
+            static_cast<float>(kCellSize),
+            static_cast<float>(kCellSize)};
+        DrawRectangleLinesEx(area, 5, ORANGE);
+    }
+
     DrawCenteredText("Movimientos: " + std::to_string(moves), 470, 24, DARKGRAY);
 
     if (board.IsSolved())
@@ -75,7 +105,12 @@ void BoardView::Draw() const
     }
     else
     {
-        DrawCenteredText("Clic en una ficha junto al espacio libre  |  ESC: menu", 555, 18, GRAY);
+        suggestButton.Draw();
+        if (!hint.empty())
+        {
+            DrawCenteredText(hint, 542, 18, DARKBLUE);
+        }
+        DrawCenteredText("Clic en una ficha junto al hueco  |  H: sugerencia  |  ESC: menu", 568, 18, GRAY);
     }
 }
 
@@ -95,6 +130,7 @@ int BoardView::CalculatePoints(int moves)
     return points < 100 ? 100 : points;
 }
 
+// Convierte el clic en una casilla y, si el movimiento es válido, lo aplica y borra la sugerencia
 void BoardView::ProcessClick()
 {
     // Calcula la posición relativa al tablero; si cae fuera, no hay nada que hacer
@@ -113,13 +149,55 @@ void BoardView::ProcessClick()
         return;
     }
 
-    // Solo cuenta el movimiento si Tablero lo aceptó
+    // Solo cuenta el movimiento si Tablero lo aceptó; la sugerencia ya no aplica después
     if (board.MoveTile(row, col))
     {
         ++moves;
+        ClearSuggestion();
     }
 }
 
+// Pide a A* el siguiente paso hacia la meta estándar y marca la ficha que debe moverse
+void BoardView::RequestSuggestion()
+{
+    ClearSuggestion();
+
+    // Meta estándar: 1 2 3 / 4 5 6 / 7 8 _
+    Board goal;
+    Board suggested = AStarSolver::SuggestMove(board, goal);
+
+    if (suggested.IsEqualTo(board))
+    {
+        hint = "No hay una jugada sugerida.";
+        return;
+    }
+
+    // La ficha a mover es la que ocupa en el tablero actual la casilla que en la
+    // sugerencia queda vacía (ahí se movió el hueco)
+    for (int row = 0; row < Board::kRows; ++row)
+    {
+        for (int col = 0; col < Board::kCols; ++col)
+        {
+            if (board.GetTile(row, col) != suggested.GetTile(row, col) &&
+                suggested.GetTile(row, col) == Board::kEmpty)
+            {
+                suggestedRow = row;
+                suggestedCol = col;
+            }
+        }
+    }
+    hint = "Sugerencia: haz clic en la ficha resaltada.";
+}
+
+// Quita la marca naranja y el mensaje de sugerencia
+void BoardView::ClearSuggestion()
+{
+    suggestedRow = -1;
+    suggestedCol = -1;
+    hint.clear();
+}
+
+// Dibuja una celda individual del tablero
 void BoardView::DrawCell(int row, int col) const
 {
     Rectangle area{
@@ -149,6 +227,7 @@ void BoardView::DrawCell(int row, int col) const
     DrawText(number.c_str(), textX, textY, kFontSize, DARKGRAY);
 }
 
+// Indica si el usuario pidió volver al menú con ESC
 bool BoardView::IsReturnToMenuRequested() const
 {
     return returnToMenu;
