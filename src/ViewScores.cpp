@@ -14,10 +14,11 @@ namespace
     }
 }
 
+// Dibuja el encabezado y las 10 mejores filas del registro, que ya viene ordenado de mayor a menor
 void ScoresView::Draw(const ScoreRegistry &registry) const
 {
     ClearBackground(RAYWHITE);
-    DrawCenteredText("REPORTE DE PUNTUACIONES", 40, 30, BLACK);
+    DrawCenteredText("TOP 10 PUNTUACIONES", 40, 30, BLACK);
 
     // Encabezados de columna
     DrawText("#", 150, 110, 20, DARKGRAY);
@@ -30,10 +31,11 @@ void ScoresView::Draw(const ScoreRegistry &registry) const
         DrawCenteredText("Aún no hay puntuaciones", 280, 24, GRAY);
     }
 
-    // Una fila por jugador; se detiene antes del pie de página
+    // Recorre la lista y se detiene al llegar a 10 filas
     int y = 145;
     int position = 1;
-    for (const Node *current = registry.First(); current != nullptr && y < 530;
+    for (const Node *current = registry.First();
+         current != nullptr && position <= kTopCount;
          current = current->next)
     {
         DrawText(std::to_string(position).c_str(), 150, y, 20, DARKGRAY);
