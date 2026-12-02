@@ -5,12 +5,13 @@
 // de cada pieza (sin contar el vacío)
 int ManhattanHeuristic::Calculate(const Board &current, const Board &goal) const
 {
-    const int cols = Board::kCols;
-    const int total = Board::kRows * cols;
+    constexpr int cols = Board::kCols;
+    constexpr int total = Board::kRows * Board::kCols; // 9 casillas, tamaño conocido en compilación
 
-    // Posición (0 a 8) de cada pieza en el tablero actual y en la meta
-    int currentPos[total];
-    int goalPos[total];
+    // Posición (0 a 8) de cada pieza en el tablero actual y en la meta.
+    // Son arreglos de tamaño fijo, válidos en C++ estándar
+    int currentPos[total] = {};
+    int goalPos[total] = {};
     for (int i = 0; i < total; i++)
     {
         currentPos[current.GetTile(i / cols, i % cols)] = i;
@@ -25,6 +26,7 @@ int ManhattanHeuristic::Calculate(const Board &current, const Board &goal) const
     }
     return distance;
 }
+
 
 // Piezas mal colocadas: cuenta las piezas (sin el vacío) que no están en su lugar meta
 int HammingHeuristic::Calculate(const Board &current, const Board &goal) const
