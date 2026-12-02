@@ -1,34 +1,32 @@
-#pragma once // Evita que este archivo de cabecera se incluya más de una vez en la misma unidad de traducción
+#pragma once // Evita que este archivo de cabecera se incluya más de una vez
 #include <string>
 
 /**
- * Pantalla/componente de entrada para capturar el alias del jugador antes de iniciar partida.
- * Gestiona el texto ingresado, el límite de longitud, la confirmación con ENTER y el reinicio.
+ * Componente de entrada para capturar el alias del jugador antes de iniciar la partida.
+ * Maneja el texto escrito, el límite de caracteres, la confirmación con ENTER y el reinicio.
  */
-class CapturaAlias
+class AliasInput
 {
 public:
-    // Límite máximo de caracteres permitidos en el alias para mantener el diseño de la UI
-    static constexpr int kLongitudMaxima = 12;
+    // Límite máximo de caracteres del alias (mantiene el diseño de la UI)
+    static constexpr int kMaxLength = 12;
 
-    // Limpia el texto acumulado y restablece `confirmado` a false para una nueva captura
-    void Reiniciar();
+    // Limpia el texto y quita la confirmación para una nueva captura
+    void Reset();
 
-    // Procesa la entrada del teclado en el frame actual: caracteres imprimibles,
-    // retroceso (backspace) para borrar y ENTER para validar y confirmar el alias
+    // Procesa en el frame actual los caracteres escritos, BACKSPACE y ENTER
     void Update();
 
-    // Renderiza el campo de texto, el cursor/borde y las indicaciones para el jugador
-    // Es const porque dibujar no modifica el estado de CapturaAlias
+    // Dibuja el campo de texto y las instrucciones. Es const porque no modifica el estado
     void Draw() const;
 
-    // Indica si el usuario ya validó su entrada (texto no vacío + tecla ENTER)
-    bool Confirmado() const;
+    // true cuando el usuario confirmó un alias no vacío con ENTER
+    bool IsConfirmed() const;
 
-    // Devuelve una referencia constante al alias actual sin copiar la cadena completa
-    const std::string &Alias() const;
+    // Devuelve el alias escrito sin copiarlo
+    const std::string &GetAlias() const;
 
 private:
-    std::string texto = "";  // Contenido actual del alias escrito por el usuario
-    bool confirmado = false; // Bandera que pasa a true al confirmar un alias válido con ENTER
+    std::string text;        // Alias que escribe el usuario
+    bool confirmed = false;  // Pasa a true al confirmar con ENTER
 };

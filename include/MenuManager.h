@@ -48,17 +48,18 @@ enum class GoalOption
 
 // Señal de alto nivel que MenuManager emite hacia el bucle principal
 // para que este ejecute la operación correspondiente y resetee el estado pendiente
-enum class Accion
+enum class Action
 {
-    Ninguna,         // No hay ninguna acción externa solicitada
-    NuevaPartida,    // Iniciar o preparar una nueva partida según la configuración elegida
-    VerPuntuaciones  // Abrir la vista o consulta de puntuaciones/estadísticas
+    None,        // No hay ninguna acción externa solicitada
+    NewGame,     // Iniciar o preparar una nueva partida según la configuración elegida
+    ViewScores,  // Abrir la vista o consulta de puntuaciones/estadísticas
+    StartSmart  // Iniciar el modo inteligente con la configuración elegida
 };
 
 /**
- * Controlador de navegación y estado de los menús del juego.
- * Mantiene las elecciones del usuario a través de las pantallas, construye
- * dinámicamente los botones de cada vista y expone acciones hacia main.
+- Controlador de navegación y estado de los menús del juego.
+- Mantiene las elecciones del usuario a través de las pantallas, construye
+- dinámicamente los botones de cada vista y expone acciones hacia main.
  */
 class MenuManager
 {
@@ -82,8 +83,14 @@ public:
     // Restablece las selecciones de modo/opciones y devuelve la vista a Screen::Main
     void BackToMain();
 
-    // Lee y consume accionPendiente dejándola en `Accion::Ninguna` tras consultarla
-    Accion TomarAccion();
+    // Lee y consume pendingAction dejándola en `Action::None` tras consultarla
+    Action GetAction();
+
+    // Indica si el inicio del modo inteligente debe ser aleatorio
+    bool StartIsRandom() const;
+
+    // Indica si la meta del modo inteligente es la estándar (false = el usuario la elige)
+    bool GoalIsStandard() const;
 
 private:
     // Empareja un Button de UI con la función/lambda que se ejecutará al hacer clic
@@ -111,12 +118,12 @@ private:
     // Utilidad estática para centrar horizontalmente un texto en kScreenWidth a altura y
     static void DrawCenteredText(const std::string &text, int y, int fontSize, Color color);
 
-    Screen currentScreen;     // Pantalla activa en este momento
-    GameMode mode;            // Modo de juego elegido hasta ahora
-    ManualOption manualOption;// Subopción elegida en modo manual
-    StartOption startOption;  // Subopción de inicio elegida en modo inteligente
-    GoalOption goalOption;    // Subopción de meta elegida en modo inteligente
-    bool exitRequested;       // Bandera de salida solicitada desde el menú
-    Accion accionPendiente;   // Solicitud pendiente para que main la procese con TomarAccion()
+    Screen currentScreen;        // Pantalla activa en este momento
+    GameMode mode;               // Modo de juego elegido hasta ahora
+    ManualOption manualOption;   // Subopción elegida en modo manual
+    StartOption startOption;     // Subopción de inicio elegida en modo inteligente
+    GoalOption goalOption;       // Subopción de meta elegida en modo inteligente
+    bool exitRequested;          // Bandera de salida solicitada desde el menú
+    Action pendingAction;        // Solicitud pendiente para que main la procese con GetAction()
     std::vector<MenuItem> items; // Colección de botones y callbacks de la pantalla actual
 };

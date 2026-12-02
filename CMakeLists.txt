@@ -24,13 +24,16 @@ FetchContent_MakeAvailable(raylib)
 
 add_executable(puzzle8
     src/main.cpp
+    src/Board.cpp
     src/Button.cpp
+    src/Heuristic.cpp
+    src/AlgorithmAstar.cpp
     src/MenuManager.cpp
-    src/Tablero.cpp
-    src/VistaTablero.cpp
-    src/CapturaNom.cpp
-    src/Puntuaciones.cpp
-    src/VerPuntos.cpp)
+    src/ViewBoard.cpp
+    src/ViewSmart.cpp
+    src/CaptureNames.cpp
+    src/Scores.cpp
+    src/ViewScores.cpp)
 
 target_include_directories(puzzle8 PRIVATE include)
 target_link_libraries(puzzle8 PRIVATE raylib)

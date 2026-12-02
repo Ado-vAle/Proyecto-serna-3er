@@ -195,6 +195,7 @@ void SmartView::UpdatePlayback()
 
 void SmartView::Draw() const
 {
+    ClearBackground(RAYWHITE); 
     DrawCenteredText("MODO INTELIGENTE", 30, 32, DARKBLUE);
     DrawGrid();
 

@@ -16,7 +16,7 @@ MenuManager::MenuManager()
       startOption(StartOption::None),
       goalOption(GoalOption::None),
       exitRequested(false),
-      accionPendiente(Accion::Ninguna)
+      pendingAction(Action::None)
 {
     BuildButtons();
 }
@@ -51,7 +51,6 @@ void MenuManager::Draw() const
             DrawCenteredText(line, y, 20, DARKGRAY);
             y += 30;
         }
-        DrawCenteredText("(La pantalla de juego se agregará después)", 400, 18, GRAY);
     }
 
     for (const MenuItem &item : items)
@@ -65,11 +64,11 @@ bool MenuManager::IsExitRequested() const
     return exitRequested;
 }
 
-Accion MenuManager::TomarAccion()
+Action MenuManager::GetAction()
 {
-    Accion accion = accionPendiente;
-    accionPendiente = Accion::Ninguna;
-    return accion;
+    Action action = pendingAction;
+    pendingAction = Action::None;
+    return action;
 }
 
 void MenuManager::GoTo(Screen next)
@@ -103,7 +102,7 @@ void MenuManager::BuildButtons()
             mode = GameMode::Intelligent;
             GoTo(Screen::IntelligentStart); });
         AddButton("Ver puntuaciones", [this]()
-                  { accionPendiente = Accion::VerPuntuaciones; });
+                  { pendingAction = Action::ViewScores; });
         AddButton("Salir", [this]()
                   { exitRequested = true; });
         break;
@@ -112,7 +111,7 @@ void MenuManager::BuildButtons()
         AddButton("Nueva partida aleatoria", [this]()
                   {
             manualOption = ManualOption::NewRandom;
-            accionPendiente = Accion::NuevaPartida; });
+            pendingAction = Action::NewGame; });
         AddButton("Volver", [this]()
                   { BackToMain(); });
         break;
@@ -120,12 +119,12 @@ void MenuManager::BuildButtons()
     case Screen::IntelligentStart:
         AddButton("Yo elijo el punto de inicio", [this]()
                   {
-                startOption = StartOption::UserChoice;
-                GoTo(Screen::IntelligentGoal); });
+            startOption = StartOption::UserChoice;
+            GoTo(Screen::IntelligentGoal); });
         AddButton("Punto de inicio aleatorio", [this]()
                   {
-                startOption = StartOption::Random;
-                GoTo(Screen::IntelligentGoal); });
+            startOption = StartOption::Random;
+            GoTo(Screen::IntelligentGoal); });
         AddButton("Volver", [this]()
                   { BackToMain(); });
         break;
@@ -133,19 +132,21 @@ void MenuManager::BuildButtons()
     case Screen::IntelligentGoal:
         AddButton("Yo elijo la meta", [this]()
                   {
-                goalOption = GoalOption::UserChoice;
-                GoTo(Screen::Summary); });
+            goalOption = GoalOption::UserChoice;
+            GoTo(Screen::Summary); });
         AddButton("Meta estándar (1 2 3 / 4 5 6 / 7 8 _)", [this]()
                   {
-                goalOption = GoalOption::Standard;
-                GoTo(Screen::Summary); });
+            goalOption = GoalOption::Standard;
+            GoTo(Screen::Summary); });
         AddButton("Volver", [this]()
                   {
-                goalOption = GoalOption::None;
-                GoTo(Screen::IntelligentStart); });
+            goalOption = GoalOption::None;
+            GoTo(Screen::IntelligentStart); });
         break;
 
     case Screen::Summary:
+        AddButton("Comenzar", [this]()
+                  { pendingAction = Action::StartSmart; });
         AddButton("Volver al menú principal", [this]()
                   { BackToMain(); });
         break;
@@ -216,4 +217,14 @@ void MenuManager::DrawCenteredText(const std::string &text, int y, int fontSize,
 {
     int textWidth = MeasureText(text.c_str(), fontSize);
     DrawText(text.c_str(), (kScreenWidth - textWidth) / 2, y, fontSize, color);
+}
+
+bool MenuManager::StartIsRandom() const
+{
+    return startOption == StartOption::Random;
+}
+
+bool MenuManager::GoalIsStandard() const
+{
+    return goalOption == GoalOption::Standard;
 }
