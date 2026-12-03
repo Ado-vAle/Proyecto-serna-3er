@@ -19,17 +19,17 @@ namespace
 void ScoresView::Draw(const ScoreRegistry &registry) const
 {
     ClearBackground(Palette::kLilac);
-    DrawCenteredText("TOP 10 PUNTUACIONES", 40, 30, Palette::kDark);
+    DrawCenteredText("MEJORES PUNTUACIONES", 40, 30, Palette::kDark);
 
     // Encabezados de columna
     DrawText("#", 150, 110, 20, Palette::kDark);
-    DrawText("Alias", 200, 110, 20, Palette::kDark);
-    DrawText("Puntos", 450, 110, 20, Palette::kDark);
+    DrawText("Nombre", 200, 110, 20, Palette::kDark);
+    DrawText("Puntuacio", 450, 110, 20, Palette::kDark);
     DrawText("Fecha", 600, 110, 20, Palette::kDark);
 
     if (registry.First() == nullptr)
     {
-        DrawCenteredText("Aún no hay puntuaciones", 280, 24, Palette::kViolet);
+        DrawCenteredText("No hay puntuaciones", 280, 24, Palette::kViolet);
     }
 
     // Recorre la lista y se detiene al llegar a 10 filas

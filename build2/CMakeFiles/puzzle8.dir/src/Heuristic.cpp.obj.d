@@ -1,0 +1,26 @@
+CMakeFiles/puzzle8.dir/src/Heuristic.cpp.obj: \
+ C:\raylib\Proyecto_Serna\src\Heuristic.cpp \
+ C:/raylib/Proyecto_Serna/include/Heuristic.h \
+ C:/raylib/Proyecto_Serna/include/Board.h \
+ C:/raylib/w64devkit/lib/gcc/x86_64-w64-mingw32/16.2.0/include/c++/cstdlib \
+ C:/raylib/w64devkit/lib/gcc/x86_64-w64-mingw32/16.2.0/include/c++/x86_64-w64-mingw32/bits/c++config.h \
+ C:/raylib/w64devkit/lib/gcc/x86_64-w64-mingw32/16.2.0/include/c++/x86_64-w64-mingw32/bits/os_defines.h \
+ C:/raylib/w64devkit/lib/gcc/x86_64-w64-mingw32/16.2.0/include/c++/x86_64-w64-mingw32/bits/cpu_defines.h \
+ C:/raylib/w64devkit/lib/gcc/x86_64-w64-mingw32/16.2.0/include/c++/pstl/pstl_config.h \
+ C:/raylib/w64devkit/include/stdlib.h \
+ C:/raylib/w64devkit/include/corecrt.h \
+ C:/raylib/w64devkit/include/_mingw.h \
+ C:/raylib/w64devkit/include/_mingw_mac.h \
+ C:/raylib/w64devkit/include/_mingw_secapi.h \
+ C:/raylib/w64devkit/include/vadefs.h \
+ C:/raylib/w64devkit/include/corecrt_wstdlib.h \
+ C:/raylib/w64devkit/lib/gcc/x86_64-w64-mingw32/16.2.0/include/limits.h \
+ C:/raylib/w64devkit/lib/gcc/x86_64-w64-mingw32/16.2.0/include/syslimits.h \
+ C:/raylib/w64devkit/include/limits.h \
+ C:/raylib/w64devkit/include/crtdefs.h \
+ C:/raylib/w64devkit/include/sec_api/stdlib_s.h \
+ C:/raylib/w64devkit/lib/gcc/x86_64-w64-mingw32/16.2.0/include/c++/stdlib.h \
+ C:/raylib/w64devkit/include/malloc.h \
+ C:/raylib/w64devkit/lib/gcc/x86_64-w64-mingw32/16.2.0/include/mm_malloc.h \
+ C:/raylib/w64devkit/include/errno.h \
+ C:/raylib/w64devkit/lib/gcc/x86_64-w64-mingw32/16.2.0/include/c++/bits/std_abs.h

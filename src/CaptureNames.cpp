@@ -1,5 +1,6 @@
 #include "CaptureName.h"
 #include "raylib.h"
+#include "Palette.h"
 
 // Implementa AliasInput con raylib para capturar, validar y dibujar el alias del
 // usuario en una pantalla:
@@ -52,7 +53,7 @@ void AliasInput::Update()
 
 // Renderiza la pantalla de captura de alias
 void AliasInput::Draw() const{
-    ClearBackground(RAYWHITE); // Limpia el fondo con blanco suave de raylib
+    ClearBackground(WHITE); // Limpia el fondo con blanco suave de raylib
     DrawCenteredText("Escribe tu alias", 150, 30, BLACK);
 
     Rectangle box{200.0f, 260.0f, 400.0f, 50.0f};

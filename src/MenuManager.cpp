@@ -112,12 +112,12 @@ void MenuManager::BuildButtons()
         break;
 
     case Screen::Manual:
-        AddButton("Nivel 1: partida libre", [this]()
+        AddButton("Nivel 1", [this]()
                   {
             challengeLevel = false;
             manualOption = ManualOption::NewRandom;
             pendingAction = Action::NewGame; });
-        AddButton("Nivel 2: reto de movimientos y tiempo", [this]()
+        AddButton("Nivel 2", [this]()
                   {
             challengeLevel = true;
             manualOption = ManualOption::NewRandom;

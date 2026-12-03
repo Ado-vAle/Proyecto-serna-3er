@@ -1,0 +1,2817 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeDetermineSystem.cmake:218 (message)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      The system is: Windows - 10.0.26300 - AMD64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeMinGWFindMake.cmake:5 (find_program)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_MAKE_PROGRAM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mingw32-make.exe"
+    candidate_directories:
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/raylib/w64devkit/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/REGISTRY-NOTFOUND/bin/"
+      - "c:/MinGW/bin/"
+      - "/MinGW/bin/"
+      - "/REGISTRY-NOTFOUND/MinGW/bin/"
+    searched_directories:
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/mingw32-make.exe.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/mingw32-make.exe"
+      - "C:/Windows/System32/mingw32-make.exe.com"
+      - "C:/Windows/System32/mingw32-make.exe"
+      - "C:/Windows/mingw32-make.exe.com"
+      - "C:/Windows/mingw32-make.exe"
+      - "C:/Windows/System32/wbem/mingw32-make.exe.com"
+      - "C:/Windows/System32/wbem/mingw32-make.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mingw32-make.exe.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mingw32-make.exe"
+      - "C:/Windows/System32/OpenSSH/mingw32-make.exe.com"
+      - "C:/Windows/System32/OpenSSH/mingw32-make.exe"
+      - "C:/Program Files/dotnet/mingw32-make.exe.com"
+      - "C:/Program Files/dotnet/mingw32-make.exe"
+      - "C:/raylib/w64devkit/bin/mingw32-make.exe.com"
+    found: "C:/raylib/w64devkit/bin/mingw32-make.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\raylib\\w64devkit\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\alexg\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\raylib\\w64devkit\\bin"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "c:\\Users\\alexg\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:501 (find_file)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:538 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/"
+    found: "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\raylib\\w64devkit\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\alexg\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\raylib\\w64devkit\\bin"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "c:\\Users\\alexg\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: C:/raylib/w64devkit/bin/g++.exe 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.exe"
+      
+      The CXX compiler identification is GNU, found in:
+        C:/raylib/Proyecto_Serna/build2/CMakeFiles/4.4.4/CompilerIdCXX/a.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ar"
+    candidate_directories:
+      - "C:/raylib/w64devkit/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    searched_directories:
+      - "C:/raylib/w64devkit/bin/ar.com"
+    found: "C:/raylib/w64devkit/bin/ar.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\raylib\\w64devkit\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\alexg\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\raylib\\w64devkit\\bin"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "c:\\Users\\alexg\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_RANLIB"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ranlib"
+    candidate_directories:
+      - "C:/raylib/w64devkit/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    searched_directories:
+      - "C:/raylib/w64devkit/bin/ranlib.com"
+    found: "C:/raylib/w64devkit/bin/ranlib.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\raylib\\w64devkit\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\alexg\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\raylib\\w64devkit\\bin"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "c:\\Users\\alexg\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_STRIP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "strip"
+    candidate_directories:
+      - "C:/raylib/w64devkit/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    searched_directories:
+      - "C:/raylib/w64devkit/bin/strip.com"
+    found: "C:/raylib/w64devkit/bin/strip.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\raylib\\w64devkit\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\alexg\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\raylib\\w64devkit\\bin"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "c:\\Users\\alexg\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ld"
+    candidate_directories:
+      - "C:/raylib/w64devkit/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    searched_directories:
+      - "C:/raylib/w64devkit/bin/ld.com"
+    found: "C:/raylib/w64devkit/bin/ld.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\raylib\\w64devkit\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\alexg\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\raylib\\w64devkit\\bin"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "c:\\Users\\alexg\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_NM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "nm"
+    candidate_directories:
+      - "C:/raylib/w64devkit/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    searched_directories:
+      - "C:/raylib/w64devkit/bin/nm.com"
+    found: "C:/raylib/w64devkit/bin/nm.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\raylib\\w64devkit\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\alexg\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\raylib\\w64devkit\\bin"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "c:\\Users\\alexg\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJDUMP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objdump"
+    candidate_directories:
+      - "C:/raylib/w64devkit/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    searched_directories:
+      - "C:/raylib/w64devkit/bin/objdump.com"
+    found: "C:/raylib/w64devkit/bin/objdump.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\raylib\\w64devkit\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\alexg\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\raylib\\w64devkit\\bin"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "c:\\Users\\alexg\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJCOPY"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objcopy"
+    candidate_directories:
+      - "C:/raylib/w64devkit/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    searched_directories:
+      - "C:/raylib/w64devkit/bin/objcopy.com"
+    found: "C:/raylib/w64devkit/bin/objcopy.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\raylib\\w64devkit\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\alexg\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\raylib\\w64devkit\\bin"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "c:\\Users\\alexg\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_READELF"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "readelf"
+    candidate_directories:
+      - "C:/raylib/w64devkit/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    searched_directories:
+      - "C:/raylib/w64devkit/bin/readelf.com"
+      - "C:/raylib/w64devkit/bin/readelf.exe"
+      - "C:/raylib/w64devkit/bin/readelf"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/readelf.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/readelf.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/readelf"
+      - "C:/Windows/System32/readelf.com"
+      - "C:/Windows/System32/readelf.exe"
+      - "C:/Windows/System32/readelf"
+      - "C:/Windows/readelf.com"
+      - "C:/Windows/readelf.exe"
+      - "C:/Windows/readelf"
+      - "C:/Windows/System32/wbem/readelf.com"
+      - "C:/Windows/System32/wbem/readelf.exe"
+      - "C:/Windows/System32/wbem/readelf"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/readelf.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/readelf.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/readelf"
+      - "C:/Windows/System32/OpenSSH/readelf.com"
+      - "C:/Windows/System32/OpenSSH/readelf.exe"
+      - "C:/Windows/System32/OpenSSH/readelf"
+      - "C:/Program Files/dotnet/readelf.com"
+      - "C:/Program Files/dotnet/readelf.exe"
+      - "C:/Program Files/dotnet/readelf"
+      - "C:/Program Files/Git/cmd/readelf.com"
+      - "C:/Program Files/Git/cmd/readelf.exe"
+      - "C:/Program Files/Git/cmd/readelf"
+      - "C:/Program Files/CMake/bin/readelf.com"
+      - "C:/Program Files/CMake/bin/readelf.exe"
+      - "C:/Program Files/CMake/bin/readelf"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/readelf.com"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/readelf.exe"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/readelf"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/readelf.com"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/readelf.exe"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/readelf"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/readelf.com"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/readelf.exe"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/readelf"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/readelf.com"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/readelf.exe"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/readelf"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\raylib\\w64devkit\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\alexg\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\raylib\\w64devkit\\bin"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "c:\\Users\\alexg\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_DLLTOOL"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "dlltool"
+    candidate_directories:
+      - "C:/raylib/w64devkit/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    searched_directories:
+      - "C:/raylib/w64devkit/bin/dlltool.com"
+    found: "C:/raylib/w64devkit/bin/dlltool.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\raylib\\w64devkit\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\alexg\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\raylib\\w64devkit\\bin"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "c:\\Users\\alexg\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_ADDR2LINE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "addr2line"
+    candidate_directories:
+      - "C:/raylib/w64devkit/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    searched_directories:
+      - "C:/raylib/w64devkit/bin/addr2line.com"
+    found: "C:/raylib/w64devkit/bin/addr2line.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\raylib\\w64devkit\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\alexg\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\raylib\\w64devkit\\bin"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "c:\\Users\\alexg\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_TAPI"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "tapi"
+    candidate_directories:
+      - "C:/raylib/w64devkit/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    searched_directories:
+      - "C:/raylib/w64devkit/bin/tapi.com"
+      - "C:/raylib/w64devkit/bin/tapi.exe"
+      - "C:/raylib/w64devkit/bin/tapi"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/tapi.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/tapi.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/tapi"
+      - "C:/Windows/System32/tapi.com"
+      - "C:/Windows/System32/tapi.exe"
+      - "C:/Windows/System32/tapi"
+      - "C:/Windows/tapi.com"
+      - "C:/Windows/tapi.exe"
+      - "C:/Windows/tapi"
+      - "C:/Windows/System32/wbem/tapi.com"
+      - "C:/Windows/System32/wbem/tapi.exe"
+      - "C:/Windows/System32/wbem/tapi"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/tapi.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/tapi.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/tapi"
+      - "C:/Windows/System32/OpenSSH/tapi.com"
+      - "C:/Windows/System32/OpenSSH/tapi.exe"
+      - "C:/Windows/System32/OpenSSH/tapi"
+      - "C:/Program Files/dotnet/tapi.com"
+      - "C:/Program Files/dotnet/tapi.exe"
+      - "C:/Program Files/dotnet/tapi"
+      - "C:/Program Files/Git/cmd/tapi.com"
+      - "C:/Program Files/Git/cmd/tapi.exe"
+      - "C:/Program Files/Git/cmd/tapi"
+      - "C:/Program Files/CMake/bin/tapi.com"
+      - "C:/Program Files/CMake/bin/tapi.exe"
+      - "C:/Program Files/CMake/bin/tapi"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/tapi.com"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/tapi.exe"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/tapi"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/tapi.com"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/tapi.exe"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/tapi"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/tapi.com"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/tapi.exe"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/tapi"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/tapi.com"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/tapi.exe"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/tapi"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\raylib\\w64devkit\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\alexg\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\raylib\\w64devkit\\bin"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "c:\\Users\\alexg\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/Compiler/GNU-FindBinUtils.cmake:18 (find_program)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER_AR"
+    description: "A wrapper around 'ar' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ar-16.2"
+      - "gcc-ar-16"
+      - "gcc-ar16"
+      - "gcc-ar"
+    candidate_directories:
+      - "C:/raylib/w64devkit/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    searched_directories:
+      - "C:/raylib/w64devkit/bin/gcc-ar-16.2.com"
+      - "C:/raylib/w64devkit/bin/gcc-ar-16.2.exe"
+      - "C:/raylib/w64devkit/bin/gcc-ar-16.2"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ar-16.2.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ar-16.2.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ar-16.2"
+      - "C:/Windows/System32/gcc-ar-16.2.com"
+      - "C:/Windows/System32/gcc-ar-16.2.exe"
+      - "C:/Windows/System32/gcc-ar-16.2"
+      - "C:/Windows/gcc-ar-16.2.com"
+      - "C:/Windows/gcc-ar-16.2.exe"
+      - "C:/Windows/gcc-ar-16.2"
+      - "C:/Windows/System32/wbem/gcc-ar-16.2.com"
+      - "C:/Windows/System32/wbem/gcc-ar-16.2.exe"
+      - "C:/Windows/System32/wbem/gcc-ar-16.2"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar-16.2.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar-16.2.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar-16.2"
+      - "C:/Windows/System32/OpenSSH/gcc-ar-16.2.com"
+      - "C:/Windows/System32/OpenSSH/gcc-ar-16.2.exe"
+      - "C:/Windows/System32/OpenSSH/gcc-ar-16.2"
+      - "C:/Program Files/dotnet/gcc-ar-16.2.com"
+      - "C:/Program Files/dotnet/gcc-ar-16.2.exe"
+      - "C:/Program Files/dotnet/gcc-ar-16.2"
+      - "C:/Program Files/Git/cmd/gcc-ar-16.2.com"
+      - "C:/Program Files/Git/cmd/gcc-ar-16.2.exe"
+      - "C:/Program Files/Git/cmd/gcc-ar-16.2"
+      - "C:/Program Files/CMake/bin/gcc-ar-16.2.com"
+      - "C:/Program Files/CMake/bin/gcc-ar-16.2.exe"
+      - "C:/Program Files/CMake/bin/gcc-ar-16.2"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/gcc-ar-16.2.com"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/gcc-ar-16.2.exe"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/gcc-ar-16.2"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar-16.2.com"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar-16.2.exe"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar-16.2"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ar-16.2.com"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ar-16.2.exe"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ar-16.2"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar-16.2.com"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar-16.2.exe"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar-16.2"
+      - "C:/raylib/w64devkit/bin/gcc-ar-16.com"
+      - "C:/raylib/w64devkit/bin/gcc-ar-16.exe"
+      - "C:/raylib/w64devkit/bin/gcc-ar-16"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ar-16.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ar-16.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ar-16"
+      - "C:/Windows/System32/gcc-ar-16.com"
+      - "C:/Windows/System32/gcc-ar-16.exe"
+      - "C:/Windows/System32/gcc-ar-16"
+      - "C:/Windows/gcc-ar-16.com"
+      - "C:/Windows/gcc-ar-16.exe"
+      - "C:/Windows/gcc-ar-16"
+      - "C:/Windows/System32/wbem/gcc-ar-16.com"
+      - "C:/Windows/System32/wbem/gcc-ar-16.exe"
+      - "C:/Windows/System32/wbem/gcc-ar-16"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar-16.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar-16.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar-16"
+      - "C:/Windows/System32/OpenSSH/gcc-ar-16.com"
+      - "C:/Windows/System32/OpenSSH/gcc-ar-16.exe"
+      - "C:/Windows/System32/OpenSSH/gcc-ar-16"
+      - "C:/Program Files/dotnet/gcc-ar-16.com"
+      - "C:/Program Files/dotnet/gcc-ar-16.exe"
+      - "C:/Program Files/dotnet/gcc-ar-16"
+      - "C:/Program Files/Git/cmd/gcc-ar-16.com"
+      - "C:/Program Files/Git/cmd/gcc-ar-16.exe"
+      - "C:/Program Files/Git/cmd/gcc-ar-16"
+      - "C:/Program Files/CMake/bin/gcc-ar-16.com"
+      - "C:/Program Files/CMake/bin/gcc-ar-16.exe"
+      - "C:/Program Files/CMake/bin/gcc-ar-16"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/gcc-ar-16.com"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/gcc-ar-16.exe"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/gcc-ar-16"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar-16.com"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar-16.exe"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar-16"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ar-16.com"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ar-16.exe"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ar-16"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar-16.com"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar-16.exe"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar-16"
+      - "C:/raylib/w64devkit/bin/gcc-ar16.com"
+      - "C:/raylib/w64devkit/bin/gcc-ar16.exe"
+      - "C:/raylib/w64devkit/bin/gcc-ar16"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ar16.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ar16.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ar16"
+      - "C:/Windows/System32/gcc-ar16.com"
+      - "C:/Windows/System32/gcc-ar16.exe"
+      - "C:/Windows/System32/gcc-ar16"
+      - "C:/Windows/gcc-ar16.com"
+      - "C:/Windows/gcc-ar16.exe"
+      - "C:/Windows/gcc-ar16"
+      - "C:/Windows/System32/wbem/gcc-ar16.com"
+      - "C:/Windows/System32/wbem/gcc-ar16.exe"
+      - "C:/Windows/System32/wbem/gcc-ar16"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar16.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar16.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar16"
+      - "C:/Windows/System32/OpenSSH/gcc-ar16.com"
+      - "C:/Windows/System32/OpenSSH/gcc-ar16.exe"
+      - "C:/Windows/System32/OpenSSH/gcc-ar16"
+      - "C:/Program Files/dotnet/gcc-ar16.com"
+      - "C:/Program Files/dotnet/gcc-ar16.exe"
+      - "C:/Program Files/dotnet/gcc-ar16"
+      - "C:/Program Files/Git/cmd/gcc-ar16.com"
+      - "C:/Program Files/Git/cmd/gcc-ar16.exe"
+      - "C:/Program Files/Git/cmd/gcc-ar16"
+      - "C:/Program Files/CMake/bin/gcc-ar16.com"
+      - "C:/Program Files/CMake/bin/gcc-ar16.exe"
+      - "C:/Program Files/CMake/bin/gcc-ar16"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/gcc-ar16.com"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/gcc-ar16.exe"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/gcc-ar16"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar16.com"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar16.exe"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar16"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ar16.com"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ar16.exe"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ar16"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar16.com"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar16.exe"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar16"
+      - "C:/raylib/w64devkit/bin/gcc-ar.com"
+    found: "C:/raylib/w64devkit/bin/gcc-ar.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\raylib\\w64devkit\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\alexg\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\raylib\\w64devkit\\bin"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "c:\\Users\\alexg\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/Compiler/GNU-FindBinUtils.cmake:30 (find_program)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER_RANLIB"
+    description: "A wrapper around 'ranlib' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ranlib-16.2"
+      - "gcc-ranlib-16"
+      - "gcc-ranlib16"
+      - "gcc-ranlib"
+    candidate_directories:
+      - "C:/raylib/w64devkit/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+    searched_directories:
+      - "C:/raylib/w64devkit/bin/gcc-ranlib-16.2.com"
+      - "C:/raylib/w64devkit/bin/gcc-ranlib-16.2.exe"
+      - "C:/raylib/w64devkit/bin/gcc-ranlib-16.2"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ranlib-16.2.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ranlib-16.2.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ranlib-16.2"
+      - "C:/Windows/System32/gcc-ranlib-16.2.com"
+      - "C:/Windows/System32/gcc-ranlib-16.2.exe"
+      - "C:/Windows/System32/gcc-ranlib-16.2"
+      - "C:/Windows/gcc-ranlib-16.2.com"
+      - "C:/Windows/gcc-ranlib-16.2.exe"
+      - "C:/Windows/gcc-ranlib-16.2"
+      - "C:/Windows/System32/wbem/gcc-ranlib-16.2.com"
+      - "C:/Windows/System32/wbem/gcc-ranlib-16.2.exe"
+      - "C:/Windows/System32/wbem/gcc-ranlib-16.2"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib-16.2.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib-16.2.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib-16.2"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib-16.2.com"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib-16.2.exe"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib-16.2"
+      - "C:/Program Files/dotnet/gcc-ranlib-16.2.com"
+      - "C:/Program Files/dotnet/gcc-ranlib-16.2.exe"
+      - "C:/Program Files/dotnet/gcc-ranlib-16.2"
+      - "C:/Program Files/Git/cmd/gcc-ranlib-16.2.com"
+      - "C:/Program Files/Git/cmd/gcc-ranlib-16.2.exe"
+      - "C:/Program Files/Git/cmd/gcc-ranlib-16.2"
+      - "C:/Program Files/CMake/bin/gcc-ranlib-16.2.com"
+      - "C:/Program Files/CMake/bin/gcc-ranlib-16.2.exe"
+      - "C:/Program Files/CMake/bin/gcc-ranlib-16.2"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-16.2.com"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-16.2.exe"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-16.2"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib-16.2.com"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib-16.2.exe"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib-16.2"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ranlib-16.2.com"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ranlib-16.2.exe"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ranlib-16.2"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib-16.2.com"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib-16.2.exe"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib-16.2"
+      - "C:/raylib/w64devkit/bin/gcc-ranlib-16.com"
+      - "C:/raylib/w64devkit/bin/gcc-ranlib-16.exe"
+      - "C:/raylib/w64devkit/bin/gcc-ranlib-16"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ranlib-16.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ranlib-16.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ranlib-16"
+      - "C:/Windows/System32/gcc-ranlib-16.com"
+      - "C:/Windows/System32/gcc-ranlib-16.exe"
+      - "C:/Windows/System32/gcc-ranlib-16"
+      - "C:/Windows/gcc-ranlib-16.com"
+      - "C:/Windows/gcc-ranlib-16.exe"
+      - "C:/Windows/gcc-ranlib-16"
+      - "C:/Windows/System32/wbem/gcc-ranlib-16.com"
+      - "C:/Windows/System32/wbem/gcc-ranlib-16.exe"
+      - "C:/Windows/System32/wbem/gcc-ranlib-16"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib-16.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib-16.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib-16"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib-16.com"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib-16.exe"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib-16"
+      - "C:/Program Files/dotnet/gcc-ranlib-16.com"
+      - "C:/Program Files/dotnet/gcc-ranlib-16.exe"
+      - "C:/Program Files/dotnet/gcc-ranlib-16"
+      - "C:/Program Files/Git/cmd/gcc-ranlib-16.com"
+      - "C:/Program Files/Git/cmd/gcc-ranlib-16.exe"
+      - "C:/Program Files/Git/cmd/gcc-ranlib-16"
+      - "C:/Program Files/CMake/bin/gcc-ranlib-16.com"
+      - "C:/Program Files/CMake/bin/gcc-ranlib-16.exe"
+      - "C:/Program Files/CMake/bin/gcc-ranlib-16"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-16.com"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-16.exe"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-16"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib-16.com"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib-16.exe"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib-16"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ranlib-16.com"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ranlib-16.exe"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ranlib-16"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib-16.com"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib-16.exe"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib-16"
+      - "C:/raylib/w64devkit/bin/gcc-ranlib16.com"
+      - "C:/raylib/w64devkit/bin/gcc-ranlib16.exe"
+      - "C:/raylib/w64devkit/bin/gcc-ranlib16"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ranlib16.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ranlib16.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ranlib16"
+      - "C:/Windows/System32/gcc-ranlib16.com"
+      - "C:/Windows/System32/gcc-ranlib16.exe"
+      - "C:/Windows/System32/gcc-ranlib16"
+      - "C:/Windows/gcc-ranlib16.com"
+      - "C:/Windows/gcc-ranlib16.exe"
+      - "C:/Windows/gcc-ranlib16"
+      - "C:/Windows/System32/wbem/gcc-ranlib16.com"
+      - "C:/Windows/System32/wbem/gcc-ranlib16.exe"
+      - "C:/Windows/System32/wbem/gcc-ranlib16"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib16.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib16.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib16"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib16.com"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib16.exe"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib16"
+      - "C:/Program Files/dotnet/gcc-ranlib16.com"
+      - "C:/Program Files/dotnet/gcc-ranlib16.exe"
+      - "C:/Program Files/dotnet/gcc-ranlib16"
+      - "C:/Program Files/Git/cmd/gcc-ranlib16.com"
+      - "C:/Program Files/Git/cmd/gcc-ranlib16.exe"
+      - "C:/Program Files/Git/cmd/gcc-ranlib16"
+      - "C:/Program Files/CMake/bin/gcc-ranlib16.com"
+      - "C:/Program Files/CMake/bin/gcc-ranlib16.exe"
+      - "C:/Program Files/CMake/bin/gcc-ranlib16"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/gcc-ranlib16.com"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/gcc-ranlib16.exe"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/gcc-ranlib16"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib16.com"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib16.exe"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib16"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ranlib16.com"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ranlib16.exe"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ranlib16"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib16.com"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib16.exe"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib16"
+      - "C:/raylib/w64devkit/bin/gcc-ranlib.com"
+    found: "C:/raylib/w64devkit/bin/gcc-ranlib.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\raylib\\w64devkit\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\alexg\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\raylib\\w64devkit\\bin"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "c:\\Users\\alexg\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeDetermineRCCompiler.cmake:40 (find_program)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/Platform/Windows-GNU.cmake:167 (enable_language)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/Platform/Windows-GNU-CXX.cmake:2 (__windows_compiler_gnu)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeCXXInformation.cmake:48 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_RC_COMPILER"
+    description: "RC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "windres"
+      - "windres"
+    candidate_directories:
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/raylib/w64devkit/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/raylib/w64devkit/bin/"
+      - "C:/raylib/w64devkit/sbin/"
+      - "C:/raylib/w64devkit/"
+      - "C:/Program Files (x86)/Puzzle8/bin/"
+      - "C:/Program Files (x86)/Puzzle8/sbin/"
+      - "C:/Program Files (x86)/Puzzle8/"
+    searched_directories:
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/windres.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/windres.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/windres"
+      - "C:/Windows/System32/windres.com"
+      - "C:/Windows/System32/windres.exe"
+      - "C:/Windows/System32/windres"
+      - "C:/Windows/windres.com"
+      - "C:/Windows/windres.exe"
+      - "C:/Windows/windres"
+      - "C:/Windows/System32/wbem/windres.com"
+      - "C:/Windows/System32/wbem/windres.exe"
+      - "C:/Windows/System32/wbem/windres"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/windres.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/windres.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/windres"
+      - "C:/Windows/System32/OpenSSH/windres.com"
+      - "C:/Windows/System32/OpenSSH/windres.exe"
+      - "C:/Windows/System32/OpenSSH/windres"
+      - "C:/Program Files/dotnet/windres.com"
+      - "C:/Program Files/dotnet/windres.exe"
+      - "C:/Program Files/dotnet/windres"
+      - "C:/raylib/w64devkit/bin/windres.com"
+    found: "C:/raylib/w64devkit/bin/windres.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\raylib\\w64devkit\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\alexg\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\raylib\\w64devkit\\bin"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "c:\\Users\\alexg\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/Puzzle8"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/raylib/w64devkit"
+        - "C:/Program Files (x86)/Puzzle8"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:123 (try_compile)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "C:/raylib/Proyecto_Serna/build2/CMakeFiles/CMakeScratch/TryCompile-02o028"
+      binary: "C:/raylib/Proyecto_Serna/build2/CMakeFiles/CMakeScratch/TryCompile-02o028"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: false
+      stdout: |
+        Change Dir: 'C:/raylib/Proyecto_Serna/build2/CMakeFiles/CMakeScratch/TryCompile-02o028'
+        
+        Run Build Command(s): C:/raylib/w64devkit/bin/cmake.exe -E env VERBOSE=1 C:/raylib/w64devkit/bin/mingw32-make.exe -f Makefile cmTC_356c1/fast
+        make  -f CMakeFiles\\cmTC_356c1.dir\\build.make CMakeFiles/cmTC_356c1.dir/build
+        make[1]: Entering directory 'C:/raylib/Proyecto_Serna/build2/CMakeFiles/CMakeScratch/TryCompile-02o028'
+        Building CXX object CMakeFiles/cmTC_356c1.dir/CMakeCXXCompilerABI.cpp.obj
+        C:\\raylib\\w64devkit\\bin\\g++.exe   -v -o CMakeFiles\\cmTC_356c1.dir\\CMakeCXXCompilerABI.cpp.obj -c C:\\raylib\\w64devkit\\share\\cmake-4.4\\Modules\\CMakeCXXCompilerABI.cpp
+        Using built-in specs.
+        COLLECT_GCC=C:\\raylib\\w64devkit\\bin\\g++.exe
+        Target: x86_64-w64-mingw32
+        Configured with: /dl/gcc/configure --prefix=/w64devkit --with-sysroot=/w64devkit --with-native-system-header-dir=/include --with-arch-32=pentium4 --enable-multilib --target=x86_64-w64-mingw32 --host=x86_64-w64-mingw32 --enable-static --disable-shared --with-pic --with-gmp=/deps --with-mpc=/deps --with-mpfr=/deps --enable-languages=c,c++,fortran --enable-libgomp --enable-threads=posix --enable-tls --enable-version-specific-runtime-libs --disable-libstdcxx-verbose --disable-dependency-tracking --disable-lto --disable-nls --disable-win32-registry --enable-mingw-wildcard CFLAGS_FOR_TARGET=-O2 CXXFLAGS_FOR_TARGET=-O2 LDFLAGS_FOR_TARGET=-s CFLAGS=-O2 CXXFLAGS=-O2 LDFLAGS=-s
+        Thread model: posix
+        Supported LTO compression algorithms: zlib
+        gcc version 16.2.0 (GCC) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_356c1.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles\\cmTC_356c1.dir\\'
+         C:/raylib/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.2.0/cc1plus.exe -quiet -v -iprefix C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/ -isysroot C:/raylib/w64devkit/bin/../../w64devkit -D_REENTRANT C:\\raylib\\w64devkit\\share\\cmake-4.4\\Modules\\CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles\\cmTC_356c1.dir\\ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o C:\\Users\\alexg\\AppData\\Local\\Temp\\cc7cqw4h.s
+        GNU C++20 (GCC) version 16.2.0 (x86_64-w64-mingw32)
+        	compiled by GNU C version 16.2.0, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.4.1, isl version none
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/include"
+        ignoring duplicate directory "C:/raylib/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/include/c++"
+        ignoring duplicate directory "C:/raylib/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/include/c++/x86_64-w64-mingw32"
+        ignoring duplicate directory "C:/raylib/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/include/c++/backward"
+        ignoring duplicate directory "C:/raylib/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/include"
+        ignoring duplicate directory "C:/raylib/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/include-fixed"
+        ignoring nonexistent directory "C:/raylib/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/include/c++
+         C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/include/c++/x86_64-w64-mingw32
+         C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/include/c++/backward
+         C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/include
+         C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/include-fixed
+         C:/raylib/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include
+        End of search list.
+        Compiler executable checksum: cf47552918dd0aae00bdcc39361f59b0
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_356c1.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles\\cmTC_356c1.dir\\'
+         C:/raylib/w64devkit/bin/as.exe -v -o CMakeFiles\\cmTC_356c1.dir\\CMakeCXXCompilerABI.cpp.obj C:\\Users\\alexg\\AppData\\Local\\Temp\\cc7cqw4h.s
+        GNU assembler version 2.47 (x86_64-w64-mingw32) using BFD version (GNU Binutils) 2.47.20260726
+        COMPILER_PATH=C:/raylib/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.2.0/;C:/raylib/w64devkit/bin/../libexec/gcc/;C:/raylib/w64devkit/bin/
+        LIBRARY_PATH=C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/;C:/raylib/w64devkit/bin/../lib/gcc/;C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/;C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_356c1.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles\\cmTC_356c1.dir\\CMakeCXXCompilerABI.cpp.'
+        Linking CXX executable cmTC_356c1.exe
+        C:\\raylib\\w64devkit\\bin\\cmake.exe -E cmake_link_script CMakeFiles\\cmTC_356c1.dir\\link.txt --verbose=1
+        Using built-in specs.
+        COLLECT_GCC=C:\\raylib\\w64devkit\\bin\\g++.exe
+        COLLECT_LTO_WRAPPER=C:/raylib/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe
+        Target: x86_64-w64-mingw32
+        Configured with: /dl/gcc/configure --prefix=/w64devkit --with-sysroot=/w64devkit --with-native-system-header-dir=/include --with-arch-32=pentium4 --enable-multilib --target=x86_64-w64-mingw32 --host=x86_64-w64-mingw32 --enable-static --disable-shared --with-pic --with-gmp=/deps --with-mpc=/deps --with-mpfr=/deps --enable-languages=c,c++,fortran --enable-libgomp --enable-threads=posix --enable-tls --enable-version-specific-runtime-libs --disable-libstdcxx-verbose --disable-dependency-tracking --disable-lto --disable-nls --disable-win32-registry --enable-mingw-wildcard CFLAGS_FOR_TARGET=-O2 CXXFLAGS_FOR_TARGET=-O2 LDFLAGS_FOR_TARGET=-s CFLAGS=-O2 CXXFLAGS=-O2 LDFLAGS=-s
+        Thread model: posix
+        Supported LTO compression algorithms: zlib
+        gcc version 16.2.0 (GCC) 
+        COMPILER_PATH=C:/raylib/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.2.0/;C:/raylib/w64devkit/bin/../libexec/gcc/;C:/raylib/w64devkit/bin/
+        LIBRARY_PATH=C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/;C:/raylib/w64devkit/bin/../lib/gcc/;C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/;C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_356c1.exe' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_356c1.'
+         C:/raylib/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.2.0/collect2.exe --sysroot=C:/raylib/w64devkit/bin/../../w64devkit -m i386pep -Bdynamic -o cmTC_356c1.exe C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/raylib/w64devkit/bin/../lib/gcc -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -v --whole-archive CMakeFiles\\cmTC_356c1.dir/objects.a --no-whole-archive --out-implib libcmTC_356c1.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o
+        collect2 version 16.2.0
+        C:/raylib/w64devkit/bin/ld.exe --sysroot=C:/raylib/w64devkit/bin/../../w64devkit -m i386pep -Bdynamic -o cmTC_356c1.exe C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/raylib/w64devkit/bin/../lib/gcc -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -v --whole-archive CMakeFiles\\cmTC_356c1.dir/objects.a --no-whole-archive --out-implib libcmTC_356c1.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o
+        GNU ld (GNU Binutils) 2.47.20260726
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_356c1.exe' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_356c1.'
+        C:\\raylib\\w64devkit\\bin\\cmake.exe -E rm -f CMakeFiles\\cmTC_356c1.dir/objects.a
+        C:\\raylib\\w64devkit\\bin\\ar.exe qc CMakeFiles\\cmTC_356c1.dir/objects.a @CMakeFiles\\cmTC_356c1.dir\\objects1.rsp
+        C:\\raylib\\w64devkit\\bin\\g++.exe  -v -Wl,-v -Wl,--whole-archive CMakeFiles\\cmTC_356c1.dir/objects.a -Wl,--no-whole-archive -o cmTC_356c1.exe -Wl,--out-implib,libcmTC_356c1.dll.a -Wl,--major-image-version,0,--minor-image-version,0
+        make[1]: Leaving directory 'C:/raylib/Proyecto_Serna/build2/CMakeFiles/CMakeScratch/TryCompile-02o028'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:255 (message)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/include/c++]
+          add: [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/include/c++/x86_64-w64-mingw32]
+          add: [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/include/c++/backward]
+          add: [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/include]
+          add: [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/include-fixed]
+          add: [C:/raylib/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include]
+        end of search list found
+        collapse include dir [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/include/c++] ==> [C:/raylib/w64devkit/lib/gcc/x86_64-w64-mingw32/16.2.0/include/c++]
+        collapse include dir [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/include/c++/x86_64-w64-mingw32] ==> [C:/raylib/w64devkit/lib/gcc/x86_64-w64-mingw32/16.2.0/include/c++/x86_64-w64-mingw32]
+        collapse include dir [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/include/c++/backward] ==> [C:/raylib/w64devkit/lib/gcc/x86_64-w64-mingw32/16.2.0/include/c++/backward]
+        collapse include dir [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/include] ==> [C:/raylib/w64devkit/lib/gcc/x86_64-w64-mingw32/16.2.0/include]
+        collapse include dir [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/include-fixed] ==> [C:/raylib/w64devkit/lib/gcc/x86_64-w64-mingw32/16.2.0/include-fixed]
+        collapse include dir [C:/raylib/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include] ==> [C:/raylib/w64devkit/include]
+        implicit include dirs: [C:/raylib/w64devkit/lib/gcc/x86_64-w64-mingw32/16.2.0/include/c++;C:/raylib/w64devkit/lib/gcc/x86_64-w64-mingw32/16.2.0/include/c++/x86_64-w64-mingw32;C:/raylib/w64devkit/lib/gcc/x86_64-w64-mingw32/16.2.0/include/c++/backward;C:/raylib/w64devkit/lib/gcc/x86_64-w64-mingw32/16.2.0/include;C:/raylib/w64devkit/lib/gcc/x86_64-w64-mingw32/16.2.0/include-fixed;C:/raylib/w64devkit/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:291 (message)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild))("|,| |$)]
+        ignore line: [Change Dir: 'C:/raylib/Proyecto_Serna/build2/CMakeFiles/CMakeScratch/TryCompile-02o028']
+        ignore line: []
+        ignore line: [Run Build Command(s): C:/raylib/w64devkit/bin/cmake.exe -E env VERBOSE=1 C:/raylib/w64devkit/bin/mingw32-make.exe -f Makefile cmTC_356c1/fast]
+        ignore line: [make  -f CMakeFiles\\cmTC_356c1.dir\\build.make CMakeFiles/cmTC_356c1.dir/build]
+        ignore line: [make[1]: Entering directory 'C:/raylib/Proyecto_Serna/build2/CMakeFiles/CMakeScratch/TryCompile-02o028']
+        ignore line: [Building CXX object CMakeFiles/cmTC_356c1.dir/CMakeCXXCompilerABI.cpp.obj]
+        ignore line: [C:\\raylib\\w64devkit\\bin\\g++.exe   -v -o CMakeFiles\\cmTC_356c1.dir\\CMakeCXXCompilerABI.cpp.obj -c C:\\raylib\\w64devkit\\share\\cmake-4.4\\Modules\\CMakeCXXCompilerABI.cpp]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=C:\\raylib\\w64devkit\\bin\\g++.exe]
+        ignore line: [Target: x86_64-w64-mingw32]
+        ignore line: [Configured with: /dl/gcc/configure --prefix=/w64devkit --with-sysroot=/w64devkit --with-native-system-header-dir=/include --with-arch-32=pentium4 --enable-multilib --target=x86_64-w64-mingw32 --host=x86_64-w64-mingw32 --enable-static --disable-shared --with-pic --with-gmp=/deps --with-mpc=/deps --with-mpfr=/deps --enable-languages=c c++ fortran --enable-libgomp --enable-threads=posix --enable-tls --enable-version-specific-runtime-libs --disable-libstdcxx-verbose --disable-dependency-tracking --disable-lto --disable-nls --disable-win32-registry --enable-mingw-wildcard CFLAGS_FOR_TARGET=-O2 CXXFLAGS_FOR_TARGET=-O2 LDFLAGS_FOR_TARGET=-s CFLAGS=-O2 CXXFLAGS=-O2 LDFLAGS=-s]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib]
+        ignore line: [gcc version 16.2.0 (GCC) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_356c1.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles\\cmTC_356c1.dir\\']
+        ignore line: [ C:/raylib/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.2.0/cc1plus.exe -quiet -v -iprefix C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/ -isysroot C:/raylib/w64devkit/bin/../../w64devkit -D_REENTRANT C:\\raylib\\w64devkit\\share\\cmake-4.4\\Modules\\CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles\\cmTC_356c1.dir\\ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o C:\\Users\\alexg\\AppData\\Local\\Temp\\cc7cqw4h.s]
+        ignore line: [GNU C++20 (GCC) version 16.2.0 (x86_64-w64-mingw32)]
+        ignore line: [	compiled by GNU C version 16.2.0  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.4.1  isl version none]
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/include"]
+        ignore line: [ignoring duplicate directory "C:/raylib/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/include/c++"]
+        ignore line: [ignoring duplicate directory "C:/raylib/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/include/c++/x86_64-w64-mingw32"]
+        ignore line: [ignoring duplicate directory "C:/raylib/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/include/c++/backward"]
+        ignore line: [ignoring duplicate directory "C:/raylib/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/include"]
+        ignore line: [ignoring duplicate directory "C:/raylib/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/include-fixed"]
+        ignore line: [ignoring nonexistent directory "C:/raylib/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/include/c++]
+        ignore line: [ C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/include/c++/x86_64-w64-mingw32]
+        ignore line: [ C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/include/c++/backward]
+        ignore line: [ C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/include]
+        ignore line: [ C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/include-fixed]
+        ignore line: [ C:/raylib/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: cf47552918dd0aae00bdcc39361f59b0]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_356c1.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles\\cmTC_356c1.dir\\']
+        ignore line: [ C:/raylib/w64devkit/bin/as.exe -v -o CMakeFiles\\cmTC_356c1.dir\\CMakeCXXCompilerABI.cpp.obj C:\\Users\\alexg\\AppData\\Local\\Temp\\cc7cqw4h.s]
+        ignore line: [GNU assembler version 2.47 (x86_64-w64-mingw32) using BFD version (GNU Binutils) 2.47.20260726]
+        ignore line: [COMPILER_PATH=C:/raylib/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.2.0/]
+        ignore line: [C:/raylib/w64devkit/bin/../libexec/gcc/]
+        ignore line: [C:/raylib/w64devkit/bin/]
+        ignore line: [LIBRARY_PATH=C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/]
+        ignore line: [C:/raylib/w64devkit/bin/../lib/gcc/]
+        ignore line: [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/]
+        ignore line: [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_356c1.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles\\cmTC_356c1.dir\\CMakeCXXCompilerABI.cpp.']
+        ignore line: [Linking CXX executable cmTC_356c1.exe]
+        ignore line: [C:\\raylib\\w64devkit\\bin\\cmake.exe -E cmake_link_script CMakeFiles\\cmTC_356c1.dir\\link.txt --verbose=1]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=C:\\raylib\\w64devkit\\bin\\g++.exe]
+        ignore line: [COLLECT_LTO_WRAPPER=C:/raylib/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe]
+        ignore line: [Target: x86_64-w64-mingw32]
+        ignore line: [Configured with: /dl/gcc/configure --prefix=/w64devkit --with-sysroot=/w64devkit --with-native-system-header-dir=/include --with-arch-32=pentium4 --enable-multilib --target=x86_64-w64-mingw32 --host=x86_64-w64-mingw32 --enable-static --disable-shared --with-pic --with-gmp=/deps --with-mpc=/deps --with-mpfr=/deps --enable-languages=c c++ fortran --enable-libgomp --enable-threads=posix --enable-tls --enable-version-specific-runtime-libs --disable-libstdcxx-verbose --disable-dependency-tracking --disable-lto --disable-nls --disable-win32-registry --enable-mingw-wildcard CFLAGS_FOR_TARGET=-O2 CXXFLAGS_FOR_TARGET=-O2 LDFLAGS_FOR_TARGET=-s CFLAGS=-O2 CXXFLAGS=-O2 LDFLAGS=-s]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib]
+        ignore line: [gcc version 16.2.0 (GCC) ]
+        ignore line: [COMPILER_PATH=C:/raylib/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.2.0/]
+        ignore line: [C:/raylib/w64devkit/bin/../libexec/gcc/]
+        ignore line: [C:/raylib/w64devkit/bin/]
+        ignore line: [LIBRARY_PATH=C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/]
+        ignore line: [C:/raylib/w64devkit/bin/../lib/gcc/]
+        ignore line: [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/]
+        ignore line: [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_356c1.exe' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_356c1.']
+        link line: [ C:/raylib/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.2.0/collect2.exe --sysroot=C:/raylib/w64devkit/bin/../../w64devkit -m i386pep -Bdynamic -o cmTC_356c1.exe C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/raylib/w64devkit/bin/../lib/gcc -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -v --whole-archive CMakeFiles\\cmTC_356c1.dir/objects.a --no-whole-archive --out-implib libcmTC_356c1.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o]
+          arg [C:/raylib/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.2.0/collect2.exe] ==> ignore
+          arg [--sysroot=C:/raylib/w64devkit/bin/../../w64devkit] ==> ignore
+          arg [-m] ==> ignore
+          arg [i386pep] ==> ignore
+          arg [-Bdynamic] ==> search dynamic
+          arg [-o] ==> ignore
+          arg [cmTC_356c1.exe] ==> ignore
+          arg [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o] ==> obj [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o]
+          arg [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o] ==> obj [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o]
+          arg [-LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0] ==> dir [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0]
+          arg [-LC:/raylib/w64devkit/bin/../lib/gcc] ==> dir [C:/raylib/w64devkit/bin/../lib/gcc]
+          arg [-LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib] ==> dir [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib]
+          arg [-LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../..] ==> dir [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../..]
+          arg [-v] ==> ignore
+          arg [--whole-archive] ==> ignore
+          arg [CMakeFiles\\cmTC_356c1.dir/objects.a] ==> ignore
+          arg [--no-whole-archive] ==> ignore
+          arg [--out-implib] ==> ignore
+          arg [libcmTC_356c1.dll.a] ==> ignore
+          arg [--major-image-version] ==> ignore
+          arg [0] ==> ignore
+          arg [--minor-image-version] ==> ignore
+          arg [0] ==> ignore
+          arg [-lstdc++] ==> lib [stdc++]
+          arg [-lmingw32] ==> lib [mingw32]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lmingwex] ==> lib [mingwex]
+          arg [-lmsvcrt] ==> lib [msvcrt]
+          arg [-lkernel32] ==> lib [kernel32]
+          arg [-lpthread] ==> lib [pthread]
+          arg [-ladvapi32] ==> lib [advapi32]
+          arg [-lshell32] ==> lib [shell32]
+          arg [-luser32] ==> lib [user32]
+          arg [-lkernel32] ==> lib [kernel32]
+          arg [-lmingw32] ==> lib [mingw32]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lmingwex] ==> lib [mingwex]
+          arg [-lmsvcrt] ==> lib [msvcrt]
+          arg [-lkernel32] ==> lib [kernel32]
+          arg [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o] ==> obj [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o]
+        ignore line: [collect2 version 16.2.0]
+        link line: [C:/raylib/w64devkit/bin/ld.exe --sysroot=C:/raylib/w64devkit/bin/../../w64devkit -m i386pep -Bdynamic -o cmTC_356c1.exe C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/raylib/w64devkit/bin/../lib/gcc -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -v --whole-archive CMakeFiles\\cmTC_356c1.dir/objects.a --no-whole-archive --out-implib libcmTC_356c1.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o] ==> linker [C:/raylib/w64devkit/bin/ld.exe]
+        link line: [C:/raylib/w64devkit/bin/ld.exe --sysroot=C:/raylib/w64devkit/bin/../../w64devkit -m i386pep -Bdynamic -o cmTC_356c1.exe C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/raylib/w64devkit/bin/../lib/gcc -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -v --whole-archive CMakeFiles\\cmTC_356c1.dir/objects.a --no-whole-archive --out-implib libcmTC_356c1.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o] ==> linker architecture flags [-m;i386pep]
+        ignore line: [C:/raylib/w64devkit/bin/ld.exe --sysroot=C:/raylib/w64devkit/bin/../../w64devkit -m i386pep -Bdynamic -o cmTC_356c1.exe C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/raylib/w64devkit/bin/../lib/gcc -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -v --whole-archive CMakeFiles\\cmTC_356c1.dir/objects.a --no-whole-archive --out-implib libcmTC_356c1.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o]
+        linker tool for 'CXX': C:/raylib/w64devkit/bin/ld.exe -m;i386pep
+        remove lib [msvcrt]
+        remove lib [msvcrt]
+        collapse obj [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o] ==> [C:/raylib/w64devkit/lib/crt2.o]
+        collapse obj [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o] ==> [C:/raylib/w64devkit/lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o]
+        collapse obj [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o] ==> [C:/raylib/w64devkit/lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o]
+        collapse library dir [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0] ==> [C:/raylib/w64devkit/lib/gcc/x86_64-w64-mingw32/16.2.0]
+        collapse library dir [C:/raylib/w64devkit/bin/../lib/gcc] ==> [C:/raylib/w64devkit/lib/gcc]
+        collapse library dir [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib] ==> [C:/raylib/w64devkit/lib]
+        collapse library dir [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../..] ==> [C:/raylib/w64devkit/lib]
+        implicit libs: [stdc++;mingw32;gcc;mingwex;kernel32;pthread;advapi32;shell32;user32;kernel32;mingw32;gcc;mingwex;kernel32]
+        implicit objs: [C:/raylib/w64devkit/lib/crt2.o;C:/raylib/w64devkit/lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o;C:/raylib/w64devkit/lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o]
+        implicit dirs: [C:/raylib/w64devkit/lib/gcc/x86_64-w64-mingw32/16.2.0;C:/raylib/w64devkit/lib/gcc;C:/raylib/w64devkit/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:337 (cmake_determine_linker_id)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the CXX compiler's linker: "C:/raylib/w64devkit/bin/ld.exe" "-v"
+      GNU ld (GNU Binutils) 2.47.20260726
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/FindGit.cmake:111 (find_program)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/FetchContent.cmake:1889 (find_package)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/FetchContent.cmake:1622 (__FetchContent_populateSubbuild)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/FetchContent.cmake:2160:EVAL:2 (__FetchContent_doPopulation)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/FetchContent.cmake:2160 (cmake_language)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/FetchContent.cmake:2401 (__FetchContent_Populate)"
+      - "CMakeLists.txt:23 (FetchContent_MakeAvailable)"
+    mode: "program"
+    variable: "GIT_EXECUTABLE"
+    description: "Git command line client"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "git.cmd"
+      - "git"
+    candidate_directories:
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/raylib/w64devkit/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/raylib/w64devkit/bin/"
+      - "C:/raylib/w64devkit/sbin/"
+      - "C:/raylib/w64devkit/"
+      - "C:/Program Files (x86)/Puzzle8/bin/"
+      - "C:/Program Files (x86)/Puzzle8/sbin/"
+      - "C:/Program Files (x86)/Puzzle8/"
+      - "C:/Users/alexg/AppData/Local/Atlassian/SourceTree/git_local/bin/"
+    searched_directories:
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/git.cmd.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/git.cmd.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/git.cmd"
+      - "C:/Windows/System32/git.cmd.com"
+      - "C:/Windows/System32/git.cmd.exe"
+      - "C:/Windows/System32/git.cmd"
+      - "C:/Windows/git.cmd.com"
+      - "C:/Windows/git.cmd.exe"
+      - "C:/Windows/git.cmd"
+      - "C:/Windows/System32/wbem/git.cmd.com"
+      - "C:/Windows/System32/wbem/git.cmd.exe"
+      - "C:/Windows/System32/wbem/git.cmd"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/git.cmd.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/git.cmd.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/git.cmd"
+      - "C:/Windows/System32/OpenSSH/git.cmd.com"
+      - "C:/Windows/System32/OpenSSH/git.cmd.exe"
+      - "C:/Windows/System32/OpenSSH/git.cmd"
+      - "C:/Program Files/dotnet/git.cmd.com"
+      - "C:/Program Files/dotnet/git.cmd.exe"
+      - "C:/Program Files/dotnet/git.cmd"
+      - "C:/raylib/w64devkit/bin/git.cmd.com"
+      - "C:/raylib/w64devkit/bin/git.cmd.exe"
+      - "C:/raylib/w64devkit/bin/git.cmd"
+      - "C:/Program Files/Git/cmd/git.cmd.com"
+      - "C:/Program Files/Git/cmd/git.cmd.exe"
+      - "C:/Program Files/Git/cmd/git.cmd"
+      - "C:/Program Files/CMake/bin/git.cmd.com"
+      - "C:/Program Files/CMake/bin/git.cmd.exe"
+      - "C:/Program Files/CMake/bin/git.cmd"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/git.cmd.com"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/git.cmd.exe"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/git.cmd"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/git.cmd.com"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/git.cmd.exe"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/git.cmd"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/git.cmd.com"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/git.cmd.exe"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/git.cmd"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/git.cmd.com"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/git.cmd.exe"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/git.cmd"
+      - "C:/Program Files/bin/git.cmd.com"
+      - "C:/Program Files/bin/git.cmd.exe"
+      - "C:/Program Files/bin/git.cmd"
+      - "C:/Program Files/sbin/git.cmd.com"
+      - "C:/Program Files/sbin/git.cmd.exe"
+      - "C:/Program Files/sbin/git.cmd"
+      - "C:/Program Files/git.cmd.com"
+      - "C:/Program Files/git.cmd.exe"
+      - "C:/Program Files/git.cmd"
+      - "C:/Program Files (x86)/bin/git.cmd.com"
+      - "C:/Program Files (x86)/bin/git.cmd.exe"
+      - "C:/Program Files (x86)/bin/git.cmd"
+      - "C:/Program Files (x86)/sbin/git.cmd.com"
+      - "C:/Program Files (x86)/sbin/git.cmd.exe"
+      - "C:/Program Files (x86)/sbin/git.cmd"
+      - "C:/Program Files (x86)/git.cmd.com"
+      - "C:/Program Files (x86)/git.cmd.exe"
+      - "C:/Program Files (x86)/git.cmd"
+      - "C:/raylib/w64devkit/bin/git.cmd.com"
+      - "C:/raylib/w64devkit/bin/git.cmd.exe"
+      - "C:/raylib/w64devkit/bin/git.cmd"
+      - "C:/raylib/w64devkit/sbin/git.cmd.com"
+      - "C:/raylib/w64devkit/sbin/git.cmd.exe"
+      - "C:/raylib/w64devkit/sbin/git.cmd"
+      - "C:/raylib/w64devkit/git.cmd.com"
+      - "C:/raylib/w64devkit/git.cmd.exe"
+      - "C:/raylib/w64devkit/git.cmd"
+      - "C:/Program Files (x86)/Puzzle8/bin/git.cmd.com"
+      - "C:/Program Files (x86)/Puzzle8/bin/git.cmd.exe"
+      - "C:/Program Files (x86)/Puzzle8/bin/git.cmd"
+      - "C:/Program Files (x86)/Puzzle8/sbin/git.cmd.com"
+      - "C:/Program Files (x86)/Puzzle8/sbin/git.cmd.exe"
+      - "C:/Program Files (x86)/Puzzle8/sbin/git.cmd"
+      - "C:/Program Files (x86)/Puzzle8/git.cmd.com"
+      - "C:/Program Files (x86)/Puzzle8/git.cmd.exe"
+      - "C:/Program Files (x86)/Puzzle8/git.cmd"
+      - "C:/Users/alexg/AppData/Local/Atlassian/SourceTree/git_local/bin/git.cmd.com"
+      - "C:/Users/alexg/AppData/Local/Atlassian/SourceTree/git_local/bin/git.cmd.exe"
+      - "C:/Users/alexg/AppData/Local/Atlassian/SourceTree/git_local/bin/git.cmd"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/git.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/git.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/git"
+      - "C:/Windows/System32/git.com"
+      - "C:/Windows/System32/git.exe"
+      - "C:/Windows/System32/git"
+      - "C:/Windows/git.com"
+      - "C:/Windows/git.exe"
+      - "C:/Windows/git"
+      - "C:/Windows/System32/wbem/git.com"
+      - "C:/Windows/System32/wbem/git.exe"
+      - "C:/Windows/System32/wbem/git"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/git.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/git.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/git"
+      - "C:/Windows/System32/OpenSSH/git.com"
+      - "C:/Windows/System32/OpenSSH/git.exe"
+      - "C:/Windows/System32/OpenSSH/git"
+      - "C:/Program Files/dotnet/git.com"
+      - "C:/Program Files/dotnet/git.exe"
+      - "C:/Program Files/dotnet/git"
+      - "C:/raylib/w64devkit/bin/git.com"
+      - "C:/raylib/w64devkit/bin/git.exe"
+      - "C:/raylib/w64devkit/bin/git"
+      - "C:/Program Files/Git/cmd/git.com"
+    found: "C:/Program Files/Git/cmd/git.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\raylib\\w64devkit\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\alexg\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\raylib\\w64devkit\\bin"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "c:\\Users\\alexg\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/Puzzle8"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/raylib/w64devkit"
+        - "C:/Program Files (x86)/Puzzle8"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:501 (find_file)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:538 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "build2/_deps/raylib-src/CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/"
+    found: "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\raylib\\w64devkit\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\alexg\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\raylib\\w64devkit\\bin"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "c:\\Users\\alexg\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/Puzzle8"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/raylib/w64devkit"
+        - "C:/Program Files (x86)/Puzzle8"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "build2/_deps/raylib-src/CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: C:/raylib/w64devkit/bin/gcc.exe 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.exe"
+      
+      The C compiler identification is GNU, found in:
+        C:/raylib/Proyecto_Serna/build2/CMakeFiles/4.4.4/CompilerIdC/a.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/Compiler/GNU-FindBinUtils.cmake:18 (find_program)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "build2/_deps/raylib-src/CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER_AR"
+    description: "A wrapper around 'ar' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ar-16.2"
+      - "gcc-ar-16"
+      - "gcc-ar16"
+      - "gcc-ar"
+    candidate_directories:
+      - "C:/raylib/w64devkit/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/raylib/w64devkit/bin/"
+      - "C:/raylib/w64devkit/sbin/"
+      - "C:/raylib/w64devkit/"
+      - "C:/Program Files (x86)/Puzzle8/bin/"
+      - "C:/Program Files (x86)/Puzzle8/sbin/"
+      - "C:/Program Files (x86)/Puzzle8/"
+    searched_directories:
+      - "C:/raylib/w64devkit/bin/gcc-ar-16.2.com"
+      - "C:/raylib/w64devkit/bin/gcc-ar-16.2.exe"
+      - "C:/raylib/w64devkit/bin/gcc-ar-16.2"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ar-16.2.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ar-16.2.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ar-16.2"
+      - "C:/Windows/System32/gcc-ar-16.2.com"
+      - "C:/Windows/System32/gcc-ar-16.2.exe"
+      - "C:/Windows/System32/gcc-ar-16.2"
+      - "C:/Windows/gcc-ar-16.2.com"
+      - "C:/Windows/gcc-ar-16.2.exe"
+      - "C:/Windows/gcc-ar-16.2"
+      - "C:/Windows/System32/wbem/gcc-ar-16.2.com"
+      - "C:/Windows/System32/wbem/gcc-ar-16.2.exe"
+      - "C:/Windows/System32/wbem/gcc-ar-16.2"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar-16.2.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar-16.2.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar-16.2"
+      - "C:/Windows/System32/OpenSSH/gcc-ar-16.2.com"
+      - "C:/Windows/System32/OpenSSH/gcc-ar-16.2.exe"
+      - "C:/Windows/System32/OpenSSH/gcc-ar-16.2"
+      - "C:/Program Files/dotnet/gcc-ar-16.2.com"
+      - "C:/Program Files/dotnet/gcc-ar-16.2.exe"
+      - "C:/Program Files/dotnet/gcc-ar-16.2"
+      - "C:/Program Files/Git/cmd/gcc-ar-16.2.com"
+      - "C:/Program Files/Git/cmd/gcc-ar-16.2.exe"
+      - "C:/Program Files/Git/cmd/gcc-ar-16.2"
+      - "C:/Program Files/CMake/bin/gcc-ar-16.2.com"
+      - "C:/Program Files/CMake/bin/gcc-ar-16.2.exe"
+      - "C:/Program Files/CMake/bin/gcc-ar-16.2"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/gcc-ar-16.2.com"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/gcc-ar-16.2.exe"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/gcc-ar-16.2"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar-16.2.com"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar-16.2.exe"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar-16.2"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ar-16.2.com"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ar-16.2.exe"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ar-16.2"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar-16.2.com"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar-16.2.exe"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar-16.2"
+      - "C:/Program Files/bin/gcc-ar-16.2.com"
+      - "C:/Program Files/bin/gcc-ar-16.2.exe"
+      - "C:/Program Files/bin/gcc-ar-16.2"
+      - "C:/Program Files/sbin/gcc-ar-16.2.com"
+      - "C:/Program Files/sbin/gcc-ar-16.2.exe"
+      - "C:/Program Files/sbin/gcc-ar-16.2"
+      - "C:/Program Files/gcc-ar-16.2.com"
+      - "C:/Program Files/gcc-ar-16.2.exe"
+      - "C:/Program Files/gcc-ar-16.2"
+      - "C:/Program Files (x86)/bin/gcc-ar-16.2.com"
+      - "C:/Program Files (x86)/bin/gcc-ar-16.2.exe"
+      - "C:/Program Files (x86)/bin/gcc-ar-16.2"
+      - "C:/Program Files (x86)/sbin/gcc-ar-16.2.com"
+      - "C:/Program Files (x86)/sbin/gcc-ar-16.2.exe"
+      - "C:/Program Files (x86)/sbin/gcc-ar-16.2"
+      - "C:/Program Files (x86)/gcc-ar-16.2.com"
+      - "C:/Program Files (x86)/gcc-ar-16.2.exe"
+      - "C:/Program Files (x86)/gcc-ar-16.2"
+      - "C:/raylib/w64devkit/bin/gcc-ar-16.2.com"
+      - "C:/raylib/w64devkit/bin/gcc-ar-16.2.exe"
+      - "C:/raylib/w64devkit/bin/gcc-ar-16.2"
+      - "C:/raylib/w64devkit/sbin/gcc-ar-16.2.com"
+      - "C:/raylib/w64devkit/sbin/gcc-ar-16.2.exe"
+      - "C:/raylib/w64devkit/sbin/gcc-ar-16.2"
+      - "C:/raylib/w64devkit/gcc-ar-16.2.com"
+      - "C:/raylib/w64devkit/gcc-ar-16.2.exe"
+      - "C:/raylib/w64devkit/gcc-ar-16.2"
+      - "C:/Program Files (x86)/Puzzle8/bin/gcc-ar-16.2.com"
+      - "C:/Program Files (x86)/Puzzle8/bin/gcc-ar-16.2.exe"
+      - "C:/Program Files (x86)/Puzzle8/bin/gcc-ar-16.2"
+      - "C:/Program Files (x86)/Puzzle8/sbin/gcc-ar-16.2.com"
+      - "C:/Program Files (x86)/Puzzle8/sbin/gcc-ar-16.2.exe"
+      - "C:/Program Files (x86)/Puzzle8/sbin/gcc-ar-16.2"
+      - "C:/Program Files (x86)/Puzzle8/gcc-ar-16.2.com"
+      - "C:/Program Files (x86)/Puzzle8/gcc-ar-16.2.exe"
+      - "C:/Program Files (x86)/Puzzle8/gcc-ar-16.2"
+      - "C:/raylib/w64devkit/bin/gcc-ar-16.com"
+      - "C:/raylib/w64devkit/bin/gcc-ar-16.exe"
+      - "C:/raylib/w64devkit/bin/gcc-ar-16"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ar-16.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ar-16.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ar-16"
+      - "C:/Windows/System32/gcc-ar-16.com"
+      - "C:/Windows/System32/gcc-ar-16.exe"
+      - "C:/Windows/System32/gcc-ar-16"
+      - "C:/Windows/gcc-ar-16.com"
+      - "C:/Windows/gcc-ar-16.exe"
+      - "C:/Windows/gcc-ar-16"
+      - "C:/Windows/System32/wbem/gcc-ar-16.com"
+      - "C:/Windows/System32/wbem/gcc-ar-16.exe"
+      - "C:/Windows/System32/wbem/gcc-ar-16"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar-16.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar-16.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar-16"
+      - "C:/Windows/System32/OpenSSH/gcc-ar-16.com"
+      - "C:/Windows/System32/OpenSSH/gcc-ar-16.exe"
+      - "C:/Windows/System32/OpenSSH/gcc-ar-16"
+      - "C:/Program Files/dotnet/gcc-ar-16.com"
+      - "C:/Program Files/dotnet/gcc-ar-16.exe"
+      - "C:/Program Files/dotnet/gcc-ar-16"
+      - "C:/Program Files/Git/cmd/gcc-ar-16.com"
+      - "C:/Program Files/Git/cmd/gcc-ar-16.exe"
+      - "C:/Program Files/Git/cmd/gcc-ar-16"
+      - "C:/Program Files/CMake/bin/gcc-ar-16.com"
+      - "C:/Program Files/CMake/bin/gcc-ar-16.exe"
+      - "C:/Program Files/CMake/bin/gcc-ar-16"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/gcc-ar-16.com"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/gcc-ar-16.exe"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/gcc-ar-16"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar-16.com"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar-16.exe"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar-16"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ar-16.com"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ar-16.exe"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ar-16"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar-16.com"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar-16.exe"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar-16"
+      - "C:/Program Files/bin/gcc-ar-16.com"
+      - "C:/Program Files/bin/gcc-ar-16.exe"
+      - "C:/Program Files/bin/gcc-ar-16"
+      - "C:/Program Files/sbin/gcc-ar-16.com"
+      - "C:/Program Files/sbin/gcc-ar-16.exe"
+      - "C:/Program Files/sbin/gcc-ar-16"
+      - "C:/Program Files/gcc-ar-16.com"
+      - "C:/Program Files/gcc-ar-16.exe"
+      - "C:/Program Files/gcc-ar-16"
+      - "C:/Program Files (x86)/bin/gcc-ar-16.com"
+      - "C:/Program Files (x86)/bin/gcc-ar-16.exe"
+      - "C:/Program Files (x86)/bin/gcc-ar-16"
+      - "C:/Program Files (x86)/sbin/gcc-ar-16.com"
+      - "C:/Program Files (x86)/sbin/gcc-ar-16.exe"
+      - "C:/Program Files (x86)/sbin/gcc-ar-16"
+      - "C:/Program Files (x86)/gcc-ar-16.com"
+      - "C:/Program Files (x86)/gcc-ar-16.exe"
+      - "C:/Program Files (x86)/gcc-ar-16"
+      - "C:/raylib/w64devkit/bin/gcc-ar-16.com"
+      - "C:/raylib/w64devkit/bin/gcc-ar-16.exe"
+      - "C:/raylib/w64devkit/bin/gcc-ar-16"
+      - "C:/raylib/w64devkit/sbin/gcc-ar-16.com"
+      - "C:/raylib/w64devkit/sbin/gcc-ar-16.exe"
+      - "C:/raylib/w64devkit/sbin/gcc-ar-16"
+      - "C:/raylib/w64devkit/gcc-ar-16.com"
+      - "C:/raylib/w64devkit/gcc-ar-16.exe"
+      - "C:/raylib/w64devkit/gcc-ar-16"
+      - "C:/Program Files (x86)/Puzzle8/bin/gcc-ar-16.com"
+      - "C:/Program Files (x86)/Puzzle8/bin/gcc-ar-16.exe"
+      - "C:/Program Files (x86)/Puzzle8/bin/gcc-ar-16"
+      - "C:/Program Files (x86)/Puzzle8/sbin/gcc-ar-16.com"
+      - "C:/Program Files (x86)/Puzzle8/sbin/gcc-ar-16.exe"
+      - "C:/Program Files (x86)/Puzzle8/sbin/gcc-ar-16"
+      - "C:/Program Files (x86)/Puzzle8/gcc-ar-16.com"
+      - "C:/Program Files (x86)/Puzzle8/gcc-ar-16.exe"
+      - "C:/Program Files (x86)/Puzzle8/gcc-ar-16"
+      - "C:/raylib/w64devkit/bin/gcc-ar16.com"
+      - "C:/raylib/w64devkit/bin/gcc-ar16.exe"
+      - "C:/raylib/w64devkit/bin/gcc-ar16"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ar16.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ar16.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ar16"
+      - "C:/Windows/System32/gcc-ar16.com"
+      - "C:/Windows/System32/gcc-ar16.exe"
+      - "C:/Windows/System32/gcc-ar16"
+      - "C:/Windows/gcc-ar16.com"
+      - "C:/Windows/gcc-ar16.exe"
+      - "C:/Windows/gcc-ar16"
+      - "C:/Windows/System32/wbem/gcc-ar16.com"
+      - "C:/Windows/System32/wbem/gcc-ar16.exe"
+      - "C:/Windows/System32/wbem/gcc-ar16"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar16.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar16.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar16"
+      - "C:/Windows/System32/OpenSSH/gcc-ar16.com"
+      - "C:/Windows/System32/OpenSSH/gcc-ar16.exe"
+      - "C:/Windows/System32/OpenSSH/gcc-ar16"
+      - "C:/Program Files/dotnet/gcc-ar16.com"
+      - "C:/Program Files/dotnet/gcc-ar16.exe"
+      - "C:/Program Files/dotnet/gcc-ar16"
+      - "C:/Program Files/Git/cmd/gcc-ar16.com"
+      - "C:/Program Files/Git/cmd/gcc-ar16.exe"
+      - "C:/Program Files/Git/cmd/gcc-ar16"
+      - "C:/Program Files/CMake/bin/gcc-ar16.com"
+      - "C:/Program Files/CMake/bin/gcc-ar16.exe"
+      - "C:/Program Files/CMake/bin/gcc-ar16"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/gcc-ar16.com"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/gcc-ar16.exe"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/gcc-ar16"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar16.com"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar16.exe"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar16"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ar16.com"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ar16.exe"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ar16"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar16.com"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar16.exe"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar16"
+      - "C:/Program Files/bin/gcc-ar16.com"
+      - "C:/Program Files/bin/gcc-ar16.exe"
+      - "C:/Program Files/bin/gcc-ar16"
+      - "C:/Program Files/sbin/gcc-ar16.com"
+      - "C:/Program Files/sbin/gcc-ar16.exe"
+      - "C:/Program Files/sbin/gcc-ar16"
+      - "C:/Program Files/gcc-ar16.com"
+      - "C:/Program Files/gcc-ar16.exe"
+      - "C:/Program Files/gcc-ar16"
+      - "C:/Program Files (x86)/bin/gcc-ar16.com"
+      - "C:/Program Files (x86)/bin/gcc-ar16.exe"
+      - "C:/Program Files (x86)/bin/gcc-ar16"
+      - "C:/Program Files (x86)/sbin/gcc-ar16.com"
+      - "C:/Program Files (x86)/sbin/gcc-ar16.exe"
+      - "C:/Program Files (x86)/sbin/gcc-ar16"
+      - "C:/Program Files (x86)/gcc-ar16.com"
+      - "C:/Program Files (x86)/gcc-ar16.exe"
+      - "C:/Program Files (x86)/gcc-ar16"
+      - "C:/raylib/w64devkit/bin/gcc-ar16.com"
+      - "C:/raylib/w64devkit/bin/gcc-ar16.exe"
+      - "C:/raylib/w64devkit/bin/gcc-ar16"
+      - "C:/raylib/w64devkit/sbin/gcc-ar16.com"
+      - "C:/raylib/w64devkit/sbin/gcc-ar16.exe"
+      - "C:/raylib/w64devkit/sbin/gcc-ar16"
+      - "C:/raylib/w64devkit/gcc-ar16.com"
+      - "C:/raylib/w64devkit/gcc-ar16.exe"
+      - "C:/raylib/w64devkit/gcc-ar16"
+      - "C:/Program Files (x86)/Puzzle8/bin/gcc-ar16.com"
+      - "C:/Program Files (x86)/Puzzle8/bin/gcc-ar16.exe"
+      - "C:/Program Files (x86)/Puzzle8/bin/gcc-ar16"
+      - "C:/Program Files (x86)/Puzzle8/sbin/gcc-ar16.com"
+      - "C:/Program Files (x86)/Puzzle8/sbin/gcc-ar16.exe"
+      - "C:/Program Files (x86)/Puzzle8/sbin/gcc-ar16"
+      - "C:/Program Files (x86)/Puzzle8/gcc-ar16.com"
+      - "C:/Program Files (x86)/Puzzle8/gcc-ar16.exe"
+      - "C:/Program Files (x86)/Puzzle8/gcc-ar16"
+      - "C:/raylib/w64devkit/bin/gcc-ar.com"
+    found: "C:/raylib/w64devkit/bin/gcc-ar.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\raylib\\w64devkit\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\alexg\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\raylib\\w64devkit\\bin"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "c:\\Users\\alexg\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/Puzzle8"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/raylib/w64devkit"
+        - "C:/Program Files (x86)/Puzzle8"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/Compiler/GNU-FindBinUtils.cmake:30 (find_program)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "build2/_deps/raylib-src/CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER_RANLIB"
+    description: "A wrapper around 'ranlib' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ranlib-16.2"
+      - "gcc-ranlib-16"
+      - "gcc-ranlib16"
+      - "gcc-ranlib"
+    candidate_directories:
+      - "C:/raylib/w64devkit/bin/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/raylib/w64devkit/bin/"
+      - "C:/raylib/w64devkit/sbin/"
+      - "C:/raylib/w64devkit/"
+      - "C:/Program Files (x86)/Puzzle8/bin/"
+      - "C:/Program Files (x86)/Puzzle8/sbin/"
+      - "C:/Program Files (x86)/Puzzle8/"
+    searched_directories:
+      - "C:/raylib/w64devkit/bin/gcc-ranlib-16.2.com"
+      - "C:/raylib/w64devkit/bin/gcc-ranlib-16.2.exe"
+      - "C:/raylib/w64devkit/bin/gcc-ranlib-16.2"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ranlib-16.2.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ranlib-16.2.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ranlib-16.2"
+      - "C:/Windows/System32/gcc-ranlib-16.2.com"
+      - "C:/Windows/System32/gcc-ranlib-16.2.exe"
+      - "C:/Windows/System32/gcc-ranlib-16.2"
+      - "C:/Windows/gcc-ranlib-16.2.com"
+      - "C:/Windows/gcc-ranlib-16.2.exe"
+      - "C:/Windows/gcc-ranlib-16.2"
+      - "C:/Windows/System32/wbem/gcc-ranlib-16.2.com"
+      - "C:/Windows/System32/wbem/gcc-ranlib-16.2.exe"
+      - "C:/Windows/System32/wbem/gcc-ranlib-16.2"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib-16.2.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib-16.2.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib-16.2"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib-16.2.com"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib-16.2.exe"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib-16.2"
+      - "C:/Program Files/dotnet/gcc-ranlib-16.2.com"
+      - "C:/Program Files/dotnet/gcc-ranlib-16.2.exe"
+      - "C:/Program Files/dotnet/gcc-ranlib-16.2"
+      - "C:/Program Files/Git/cmd/gcc-ranlib-16.2.com"
+      - "C:/Program Files/Git/cmd/gcc-ranlib-16.2.exe"
+      - "C:/Program Files/Git/cmd/gcc-ranlib-16.2"
+      - "C:/Program Files/CMake/bin/gcc-ranlib-16.2.com"
+      - "C:/Program Files/CMake/bin/gcc-ranlib-16.2.exe"
+      - "C:/Program Files/CMake/bin/gcc-ranlib-16.2"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-16.2.com"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-16.2.exe"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-16.2"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib-16.2.com"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib-16.2.exe"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib-16.2"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ranlib-16.2.com"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ranlib-16.2.exe"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ranlib-16.2"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib-16.2.com"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib-16.2.exe"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib-16.2"
+      - "C:/Program Files/bin/gcc-ranlib-16.2.com"
+      - "C:/Program Files/bin/gcc-ranlib-16.2.exe"
+      - "C:/Program Files/bin/gcc-ranlib-16.2"
+      - "C:/Program Files/sbin/gcc-ranlib-16.2.com"
+      - "C:/Program Files/sbin/gcc-ranlib-16.2.exe"
+      - "C:/Program Files/sbin/gcc-ranlib-16.2"
+      - "C:/Program Files/gcc-ranlib-16.2.com"
+      - "C:/Program Files/gcc-ranlib-16.2.exe"
+      - "C:/Program Files/gcc-ranlib-16.2"
+      - "C:/Program Files (x86)/bin/gcc-ranlib-16.2.com"
+      - "C:/Program Files (x86)/bin/gcc-ranlib-16.2.exe"
+      - "C:/Program Files (x86)/bin/gcc-ranlib-16.2"
+      - "C:/Program Files (x86)/sbin/gcc-ranlib-16.2.com"
+      - "C:/Program Files (x86)/sbin/gcc-ranlib-16.2.exe"
+      - "C:/Program Files (x86)/sbin/gcc-ranlib-16.2"
+      - "C:/Program Files (x86)/gcc-ranlib-16.2.com"
+      - "C:/Program Files (x86)/gcc-ranlib-16.2.exe"
+      - "C:/Program Files (x86)/gcc-ranlib-16.2"
+      - "C:/raylib/w64devkit/bin/gcc-ranlib-16.2.com"
+      - "C:/raylib/w64devkit/bin/gcc-ranlib-16.2.exe"
+      - "C:/raylib/w64devkit/bin/gcc-ranlib-16.2"
+      - "C:/raylib/w64devkit/sbin/gcc-ranlib-16.2.com"
+      - "C:/raylib/w64devkit/sbin/gcc-ranlib-16.2.exe"
+      - "C:/raylib/w64devkit/sbin/gcc-ranlib-16.2"
+      - "C:/raylib/w64devkit/gcc-ranlib-16.2.com"
+      - "C:/raylib/w64devkit/gcc-ranlib-16.2.exe"
+      - "C:/raylib/w64devkit/gcc-ranlib-16.2"
+      - "C:/Program Files (x86)/Puzzle8/bin/gcc-ranlib-16.2.com"
+      - "C:/Program Files (x86)/Puzzle8/bin/gcc-ranlib-16.2.exe"
+      - "C:/Program Files (x86)/Puzzle8/bin/gcc-ranlib-16.2"
+      - "C:/Program Files (x86)/Puzzle8/sbin/gcc-ranlib-16.2.com"
+      - "C:/Program Files (x86)/Puzzle8/sbin/gcc-ranlib-16.2.exe"
+      - "C:/Program Files (x86)/Puzzle8/sbin/gcc-ranlib-16.2"
+      - "C:/Program Files (x86)/Puzzle8/gcc-ranlib-16.2.com"
+      - "C:/Program Files (x86)/Puzzle8/gcc-ranlib-16.2.exe"
+      - "C:/Program Files (x86)/Puzzle8/gcc-ranlib-16.2"
+      - "C:/raylib/w64devkit/bin/gcc-ranlib-16.com"
+      - "C:/raylib/w64devkit/bin/gcc-ranlib-16.exe"
+      - "C:/raylib/w64devkit/bin/gcc-ranlib-16"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ranlib-16.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ranlib-16.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ranlib-16"
+      - "C:/Windows/System32/gcc-ranlib-16.com"
+      - "C:/Windows/System32/gcc-ranlib-16.exe"
+      - "C:/Windows/System32/gcc-ranlib-16"
+      - "C:/Windows/gcc-ranlib-16.com"
+      - "C:/Windows/gcc-ranlib-16.exe"
+      - "C:/Windows/gcc-ranlib-16"
+      - "C:/Windows/System32/wbem/gcc-ranlib-16.com"
+      - "C:/Windows/System32/wbem/gcc-ranlib-16.exe"
+      - "C:/Windows/System32/wbem/gcc-ranlib-16"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib-16.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib-16.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib-16"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib-16.com"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib-16.exe"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib-16"
+      - "C:/Program Files/dotnet/gcc-ranlib-16.com"
+      - "C:/Program Files/dotnet/gcc-ranlib-16.exe"
+      - "C:/Program Files/dotnet/gcc-ranlib-16"
+      - "C:/Program Files/Git/cmd/gcc-ranlib-16.com"
+      - "C:/Program Files/Git/cmd/gcc-ranlib-16.exe"
+      - "C:/Program Files/Git/cmd/gcc-ranlib-16"
+      - "C:/Program Files/CMake/bin/gcc-ranlib-16.com"
+      - "C:/Program Files/CMake/bin/gcc-ranlib-16.exe"
+      - "C:/Program Files/CMake/bin/gcc-ranlib-16"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-16.com"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-16.exe"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-16"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib-16.com"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib-16.exe"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib-16"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ranlib-16.com"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ranlib-16.exe"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ranlib-16"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib-16.com"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib-16.exe"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib-16"
+      - "C:/Program Files/bin/gcc-ranlib-16.com"
+      - "C:/Program Files/bin/gcc-ranlib-16.exe"
+      - "C:/Program Files/bin/gcc-ranlib-16"
+      - "C:/Program Files/sbin/gcc-ranlib-16.com"
+      - "C:/Program Files/sbin/gcc-ranlib-16.exe"
+      - "C:/Program Files/sbin/gcc-ranlib-16"
+      - "C:/Program Files/gcc-ranlib-16.com"
+      - "C:/Program Files/gcc-ranlib-16.exe"
+      - "C:/Program Files/gcc-ranlib-16"
+      - "C:/Program Files (x86)/bin/gcc-ranlib-16.com"
+      - "C:/Program Files (x86)/bin/gcc-ranlib-16.exe"
+      - "C:/Program Files (x86)/bin/gcc-ranlib-16"
+      - "C:/Program Files (x86)/sbin/gcc-ranlib-16.com"
+      - "C:/Program Files (x86)/sbin/gcc-ranlib-16.exe"
+      - "C:/Program Files (x86)/sbin/gcc-ranlib-16"
+      - "C:/Program Files (x86)/gcc-ranlib-16.com"
+      - "C:/Program Files (x86)/gcc-ranlib-16.exe"
+      - "C:/Program Files (x86)/gcc-ranlib-16"
+      - "C:/raylib/w64devkit/bin/gcc-ranlib-16.com"
+      - "C:/raylib/w64devkit/bin/gcc-ranlib-16.exe"
+      - "C:/raylib/w64devkit/bin/gcc-ranlib-16"
+      - "C:/raylib/w64devkit/sbin/gcc-ranlib-16.com"
+      - "C:/raylib/w64devkit/sbin/gcc-ranlib-16.exe"
+      - "C:/raylib/w64devkit/sbin/gcc-ranlib-16"
+      - "C:/raylib/w64devkit/gcc-ranlib-16.com"
+      - "C:/raylib/w64devkit/gcc-ranlib-16.exe"
+      - "C:/raylib/w64devkit/gcc-ranlib-16"
+      - "C:/Program Files (x86)/Puzzle8/bin/gcc-ranlib-16.com"
+      - "C:/Program Files (x86)/Puzzle8/bin/gcc-ranlib-16.exe"
+      - "C:/Program Files (x86)/Puzzle8/bin/gcc-ranlib-16"
+      - "C:/Program Files (x86)/Puzzle8/sbin/gcc-ranlib-16.com"
+      - "C:/Program Files (x86)/Puzzle8/sbin/gcc-ranlib-16.exe"
+      - "C:/Program Files (x86)/Puzzle8/sbin/gcc-ranlib-16"
+      - "C:/Program Files (x86)/Puzzle8/gcc-ranlib-16.com"
+      - "C:/Program Files (x86)/Puzzle8/gcc-ranlib-16.exe"
+      - "C:/Program Files (x86)/Puzzle8/gcc-ranlib-16"
+      - "C:/raylib/w64devkit/bin/gcc-ranlib16.com"
+      - "C:/raylib/w64devkit/bin/gcc-ranlib16.exe"
+      - "C:/raylib/w64devkit/bin/gcc-ranlib16"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ranlib16.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ranlib16.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ranlib16"
+      - "C:/Windows/System32/gcc-ranlib16.com"
+      - "C:/Windows/System32/gcc-ranlib16.exe"
+      - "C:/Windows/System32/gcc-ranlib16"
+      - "C:/Windows/gcc-ranlib16.com"
+      - "C:/Windows/gcc-ranlib16.exe"
+      - "C:/Windows/gcc-ranlib16"
+      - "C:/Windows/System32/wbem/gcc-ranlib16.com"
+      - "C:/Windows/System32/wbem/gcc-ranlib16.exe"
+      - "C:/Windows/System32/wbem/gcc-ranlib16"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib16.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib16.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib16"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib16.com"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib16.exe"
+      - "C:/Windows/System32/OpenSSH/gcc-ranlib16"
+      - "C:/Program Files/dotnet/gcc-ranlib16.com"
+      - "C:/Program Files/dotnet/gcc-ranlib16.exe"
+      - "C:/Program Files/dotnet/gcc-ranlib16"
+      - "C:/Program Files/Git/cmd/gcc-ranlib16.com"
+      - "C:/Program Files/Git/cmd/gcc-ranlib16.exe"
+      - "C:/Program Files/Git/cmd/gcc-ranlib16"
+      - "C:/Program Files/CMake/bin/gcc-ranlib16.com"
+      - "C:/Program Files/CMake/bin/gcc-ranlib16.exe"
+      - "C:/Program Files/CMake/bin/gcc-ranlib16"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/gcc-ranlib16.com"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/gcc-ranlib16.exe"
+      - "C:/Users/alexg/AppData/Local/Microsoft/WindowsApps/gcc-ranlib16"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib16.com"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib16.exe"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib16"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ranlib16.com"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ranlib16.exe"
+      - "C:/Users/alexg/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/gcc-ranlib16"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib16.com"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib16.exe"
+      - "C:/Users/alexg/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib16"
+      - "C:/Program Files/bin/gcc-ranlib16.com"
+      - "C:/Program Files/bin/gcc-ranlib16.exe"
+      - "C:/Program Files/bin/gcc-ranlib16"
+      - "C:/Program Files/sbin/gcc-ranlib16.com"
+      - "C:/Program Files/sbin/gcc-ranlib16.exe"
+      - "C:/Program Files/sbin/gcc-ranlib16"
+      - "C:/Program Files/gcc-ranlib16.com"
+      - "C:/Program Files/gcc-ranlib16.exe"
+      - "C:/Program Files/gcc-ranlib16"
+      - "C:/Program Files (x86)/bin/gcc-ranlib16.com"
+      - "C:/Program Files (x86)/bin/gcc-ranlib16.exe"
+      - "C:/Program Files (x86)/bin/gcc-ranlib16"
+      - "C:/Program Files (x86)/sbin/gcc-ranlib16.com"
+      - "C:/Program Files (x86)/sbin/gcc-ranlib16.exe"
+      - "C:/Program Files (x86)/sbin/gcc-ranlib16"
+      - "C:/Program Files (x86)/gcc-ranlib16.com"
+      - "C:/Program Files (x86)/gcc-ranlib16.exe"
+      - "C:/Program Files (x86)/gcc-ranlib16"
+      - "C:/raylib/w64devkit/bin/gcc-ranlib16.com"
+      - "C:/raylib/w64devkit/bin/gcc-ranlib16.exe"
+      - "C:/raylib/w64devkit/bin/gcc-ranlib16"
+      - "C:/raylib/w64devkit/sbin/gcc-ranlib16.com"
+      - "C:/raylib/w64devkit/sbin/gcc-ranlib16.exe"
+      - "C:/raylib/w64devkit/sbin/gcc-ranlib16"
+      - "C:/raylib/w64devkit/gcc-ranlib16.com"
+      - "C:/raylib/w64devkit/gcc-ranlib16.exe"
+      - "C:/raylib/w64devkit/gcc-ranlib16"
+      - "C:/Program Files (x86)/Puzzle8/bin/gcc-ranlib16.com"
+      - "C:/Program Files (x86)/Puzzle8/bin/gcc-ranlib16.exe"
+      - "C:/Program Files (x86)/Puzzle8/bin/gcc-ranlib16"
+      - "C:/Program Files (x86)/Puzzle8/sbin/gcc-ranlib16.com"
+      - "C:/Program Files (x86)/Puzzle8/sbin/gcc-ranlib16.exe"
+      - "C:/Program Files (x86)/Puzzle8/sbin/gcc-ranlib16"
+      - "C:/Program Files (x86)/Puzzle8/gcc-ranlib16.com"
+      - "C:/Program Files (x86)/Puzzle8/gcc-ranlib16.exe"
+      - "C:/Program Files (x86)/Puzzle8/gcc-ranlib16"
+      - "C:/raylib/w64devkit/bin/gcc-ranlib.com"
+    found: "C:/raylib/w64devkit/bin/gcc-ranlib.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\raylib\\w64devkit\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\alexg\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\raylib\\w64devkit\\bin"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "c:\\Users\\alexg\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\alexg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/Puzzle8"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/raylib/w64devkit"
+        - "C:/Program Files (x86)/Puzzle8"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:123 (try_compile)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "build2/_deps/raylib-src/CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "C:/raylib/Proyecto_Serna/build2/CMakeFiles/CMakeScratch/TryCompile-it96st"
+      binary: "C:/raylib/Proyecto_Serna/build2/CMakeFiles/CMakeScratch/TryCompile-it96st"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: false
+      stdout: |
+        Change Dir: 'C:/raylib/Proyecto_Serna/build2/CMakeFiles/CMakeScratch/TryCompile-it96st'
+        
+        Run Build Command(s): C:/raylib/w64devkit/bin/cmake.exe -E env VERBOSE=1 C:/raylib/w64devkit/bin/mingw32-make.exe -f Makefile cmTC_d944e/fast
+        make  -f CMakeFiles\\cmTC_d944e.dir\\build.make CMakeFiles/cmTC_d944e.dir/build
+        make[1]: Entering directory 'C:/raylib/Proyecto_Serna/build2/CMakeFiles/CMakeScratch/TryCompile-it96st'
+        Building C object CMakeFiles/cmTC_d944e.dir/CMakeCCompilerABI.c.obj
+        C:\\raylib\\w64devkit\\bin\\gcc.exe   -v -o CMakeFiles\\cmTC_d944e.dir\\CMakeCCompilerABI.c.obj -c C:\\raylib\\w64devkit\\share\\cmake-4.4\\Modules\\CMakeCCompilerABI.c
+        Using built-in specs.
+        COLLECT_GCC=C:\\raylib\\w64devkit\\bin\\gcc.exe
+        Target: x86_64-w64-mingw32
+        Configured with: /dl/gcc/configure --prefix=/w64devkit --with-sysroot=/w64devkit --with-native-system-header-dir=/include --with-arch-32=pentium4 --enable-multilib --target=x86_64-w64-mingw32 --host=x86_64-w64-mingw32 --enable-static --disable-shared --with-pic --with-gmp=/deps --with-mpc=/deps --with-mpfr=/deps --enable-languages=c,c++,fortran --enable-libgomp --enable-threads=posix --enable-tls --enable-version-specific-runtime-libs --disable-libstdcxx-verbose --disable-dependency-tracking --disable-lto --disable-nls --disable-win32-registry --enable-mingw-wildcard CFLAGS_FOR_TARGET=-O2 CXXFLAGS_FOR_TARGET=-O2 LDFLAGS_FOR_TARGET=-s CFLAGS=-O2 CXXFLAGS=-O2 LDFLAGS=-s
+        Thread model: posix
+        Supported LTO compression algorithms: zlib
+        gcc version 16.2.0 (GCC) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_d944e.dir\\CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles\\cmTC_d944e.dir\\'
+         C:/raylib/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.2.0/cc1.exe -quiet -v -iprefix C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/ -isysroot C:/raylib/w64devkit/bin/../../w64devkit -D_REENTRANT C:\\raylib\\w64devkit\\share\\cmake-4.4\\Modules\\CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles\\cmTC_d944e.dir\\ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -o C:\\Users\\alexg\\AppData\\Local\\Temp\\ccxqDDYA.s
+        GNU C23 (GCC) version 16.2.0 (x86_64-w64-mingw32)
+        	compiled by GNU C version 16.2.0, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.4.1, isl version none
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/include"
+        ignoring duplicate directory "C:/raylib/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/include"
+        ignoring duplicate directory "C:/raylib/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/include-fixed"
+        ignoring nonexistent directory "C:/raylib/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/include
+         C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/include-fixed
+         C:/raylib/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include
+        End of search list.
+        Compiler executable checksum: f7cb2db3a37fe3a7930b367ce3178294
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_d944e.dir\\CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles\\cmTC_d944e.dir\\'
+         C:/raylib/w64devkit/bin/as.exe -v -o CMakeFiles\\cmTC_d944e.dir\\CMakeCCompilerABI.c.obj C:\\Users\\alexg\\AppData\\Local\\Temp\\ccxqDDYA.s
+        GNU assembler version 2.47 (x86_64-w64-mingw32) using BFD version (GNU Binutils) 2.47.20260726
+        COMPILER_PATH=C:/raylib/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.2.0/;C:/raylib/w64devkit/bin/../libexec/gcc/;C:/raylib/w64devkit/bin/
+        LIBRARY_PATH=C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/;C:/raylib/w64devkit/bin/../lib/gcc/;C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/;C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_d944e.dir\\CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles\\cmTC_d944e.dir\\CMakeCCompilerABI.c.'
+        Linking C executable cmTC_d944e.exe
+        C:\\raylib\\w64devkit\\bin\\cmake.exe -E cmake_link_script CMakeFiles\\cmTC_d944e.dir\\link.txt --verbose=1
+        Using built-in specs.
+        COLLECT_GCC=C:\\raylib\\w64devkit\\bin\\gcc.exe
+        COLLECT_LTO_WRAPPER=C:/raylib/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe
+        Target: x86_64-w64-mingw32
+        Configured with: /dl/gcc/configure --prefix=/w64devkit --with-sysroot=/w64devkit --with-native-system-header-dir=/include --with-arch-32=pentium4 --enable-multilib --target=x86_64-w64-mingw32 --host=x86_64-w64-mingw32 --enable-static --disable-shared --with-pic --with-gmp=/deps --with-mpc=/deps --with-mpfr=/deps --enable-languages=c,c++,fortran --enable-libgomp --enable-threads=posix --enable-tls --enable-version-specific-runtime-libs --disable-libstdcxx-verbose --disable-dependency-tracking --disable-lto --disable-nls --disable-win32-registry --enable-mingw-wildcard CFLAGS_FOR_TARGET=-O2 CXXFLAGS_FOR_TARGET=-O2 LDFLAGS_FOR_TARGET=-s CFLAGS=-O2 CXXFLAGS=-O2 LDFLAGS=-s
+        Thread model: posix
+        Supported LTO compression algorithms: zlib
+        gcc version 16.2.0 (GCC) 
+        COMPILER_PATH=C:/raylib/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.2.0/;C:/raylib/w64devkit/bin/../libexec/gcc/;C:/raylib/w64devkit/bin/
+        LIBRARY_PATH=C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/;C:/raylib/w64devkit/bin/../lib/gcc/;C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/;C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_d944e.exe' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_d944e.'
+         C:/raylib/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.2.0/collect2.exe --sysroot=C:/raylib/w64devkit/bin/../../w64devkit -m i386pep -Bdynamic -o cmTC_d944e.exe C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/raylib/w64devkit/bin/../lib/gcc -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -v --whole-archive CMakeFiles\\cmTC_d944e.dir/objects.a --no-whole-archive --out-implib libcmTC_d944e.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o
+        collect2 version 16.2.0
+        C:/raylib/w64devkit/bin/ld.exe --sysroot=C:/raylib/w64devkit/bin/../../w64devkit -m i386pep -Bdynamic -o cmTC_d944e.exe C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/raylib/w64devkit/bin/../lib/gcc -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -v --whole-archive CMakeFiles\\cmTC_d944e.dir/objects.a --no-whole-archive --out-implib libcmTC_d944e.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o
+        GNU ld (GNU Binutils) 2.47.20260726
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_d944e.exe' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_d944e.'
+        C:\\raylib\\w64devkit\\bin\\cmake.exe -E rm -f CMakeFiles\\cmTC_d944e.dir/objects.a
+        C:\\raylib\\w64devkit\\bin\\ar.exe qc CMakeFiles\\cmTC_d944e.dir/objects.a @CMakeFiles\\cmTC_d944e.dir\\objects1.rsp
+        C:\\raylib\\w64devkit\\bin\\gcc.exe  -v -Wl,-v -Wl,--whole-archive CMakeFiles\\cmTC_d944e.dir/objects.a -Wl,--no-whole-archive -o cmTC_d944e.exe -Wl,--out-implib,libcmTC_d944e.dll.a -Wl,--major-image-version,0,--minor-image-version,0
+        make[1]: Leaving directory 'C:/raylib/Proyecto_Serna/build2/CMakeFiles/CMakeScratch/TryCompile-it96st'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:255 (message)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "build2/_deps/raylib-src/CMakeLists.txt:2 (project)"
+    message: |
+      Parsed C implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/include]
+          add: [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/include-fixed]
+          add: [C:/raylib/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include]
+        end of search list found
+        collapse include dir [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/include] ==> [C:/raylib/w64devkit/lib/gcc/x86_64-w64-mingw32/16.2.0/include]
+        collapse include dir [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/include-fixed] ==> [C:/raylib/w64devkit/lib/gcc/x86_64-w64-mingw32/16.2.0/include-fixed]
+        collapse include dir [C:/raylib/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include] ==> [C:/raylib/w64devkit/include]
+        implicit include dirs: [C:/raylib/w64devkit/lib/gcc/x86_64-w64-mingw32/16.2.0/include;C:/raylib/w64devkit/lib/gcc/x86_64-w64-mingw32/16.2.0/include-fixed;C:/raylib/w64devkit/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:291 (message)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "build2/_deps/raylib-src/CMakeLists.txt:2 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild))("|,| |$)]
+        ignore line: [Change Dir: 'C:/raylib/Proyecto_Serna/build2/CMakeFiles/CMakeScratch/TryCompile-it96st']
+        ignore line: []
+        ignore line: [Run Build Command(s): C:/raylib/w64devkit/bin/cmake.exe -E env VERBOSE=1 C:/raylib/w64devkit/bin/mingw32-make.exe -f Makefile cmTC_d944e/fast]
+        ignore line: [make  -f CMakeFiles\\cmTC_d944e.dir\\build.make CMakeFiles/cmTC_d944e.dir/build]
+        ignore line: [make[1]: Entering directory 'C:/raylib/Proyecto_Serna/build2/CMakeFiles/CMakeScratch/TryCompile-it96st']
+        ignore line: [Building C object CMakeFiles/cmTC_d944e.dir/CMakeCCompilerABI.c.obj]
+        ignore line: [C:\\raylib\\w64devkit\\bin\\gcc.exe   -v -o CMakeFiles\\cmTC_d944e.dir\\CMakeCCompilerABI.c.obj -c C:\\raylib\\w64devkit\\share\\cmake-4.4\\Modules\\CMakeCCompilerABI.c]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=C:\\raylib\\w64devkit\\bin\\gcc.exe]
+        ignore line: [Target: x86_64-w64-mingw32]
+        ignore line: [Configured with: /dl/gcc/configure --prefix=/w64devkit --with-sysroot=/w64devkit --with-native-system-header-dir=/include --with-arch-32=pentium4 --enable-multilib --target=x86_64-w64-mingw32 --host=x86_64-w64-mingw32 --enable-static --disable-shared --with-pic --with-gmp=/deps --with-mpc=/deps --with-mpfr=/deps --enable-languages=c c++ fortran --enable-libgomp --enable-threads=posix --enable-tls --enable-version-specific-runtime-libs --disable-libstdcxx-verbose --disable-dependency-tracking --disable-lto --disable-nls --disable-win32-registry --enable-mingw-wildcard CFLAGS_FOR_TARGET=-O2 CXXFLAGS_FOR_TARGET=-O2 LDFLAGS_FOR_TARGET=-s CFLAGS=-O2 CXXFLAGS=-O2 LDFLAGS=-s]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib]
+        ignore line: [gcc version 16.2.0 (GCC) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_d944e.dir\\CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles\\cmTC_d944e.dir\\']
+        ignore line: [ C:/raylib/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.2.0/cc1.exe -quiet -v -iprefix C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/ -isysroot C:/raylib/w64devkit/bin/../../w64devkit -D_REENTRANT C:\\raylib\\w64devkit\\share\\cmake-4.4\\Modules\\CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles\\cmTC_d944e.dir\\ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -o C:\\Users\\alexg\\AppData\\Local\\Temp\\ccxqDDYA.s]
+        ignore line: [GNU C23 (GCC) version 16.2.0 (x86_64-w64-mingw32)]
+        ignore line: [	compiled by GNU C version 16.2.0  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.4.1  isl version none]
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/include"]
+        ignore line: [ignoring duplicate directory "C:/raylib/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/include"]
+        ignore line: [ignoring duplicate directory "C:/raylib/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/include-fixed"]
+        ignore line: [ignoring nonexistent directory "C:/raylib/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/include]
+        ignore line: [ C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/include-fixed]
+        ignore line: [ C:/raylib/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: f7cb2db3a37fe3a7930b367ce3178294]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_d944e.dir\\CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles\\cmTC_d944e.dir\\']
+        ignore line: [ C:/raylib/w64devkit/bin/as.exe -v -o CMakeFiles\\cmTC_d944e.dir\\CMakeCCompilerABI.c.obj C:\\Users\\alexg\\AppData\\Local\\Temp\\ccxqDDYA.s]
+        ignore line: [GNU assembler version 2.47 (x86_64-w64-mingw32) using BFD version (GNU Binutils) 2.47.20260726]
+        ignore line: [COMPILER_PATH=C:/raylib/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.2.0/]
+        ignore line: [C:/raylib/w64devkit/bin/../libexec/gcc/]
+        ignore line: [C:/raylib/w64devkit/bin/]
+        ignore line: [LIBRARY_PATH=C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/]
+        ignore line: [C:/raylib/w64devkit/bin/../lib/gcc/]
+        ignore line: [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/]
+        ignore line: [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_d944e.dir\\CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles\\cmTC_d944e.dir\\CMakeCCompilerABI.c.']
+        ignore line: [Linking C executable cmTC_d944e.exe]
+        ignore line: [C:\\raylib\\w64devkit\\bin\\cmake.exe -E cmake_link_script CMakeFiles\\cmTC_d944e.dir\\link.txt --verbose=1]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=C:\\raylib\\w64devkit\\bin\\gcc.exe]
+        ignore line: [COLLECT_LTO_WRAPPER=C:/raylib/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe]
+        ignore line: [Target: x86_64-w64-mingw32]
+        ignore line: [Configured with: /dl/gcc/configure --prefix=/w64devkit --with-sysroot=/w64devkit --with-native-system-header-dir=/include --with-arch-32=pentium4 --enable-multilib --target=x86_64-w64-mingw32 --host=x86_64-w64-mingw32 --enable-static --disable-shared --with-pic --with-gmp=/deps --with-mpc=/deps --with-mpfr=/deps --enable-languages=c c++ fortran --enable-libgomp --enable-threads=posix --enable-tls --enable-version-specific-runtime-libs --disable-libstdcxx-verbose --disable-dependency-tracking --disable-lto --disable-nls --disable-win32-registry --enable-mingw-wildcard CFLAGS_FOR_TARGET=-O2 CXXFLAGS_FOR_TARGET=-O2 LDFLAGS_FOR_TARGET=-s CFLAGS=-O2 CXXFLAGS=-O2 LDFLAGS=-s]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib]
+        ignore line: [gcc version 16.2.0 (GCC) ]
+        ignore line: [COMPILER_PATH=C:/raylib/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.2.0/]
+        ignore line: [C:/raylib/w64devkit/bin/../libexec/gcc/]
+        ignore line: [C:/raylib/w64devkit/bin/]
+        ignore line: [LIBRARY_PATH=C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/]
+        ignore line: [C:/raylib/w64devkit/bin/../lib/gcc/]
+        ignore line: [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/]
+        ignore line: [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_d944e.exe' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_d944e.']
+        link line: [ C:/raylib/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.2.0/collect2.exe --sysroot=C:/raylib/w64devkit/bin/../../w64devkit -m i386pep -Bdynamic -o cmTC_d944e.exe C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/raylib/w64devkit/bin/../lib/gcc -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -v --whole-archive CMakeFiles\\cmTC_d944e.dir/objects.a --no-whole-archive --out-implib libcmTC_d944e.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o]
+          arg [C:/raylib/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.2.0/collect2.exe] ==> ignore
+          arg [--sysroot=C:/raylib/w64devkit/bin/../../w64devkit] ==> ignore
+          arg [-m] ==> ignore
+          arg [i386pep] ==> ignore
+          arg [-Bdynamic] ==> search dynamic
+          arg [-o] ==> ignore
+          arg [cmTC_d944e.exe] ==> ignore
+          arg [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o] ==> obj [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o]
+          arg [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o] ==> obj [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o]
+          arg [-LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0] ==> dir [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0]
+          arg [-LC:/raylib/w64devkit/bin/../lib/gcc] ==> dir [C:/raylib/w64devkit/bin/../lib/gcc]
+          arg [-LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib] ==> dir [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib]
+          arg [-LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../..] ==> dir [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../..]
+          arg [-v] ==> ignore
+          arg [--whole-archive] ==> ignore
+          arg [CMakeFiles\\cmTC_d944e.dir/objects.a] ==> ignore
+          arg [--no-whole-archive] ==> ignore
+          arg [--out-implib] ==> ignore
+          arg [libcmTC_d944e.dll.a] ==> ignore
+          arg [--major-image-version] ==> ignore
+          arg [0] ==> ignore
+          arg [--minor-image-version] ==> ignore
+          arg [0] ==> ignore
+          arg [-lmingw32] ==> lib [mingw32]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lmingwex] ==> lib [mingwex]
+          arg [-lmsvcrt] ==> lib [msvcrt]
+          arg [-lkernel32] ==> lib [kernel32]
+          arg [-lpthread] ==> lib [pthread]
+          arg [-ladvapi32] ==> lib [advapi32]
+          arg [-lshell32] ==> lib [shell32]
+          arg [-luser32] ==> lib [user32]
+          arg [-lkernel32] ==> lib [kernel32]
+          arg [-lmingw32] ==> lib [mingw32]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lmingwex] ==> lib [mingwex]
+          arg [-lmsvcrt] ==> lib [msvcrt]
+          arg [-lkernel32] ==> lib [kernel32]
+          arg [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o] ==> obj [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o]
+        ignore line: [collect2 version 16.2.0]
+        link line: [C:/raylib/w64devkit/bin/ld.exe --sysroot=C:/raylib/w64devkit/bin/../../w64devkit -m i386pep -Bdynamic -o cmTC_d944e.exe C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/raylib/w64devkit/bin/../lib/gcc -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -v --whole-archive CMakeFiles\\cmTC_d944e.dir/objects.a --no-whole-archive --out-implib libcmTC_d944e.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o] ==> linker [C:/raylib/w64devkit/bin/ld.exe]
+        link line: [C:/raylib/w64devkit/bin/ld.exe --sysroot=C:/raylib/w64devkit/bin/../../w64devkit -m i386pep -Bdynamic -o cmTC_d944e.exe C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/raylib/w64devkit/bin/../lib/gcc -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -v --whole-archive CMakeFiles\\cmTC_d944e.dir/objects.a --no-whole-archive --out-implib libcmTC_d944e.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o] ==> linker architecture flags [-m;i386pep]
+        ignore line: [C:/raylib/w64devkit/bin/ld.exe --sysroot=C:/raylib/w64devkit/bin/../../w64devkit -m i386pep -Bdynamic -o cmTC_d944e.exe C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/raylib/w64devkit/bin/../lib/gcc -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -v --whole-archive CMakeFiles\\cmTC_d944e.dir/objects.a --no-whole-archive --out-implib libcmTC_d944e.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o]
+        linker tool for 'C': C:/raylib/w64devkit/bin/ld.exe -m;i386pep
+        remove lib [msvcrt]
+        remove lib [msvcrt]
+        collapse obj [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o] ==> [C:/raylib/w64devkit/lib/crt2.o]
+        collapse obj [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o] ==> [C:/raylib/w64devkit/lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o]
+        collapse obj [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o] ==> [C:/raylib/w64devkit/lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o]
+        collapse library dir [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0] ==> [C:/raylib/w64devkit/lib/gcc/x86_64-w64-mingw32/16.2.0]
+        collapse library dir [C:/raylib/w64devkit/bin/../lib/gcc] ==> [C:/raylib/w64devkit/lib/gcc]
+        collapse library dir [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib] ==> [C:/raylib/w64devkit/lib]
+        collapse library dir [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../..] ==> [C:/raylib/w64devkit/lib]
+        implicit libs: [mingw32;gcc;mingwex;kernel32;pthread;advapi32;shell32;user32;kernel32;mingw32;gcc;mingwex;kernel32]
+        implicit objs: [C:/raylib/w64devkit/lib/crt2.o;C:/raylib/w64devkit/lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o;C:/raylib/w64devkit/lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o]
+        implicit dirs: [C:/raylib/w64devkit/lib/gcc/x86_64-w64-mingw32/16.2.0;C:/raylib/w64devkit/lib/gcc;C:/raylib/w64devkit/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:337 (cmake_determine_linker_id)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "build2/_deps/raylib-src/CMakeLists.txt:2 (project)"
+    message: |
+      Running the C compiler's linker: "C:/raylib/w64devkit/bin/ld.exe" "-v"
+      GNU ld (GNU Binutils) 2.47.20260726
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/Internal/CheckSourceCompiles.cmake:81 (try_compile)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CheckCCompilerFlag.cmake:105 (cmake_check_compiler_flag)"
+      - "build2/_deps/raylib-src/cmake/AddIfFlagCompiles.cmake:3 (CHECK_C_COMPILER_FLAG)"
+      - "build2/_deps/raylib-src/cmake/CompilerFlags.cmake:5 (add_if_flag_compiles)"
+      - "build2/_deps/raylib-src/CMakeLists.txt:34 (include)"
+    checks:
+      - "Performing Test COMPILER_HAS_THOSE_TOGGLES"
+    directories:
+      source: "C:/raylib/Proyecto_Serna/build2/CMakeFiles/CMakeScratch/TryCompile-mq9zen"
+      binary: "C:/raylib/Proyecto_Serna/build2/CMakeFiles/CMakeScratch/TryCompile-mq9zen"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "C:/raylib/Proyecto_Serna/build2/_deps/raylib-src/cmake"
+    buildResult:
+      variable: "COMPILER_HAS_THOSE_TOGGLES"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/raylib/Proyecto_Serna/build2/CMakeFiles/CMakeScratch/TryCompile-mq9zen'
+        
+        Run Build Command(s): C:/raylib/w64devkit/bin/cmake.exe -E env VERBOSE=1 C:/raylib/w64devkit/bin/mingw32-make.exe -f Makefile cmTC_fc99a/fast
+        make  -f CMakeFiles\\cmTC_fc99a.dir\\build.make CMakeFiles/cmTC_fc99a.dir/build
+        make[1]: Entering directory 'C:/raylib/Proyecto_Serna/build2/CMakeFiles/CMakeScratch/TryCompile-mq9zen'
+        Building C object CMakeFiles/cmTC_fc99a.dir/src.c.obj
+        C:\\raylib\\w64devkit\\bin\\gcc.exe -DCOMPILER_HAS_THOSE_TOGGLES  -Werror=pointer-arith -o CMakeFiles\\cmTC_fc99a.dir\\src.c.obj -c C:\\raylib\\Proyecto_Serna\\build2\\CMakeFiles\\CMakeScratch\\TryCompile-mq9zen\\src.c
+        Linking C executable cmTC_fc99a.exe
+        C:\\raylib\\w64devkit\\bin\\cmake.exe -E cmake_link_script CMakeFiles\\cmTC_fc99a.dir\\link.txt --verbose=1
+        C:\\raylib\\w64devkit\\bin\\cmake.exe -E rm -f CMakeFiles\\cmTC_fc99a.dir/objects.a
+        C:\\raylib\\w64devkit\\bin\\ar.exe qc CMakeFiles\\cmTC_fc99a.dir/objects.a @CMakeFiles\\cmTC_fc99a.dir\\objects1.rsp
+        C:\\raylib\\w64devkit\\bin\\gcc.exe -Wl,--whole-archive CMakeFiles\\cmTC_fc99a.dir/objects.a -Wl,--no-whole-archive -o cmTC_fc99a.exe -Wl,--out-implib,libcmTC_fc99a.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\\cmTC_fc99a.dir\\linkLibs.rsp
+        make[1]: Leaving directory 'C:/raylib/Proyecto_Serna/build2/CMakeFiles/CMakeScratch/TryCompile-mq9zen'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/Internal/CheckSourceCompiles.cmake:81 (try_compile)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/FindThreads.cmake:160 (check_c_source_compiles)"
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/FindThreads.cmake:226 (_threads_check_libc)"
+      - "build2/_deps/raylib-src/src/external/glfw/CMakeLists.txt:60 (find_package)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "C:/raylib/Proyecto_Serna/build2/CMakeFiles/CMakeScratch/TryCompile-4wrpm4"
+      binary: "C:/raylib/Proyecto_Serna/build2/CMakeFiles/CMakeScratch/TryCompile-4wrpm4"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "-fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith "
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "C:/raylib/Proyecto_Serna/build2/_deps/raylib-src/cmake;C:/raylib/Proyecto_Serna/build2/_deps/raylib-src/src/external/glfw/CMake/modules"
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/raylib/Proyecto_Serna/build2/CMakeFiles/CMakeScratch/TryCompile-4wrpm4'
+        
+        Run Build Command(s): C:/raylib/w64devkit/bin/cmake.exe -E env VERBOSE=1 C:/raylib/w64devkit/bin/mingw32-make.exe -f Makefile cmTC_aed46/fast
+        make  -f CMakeFiles\\cmTC_aed46.dir\\build.make CMakeFiles/cmTC_aed46.dir/build
+        make[1]: Entering directory 'C:/raylib/Proyecto_Serna/build2/CMakeFiles/CMakeScratch/TryCompile-4wrpm4'
+        Building C object CMakeFiles/cmTC_aed46.dir/src.c.obj
+        C:\\raylib\\w64devkit\\bin\\gcc.exe -DCMAKE_HAVE_LIBC_PTHREAD  -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith   -o CMakeFiles\\cmTC_aed46.dir\\src.c.obj -c C:\\raylib\\Proyecto_Serna\\build2\\CMakeFiles\\CMakeScratch\\TryCompile-4wrpm4\\src.c
+        Linking C executable cmTC_aed46.exe
+        C:\\raylib\\w64devkit\\bin\\cmake.exe -E cmake_link_script CMakeFiles\\cmTC_aed46.dir\\link.txt --verbose=1
+        C:\\raylib\\w64devkit\\bin\\cmake.exe -E rm -f CMakeFiles\\cmTC_aed46.dir/objects.a
+        C:\\raylib\\w64devkit\\bin\\ar.exe qc CMakeFiles\\cmTC_aed46.dir/objects.a @CMakeFiles\\cmTC_aed46.dir\\objects1.rsp
+        C:\\raylib\\w64devkit\\bin\\gcc.exe -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith   -Wl,--whole-archive CMakeFiles\\cmTC_aed46.dir/objects.a -Wl,--no-whole-archive -o cmTC_aed46.exe -Wl,--out-implib,libcmTC_aed46.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\\cmTC_aed46.dir\\linkLibs.rsp
+        make[1]: Leaving directory 'C:/raylib/Proyecto_Serna/build2/CMakeFiles/CMakeScratch/TryCompile-4wrpm4'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CheckIncludeFile.cmake:157 (try_compile)"
+      - "build2/_deps/raylib-src/src/external/glfw/src/CMakeLists.txt:274 (check_include_file)"
+    checks:
+      - "Looking for dinput.h"
+    directories:
+      source: "C:/raylib/Proyecto_Serna/build2/CMakeFiles/CMakeScratch/TryCompile-ot0pv5"
+      binary: "C:/raylib/Proyecto_Serna/build2/CMakeFiles/CMakeScratch/TryCompile-ot0pv5"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "-fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith "
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "C:/raylib/Proyecto_Serna/build2/_deps/raylib-src/cmake;C:/raylib/Proyecto_Serna/build2/_deps/raylib-src/src/external/glfw/CMake/modules"
+    buildResult:
+      variable: "DINPUT_H_FOUND"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/raylib/Proyecto_Serna/build2/CMakeFiles/CMakeScratch/TryCompile-ot0pv5'
+        
+        Run Build Command(s): C:/raylib/w64devkit/bin/cmake.exe -E env VERBOSE=1 C:/raylib/w64devkit/bin/mingw32-make.exe -f Makefile cmTC_bfdfe/fast
+        make  -f CMakeFiles\\cmTC_bfdfe.dir\\build.make CMakeFiles/cmTC_bfdfe.dir/build
+        make[1]: Entering directory 'C:/raylib/Proyecto_Serna/build2/CMakeFiles/CMakeScratch/TryCompile-ot0pv5'
+        Building C object CMakeFiles/cmTC_bfdfe.dir/CheckIncludeFile.c.obj
+        C:\\raylib\\w64devkit\\bin\\gcc.exe   -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith   -std=gnu99 -o CMakeFiles\\cmTC_bfdfe.dir\\CheckIncludeFile.c.obj -c C:\\raylib\\Proyecto_Serna\\build2\\CMakeFiles\\CMakeScratch\\TryCompile-ot0pv5\\CheckIncludeFile.c
+        Linking C executable cmTC_bfdfe.exe
+        C:\\raylib\\w64devkit\\bin\\cmake.exe -E cmake_link_script CMakeFiles\\cmTC_bfdfe.dir\\link.txt --verbose=1
+        C:\\raylib\\w64devkit\\bin\\cmake.exe -E rm -f CMakeFiles\\cmTC_bfdfe.dir/objects.a
+        C:\\raylib\\w64devkit\\bin\\ar.exe qc CMakeFiles\\cmTC_bfdfe.dir/objects.a @CMakeFiles\\cmTC_bfdfe.dir\\objects1.rsp
+        C:\\raylib\\w64devkit\\bin\\gcc.exe -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith   -Wl,--whole-archive CMakeFiles\\cmTC_bfdfe.dir/objects.a -Wl,--no-whole-archive -o cmTC_bfdfe.exe -Wl,--out-implib,libcmTC_bfdfe.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\\cmTC_bfdfe.dir\\linkLibs.rsp
+        make[1]: Leaving directory 'C:/raylib/Proyecto_Serna/build2/CMakeFiles/CMakeScratch/TryCompile-ot0pv5'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/raylib/w64devkit/share/cmake-4.4/Modules/CheckIncludeFile.cmake:157 (try_compile)"
+      - "build2/_deps/raylib-src/src/external/glfw/src/CMakeLists.txt:275 (check_include_file)"
+    checks:
+      - "Looking for xinput.h"
+    directories:
+      source: "C:/raylib/Proyecto_Serna/build2/CMakeFiles/CMakeScratch/TryCompile-0ikdeo"
+      binary: "C:/raylib/Proyecto_Serna/build2/CMakeFiles/CMakeScratch/TryCompile-0ikdeo"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "-fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith "
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "C:/raylib/Proyecto_Serna/build2/_deps/raylib-src/cmake;C:/raylib/Proyecto_Serna/build2/_deps/raylib-src/src/external/glfw/CMake/modules"
+    buildResult:
+      variable: "XINPUT_H_FOUND"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/raylib/Proyecto_Serna/build2/CMakeFiles/CMakeScratch/TryCompile-0ikdeo'
+        
+        Run Build Command(s): C:/raylib/w64devkit/bin/cmake.exe -E env VERBOSE=1 C:/raylib/w64devkit/bin/mingw32-make.exe -f Makefile cmTC_3addf/fast
+        make  -f CMakeFiles\\cmTC_3addf.dir\\build.make CMakeFiles/cmTC_3addf.dir/build
+        make[1]: Entering directory 'C:/raylib/Proyecto_Serna/build2/CMakeFiles/CMakeScratch/TryCompile-0ikdeo'
+        Building C object CMakeFiles/cmTC_3addf.dir/CheckIncludeFile.c.obj
+        C:\\raylib\\w64devkit\\bin\\gcc.exe   -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith   -std=gnu99 -o CMakeFiles\\cmTC_3addf.dir\\CheckIncludeFile.c.obj -c C:\\raylib\\Proyecto_Serna\\build2\\CMakeFiles\\CMakeScratch\\TryCompile-0ikdeo\\CheckIncludeFile.c
+        Linking C executable cmTC_3addf.exe
+        C:\\raylib\\w64devkit\\bin\\cmake.exe -E cmake_link_script CMakeFiles\\cmTC_3addf.dir\\link.txt --verbose=1
+        C:\\raylib\\w64devkit\\bin\\cmake.exe -E rm -f CMakeFiles\\cmTC_3addf.dir/objects.a
+        C:\\raylib\\w64devkit\\bin\\ar.exe qc CMakeFiles\\cmTC_3addf.dir/objects.a @CMakeFiles\\cmTC_3addf.dir\\objects1.rsp
+        C:\\raylib\\w64devkit\\bin\\gcc.exe -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith   -Wl,--whole-archive CMakeFiles\\cmTC_3addf.dir/objects.a -Wl,--no-whole-archive -o cmTC_3addf.exe -Wl,--out-implib,libcmTC_3addf.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\\cmTC_3addf.dir\\linkLibs.rsp
+        make[1]: Leaving directory 'C:/raylib/Proyecto_Serna/build2/CMakeFiles/CMakeScratch/TryCompile-0ikdeo'
+        
+      exitCode: 0
+...

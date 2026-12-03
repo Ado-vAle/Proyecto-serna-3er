@@ -2,8 +2,6 @@
 #pragma once 
 #include "Scores.h" 
 
-
- */
 class ScoresView
 {
 public:

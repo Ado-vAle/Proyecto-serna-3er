@@ -141,7 +141,7 @@ void BoardView::Update()
 void BoardView::Draw() const
 {
     ClearBackground(Palette::kLilac);
-    DrawCenteredText(challenge ? "NIVEL 2: RETO" : "NIVEL 1: PARTIDA LIBRE", 40, 30, Palette::kDark);
+    DrawCenteredText(challenge ? "NIVEL 2" : "NIVEL 1", 40, 30, Palette::kDark);
 
     for (int row = 0; row < Board::kRows; ++row)
     {

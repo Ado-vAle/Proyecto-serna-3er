@@ -217,10 +217,10 @@ void SmartView::Draw() const
     }
     else
     {
-        std::string titulo = "Arma la META a resolver";
+        std::string titulo = "Decide la META a resolver";
         if (phase == SmartPhase::EditingStart)
         {
-            titulo = "Arma el punto de INICIO";
+            titulo = "Decide el punto de INICIO";
         }
         DrawCenteredText(titulo, 80, 22, Palette::kDark);
         DrawCenteredText("Haz clic en dos casillas para intercambiarlas", 105, 18, Palette::kMuted);
