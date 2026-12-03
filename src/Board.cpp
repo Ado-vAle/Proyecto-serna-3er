@@ -1,22 +1,31 @@
 #include "Board.h"
 #include "raylib.h" // Se usa para GetRandomValue en ShuffleRandom
 
+// Implementa la lógica del tablero para un puzzle deslizante:
+// - Constructor / Reset: inicializa el tablero en orden resuelto.
+// - GetTile / FindEmpty: consulta el valor de una celda o localiza la posición del hueco.
+// - IsValidMove / MoveTile: verifica si una ficha es ortogonalmente adyacente al hueco y
+//   realiza el intercambio si el movimiento es válido.
+// - IsSolved / IsEqualTo: comprueba si el tablero está resuelto o coincide con otro Board.
+// - IsSolvable: evalúa la paridad de inversiones entre fichas no vacías para determinar si
+//   el estado tiene solución.
+// - ShuffleRandom: reinicia el tablero y aplica moveCount movimientos aleatorios válidos.
+// - SetTiles: valida que el arreglo contenga una permutación sin duplicados ni fuera de rango
+//   antes de cargar las fichas en el tablero.
+
 // Constructor, inicializa el tablero en su estado resuelto por defecto
 Board::Board()
 {
     Reset();
 }
 
-// Devuelve el valor almacenado en la posición (row, col)
 int Board::GetTile(int row, int col) const
 {
     return tiles[row][col];
 }
 
-// Busca las coordenadas (row, col) de la casilla vacía 
 void Board::FindEmpty(int &row, int &col) const
 {
-    // Recorre el tablero hasta encontrar el espacio libre
     for (int f = 0; f < kRows; f++)
     {
         for (int c = 0; c < kCols; c++)
@@ -25,16 +34,15 @@ void Board::FindEmpty(int &row, int &col) const
             {
                 row = f;
                 col = c;
-                return; // Sale en cuanto encuentra la casilla vacía
+                return; 
             }
         }
     }
 }
 
-// Comprueba si la pieza en (row, col) puede deslizarse hacia el espacio vacío
 bool Board::IsValidMove(int row, int col) const
 {
-    // Descarta casillas fuera del tablero
+
     if (row < 0 || row >= kRows || col < 0 || col >= kCols)
     {
         return false;
@@ -53,7 +61,6 @@ bool Board::IsValidMove(int row, int col) const
     return rowDistance + colDistance == 1;
 }
 
-// Mueve la pieza en (row, col) al espacio vacío si el movimiento es válido
 bool Board::MoveTile(int row, int col)
 {
     if (!IsValidMove(row, col))
@@ -73,15 +80,12 @@ bool Board::MoveTile(int row, int col)
     return true;
 }
 
-// Verifica si el tablero está en la configuración objetivo (1..8 y 0/vacío al final)
 bool Board::IsSolved() const
 {
-    // Cada casilla debe tener su número: 1, 2, ..., 8 y al final el vacío
     for (int f = 0; f < kRows; ++f)
     {
         for (int c = 0; c < kCols; ++c)
         {
-            // Calcula el valor esperado en orden lineal (1..8 y luego 0 para el último espacio)
             int expected = (f * kCols + c + 1) % (kRows * kCols);
             if (tiles[f][c] != expected)
             {
@@ -92,16 +96,11 @@ bool Board::IsSolved() const
     return true;
 }
 
-// Determina matemáticamente si el estado actual del puzzle tiene solución
 bool Board::IsSolvable() const
 {
-    // En un tablero de ancho impar, la configuración es resoluble
-    // si el número de inversiones (piezas en orden incorrecto) es par.
-    // El espacio libre no se cuenta.
     const int total = kRows * kCols;
     int inversions = 0;
 
-    // Recorre el tablero como una secuencia lineal de tamaño kRows * kCols
     for (int i = 0; i < total; ++i)
     {
         int a = tiles[i / kCols][i % kCols];
@@ -110,11 +109,9 @@ bool Board::IsSolvable() const
             continue;
         }
 
-        // Compara 'a' con todas las fichas posteriores 'b'
         for (int j = i + 1; j < total; ++j)
         {
             int b = tiles[j / kCols][j % kCols];
-            // Si 'b' no es el hueco y aparece antes de lo que debería respecto a 'a', hay una inversión
             if (b != kEmpty && a > b)
             {
                 ++inversions;
@@ -124,10 +121,8 @@ bool Board::IsSolvable() const
     return inversions % 2 == 0;
 }
 
-// Restablece el tablero a su estado inicial resuelto
 void Board::Reset()
 {
-    // Llena el tablero con los valores de la meta
     for (int f = 0; f < kRows; ++f)
     {
         for (int c = 0; c < kCols; ++c)
@@ -137,14 +132,10 @@ void Board::Reset()
     }
 }
 
-// Mezcla el tablero aplicando 'moveCount' movimientos válidos desde el estado resuelto
-// (garantiza que la configuración resultante sea resoluble)
 void Board::ShuffleRandom(int moveCount)
 {
     Reset();
 
-    // Repite movimientos legales al azar hasta completar la cantidad pedida.
-    // Solo cuenta los movimientos que sí se realizaron.
     int completed = 0;
     while (completed < moveCount)
     {
@@ -152,14 +143,12 @@ void Board::ShuffleRandom(int moveCount)
         int emptyCol = 0;
         FindEmpty(emptyRow, emptyCol);
 
-        // Elige una dirección al azar: 0 arriba, 1 abajo, 2 izquierda, 3 derecha
         int direction = GetRandomValue(0, 3);
         int targetRow = emptyRow + (direction == 0 ? -1 : direction == 1 ? 1
                                                                         : 0);
         int targetCol = emptyCol + (direction == 2 ? -1 : direction == 3 ? 1
                                                                               : 0);
 
-        // Si el objetivo está dentro de los límites, MoveTile realiza el intercambio y devuelve true
         if (MoveTile(targetRow, targetCol))
         {
             ++completed;
@@ -167,7 +156,6 @@ void Board::ShuffleRandom(int moveCount)
     }
 }
 
-// Compara si este tablero tiene exactamente los mismos valores en las mismas posiciones que 'other'
 bool Board::IsEqualTo(const Board &other) const
 {
     for (int f = 0; f < kRows; ++f)
@@ -183,10 +171,9 @@ bool Board::IsEqualTo(const Board &other) const
     return true;
 }
 
-// Carga un arreglo unidimensional de fichas en el tablero tras validar que no haya repetidos ni inválidos
+
 bool Board::SetTiles(const int values[kRows * kCols])
 {
-    // Marca qué valores ya aparecieron para detectar repetidos o fuera de rango
     bool used[kRows * kCols] = {false};
     for (int i = 0; i < kRows * kCols; ++i)
     {
@@ -198,7 +185,6 @@ bool Board::SetTiles(const int values[kRows * kCols])
         used[value] = true;
     }
 
-    // La lista es válida: copia los valores al tablero convirtiendo índice 1D a fila y columna
     for (int i = 0; i < kRows * kCols; ++i)
     {
         tiles[i / kCols][i % kCols] = values[i];
