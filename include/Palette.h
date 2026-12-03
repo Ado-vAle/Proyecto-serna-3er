@@ -3,6 +3,7 @@
 
 namespace Palette
 {
+    
     //constexpr Color kDark       = {0x31, 0x29, 0x4C, 0xFF}; // #31294C: títulos, texto principal, bordes
     constexpr Color kViolet     = {0x57, 0x56, 0xBB, 0xFF}; // #5756BB: texto secundario
     constexpr Color kPeriwinkle = {0x81, 0x82, 0xDA, 0xFF}; // #8182DA: fichas movibles y botón en hover

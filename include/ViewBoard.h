@@ -13,9 +13,9 @@ class BoardView
 public:
     
     // Máximo de movimientos permitidos en el nivel 2 
-    static constexpr int kChallengeMaxMoves = 36;
+    static constexpr int kChallengeMaxMoves = 30;
     // Segundos disponibles en el nivel 2 
-    static constexpr float kChallengeSeconds = 90.0f;
+    static constexpr float kChallengeSeconds = 60.0f;
 
     // Enlaza la vista al Tablero de la partida mediante referencia para que los
     // movimientos se reflejen directamente sobre el estado compartido.

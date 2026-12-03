@@ -159,7 +159,7 @@ void BoardView::Draw() const
             static_cast<float>(kOriginY + suggestedRow * kCellSize),
             static_cast<float>(kCellSize),
             static_cast<float>(kCellSize)};
-        DrawRectangleLinesEx(area, 5, Palette::kDark);
+        DrawRectangleLinesEx(area, 5, Palette::kWarning);
     }
 
     // Línea de estado: en el nivel 2 muestra movimientos restantes y tiempo
