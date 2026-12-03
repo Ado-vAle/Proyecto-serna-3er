@@ -1,17 +1,19 @@
 #include "Heuristic.h"
-#include <cstdlib>
+#include <cstdlib> 
 
-// Distancia Manhattan: suma |fila actual - fila meta| + |columna actual - columna meta|
-// de cada pieza (sin contar el vacío)
+// Calcula dos heurísticas admisibles para tableros comparando el estado actual con el objetivo:
+// 1. ManhattanHeuristic::Calculate: mapea el índice de cada ficha en ambos tableros
+//    y suma la distancia en filas y columnas de las fichas 1 a total-1.
+// 2. HammingHeuristic::Calculate: recorre todas las celdas y cuenta cuántas fichas
+//    distintas de Board::kEmpty están en una posición diferente a la de origen.
 int ManhattanHeuristic::Calculate(const Board &current, const Board &goal) const
 {
-    constexpr int cols = Board::kCols;
-    constexpr int total = Board::kRows * Board::kCols; // 9 casillas, tamaño conocido en compilación
+    const int cols = Board::kCols;
+    const int total = Board::kRows * cols;
 
-    // Posición (0 a 8) de cada pieza en el tablero actual y en la meta.
-    // Son arreglos de tamaño fijo, válidos en C++ estándar
-    int currentPos[total] = {};
-    int goalPos[total] = {};
+    int currentPos[total];
+    int goalPos[total];
+
     for (int i = 0; i < total; i++)
     {
         currentPos[current.GetTile(i / cols, i % cols)] = i;
@@ -19,27 +21,33 @@ int ManhattanHeuristic::Calculate(const Board &current, const Board &goal) const
     }
 
     int distance = 0;
-    for (int tile = 1; tile < total; tile++) // Se salta el 0 (espacio vacío)
+
+    for (int tile = 1; tile < total; tile++)
     {
         distance += std::abs(currentPos[tile] / cols - goalPos[tile] / cols) +
                     std::abs(currentPos[tile] % cols - goalPos[tile] % cols);
     }
+
     return distance;
 }
 
-
-// Piezas mal colocadas: cuenta las piezas (sin el vacío) que no están en su lugar meta
+// Calcula la heurística de Hamming, cuenta cuántas fichas
+// no vacías ocupan una celda distinta a la que tienen en el tablero objetivo.
 int HammingHeuristic::Calculate(const Board &current, const Board &goal) const
 {
     const int cols = Board::kCols;
     int misplaced = 0;
+
     for (int i = 0; i < Board::kRows * cols; i++)
     {
         int tile = current.GetTile(i / cols, i % cols);
+
+        // Solo contabiliza fichas reales (excluye Board::kEmpty) que difieren de `goal`.
         if (tile != Board::kEmpty && tile != goal.GetTile(i / cols, i % cols))
         {
             misplaced++;
         }
     }
+
     return misplaced;
 }

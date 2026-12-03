@@ -1,12 +1,18 @@
 #include "CaptureName.h"
-#include "Palette.h" // Colores de la pantalla de alias
 #include "raylib.h"
+
+// Implementa AliasInput con raylib para capturar, validar y dibujar el alias del
+// usuario en una pantalla:
+// Reset: limpia el texto y restablece la confirmación.
+// Update: lee caracteres ASCII imprimibles hasta el limite,
+// borra con retroceso y confirma con enter si no está vacío.
+// Draw: dibuja el fondo, el título centrado, el cuadro del texto y las instrucciones.
+// IsConfirmed / GetAlias: consultan el estado de confirmación y el alias capturado.
 
 namespace
 {
-    constexpr int kWidth = 800; // Ancho de la ventana, para centrar el texto
+    constexpr int kWidth = 800; 
 
-    // Dibuja texto centrado horizontalmente en una coordenada Y dada
     void DrawCenteredText(const std::string &text, int y, int fontSize, Color color)
     {
         int width = MeasureText(text.c_str(), fontSize); // Calcula el ancho del texto en píxeles
@@ -14,36 +20,30 @@ namespace
     }
 }
 
-// Reinicia el estado del componente: borra el texto escrito y quita la confirmación
 void AliasInput::Reset()
 {
     text.clear();
     confirmed = false;
 }
 
-// Actualiza la entrada de texto y las teclas de control en el fotograma actual
 void AliasInput::Update()
 {
-    // GetCharPressed entrega los caracteres escritos en este frame (vacía la cola de entrada)
     int key = GetCharPressed();
     while (key > 0)
     {
-        // Solo caracteres imprimibles de ASCII. El ';' se excluye porque separa campos en el archivo
         bool valid = key >= 32 && key <= 126 && key != ';';
         if (valid && static_cast<int>(text.size()) < kMaxLength)
         {
             text += static_cast<char>(key);
         }
-        key = GetCharPressed(); // Obtiene el siguiente carácter en cola si hubo más de uno en el frame
+        key = GetCharPressed(); 
     }
 
-    // Borra el último carácter si se pulsa retroceso y hay texto disponible
     if (IsKeyPressed(KEY_BACKSPACE) && !text.empty())
     {
         text.pop_back();
     }
 
-    // Confirma el alias si se pulsa Enter y el campo no está vacío
     if (IsKeyPressed(KEY_ENTER) && !text.empty())
     {
         confirmed = true;
@@ -51,18 +51,15 @@ void AliasInput::Update()
 }
 
 // Renderiza la pantalla de captura de alias
-void AliasInput::Draw() const
-{
-    ClearBackground(Palette::kLilac); // Fondo lila de la paleta
-    DrawCenteredText("Escribe tu alias", 150, 30, Palette::kDark);
+void AliasInput::Draw() const{
+    ClearBackground(RAYWHITE); // Limpia el fondo con blanco suave de raylib
+    DrawCenteredText("Escribe tu alias", 150, 30, BLACK);
 
-    // Dibuja el recuadro del campo de texto y muestra lo que el usuario ha escrito
     Rectangle box{200.0f, 260.0f, 400.0f, 50.0f};
-    DrawRectangleLinesEx(box, 2, Palette::kDark);
-    DrawText(text.c_str(), 215, 272, 26, Palette::kDark);
+    DrawRectangleLinesEx(box, 2, DARKGRAY);
+    DrawText(text.c_str(), 215, 272, 26, DARKGRAY);
 
-    // Muestra las instrucciones de teclas en la parte inferior
-    DrawCenteredText("ENTER: confirmar   BORRAR: corregir   ESC: cancelar", 360, 18, Palette::kMuted);
+    DrawCenteredText("ENTER: confirmar   BORRAR: corregir   ESC: cancelar", 360, 18, GRAY);
 }
 
 // Indica si el usuario ya confirmó su alias con ENTER
