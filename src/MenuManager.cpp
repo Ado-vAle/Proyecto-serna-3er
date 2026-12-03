@@ -1,4 +1,5 @@
 #include "MenuManager.h"
+#include "Palette.h" // Colores del menú
 
 namespace
 {
@@ -39,7 +40,7 @@ void MenuManager::Update()
 
 void MenuManager::Draw() const
 {
-    ClearBackground(RAYWHITE);
+    ClearBackground(Palette::kLilac);
     DrawTitle();
 
     // Resumen de selecciones, solo en la pantalla final
@@ -49,7 +50,7 @@ void MenuManager::Draw() const
         int y = 110;
         for (const std::string &line : lines)
         {
-            DrawCenteredText(line, y, 20, DARKGRAY);
+            DrawCenteredText(line, y, 20, Palette::kViolet);
             y += 30;
         }
     }
@@ -78,12 +79,14 @@ void MenuManager::GoTo(Screen next)
     BuildButtons();
 }
 
+// Restablece todas las selecciones, incluido el nivel, y regresa al menú principal
 void MenuManager::BackToMain()
 {
     mode = GameMode::None;
     manualOption = ManualOption::None;
     startOption = StartOption::None;
     goalOption = GoalOption::None;
+    challengeLevel = false;
     GoTo(Screen::Main);
 }
 
@@ -112,10 +115,12 @@ void MenuManager::BuildButtons()
         AddButton("Nivel 1: partida libre", [this]()
                   {
             challengeLevel = false;
+            manualOption = ManualOption::NewRandom;
             pendingAction = Action::NewGame; });
         AddButton("Nivel 2: reto de movimientos y tiempo", [this]()
                   {
             challengeLevel = true;
+            manualOption = ManualOption::NewRandom;
             pendingAction = Action::NewGame; });
         AddButton("Volver", [this]()
                   { BackToMain(); });
@@ -177,9 +182,7 @@ std::vector<std::string> MenuManager::SummaryLines() const
     if (mode == GameMode::Manual)
     {
         lines.push_back("Modo: Manual");
-        lines.push_back(manualOption == ManualOption::NewRandom
-                            ? "Partida nueva aleatoria"
-                            : "Continuar partida guardada");
+        lines.push_back(challengeLevel ? "Nivel 2: reto" : "Nivel 1: partida libre");
     }
     else if (mode == GameMode::Intelligent)
     {
@@ -214,7 +217,7 @@ void MenuManager::DrawTitle() const
         title = "Configuración seleccionada";
         break;
     }
-    DrawCenteredText(title, 60, 30, BLACK);
+    DrawCenteredText(title, 60, 30, Palette::kDark);
 }
 
 // Dibuja texto centrado horizontalmente en la altura indicada
@@ -234,6 +237,7 @@ bool MenuManager::GoalIsStandard() const
     return goalOption == GoalOption::Standard;
 }
 
+// Indica si la partida manual elegida es el nivel 2 (reto)
 bool MenuManager::ChallengeLevel() const
 {
     return challengeLevel;

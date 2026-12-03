@@ -3,6 +3,7 @@
 #include <string>
 #include <vector>  // std::vector para el camino que devuelve A*
 #include "AlgorithmAstar.h" // Motor A* usado para sugerir jugadas y medir la distancia
+#include "Palette.h"        // Colores del juego
 #include "raylib.h"
 
 namespace
@@ -139,8 +140,8 @@ void BoardView::Update()
 // Dibuja el tablero, el marcador de movimientos y tiempo, y el estado de la partida
 void BoardView::Draw() const
 {
-    ClearBackground(RAYWHITE);
-    DrawCenteredText(challenge ? "NIVEL 2: RETO" : "NIVEL 1: PARTIDA LIBRE", 40, 30, BLACK);
+    ClearBackground(Palette::kLilac);
+    DrawCenteredText(challenge ? "NIVEL 2: RETO" : "NIVEL 1: PARTIDA LIBRE", 40, 30, Palette::kDark);
 
     for (int row = 0; row < Board::kRows; ++row)
     {
@@ -150,7 +151,7 @@ void BoardView::Draw() const
         }
     }
 
-    // Marco naranja alrededor de la ficha que A* sugiere mover
+    // Marco índigo alrededor de la ficha que A* sugiere mover
     if (suggestedRow >= 0)
     {
         Rectangle area{
@@ -158,7 +159,7 @@ void BoardView::Draw() const
             static_cast<float>(kOriginY + suggestedRow * kCellSize),
             static_cast<float>(kCellSize),
             static_cast<float>(kCellSize)};
-        DrawRectangleLinesEx(area, 5, ORANGE);
+        DrawRectangleLinesEx(area, 5, Palette::kDark);
     }
 
     // Línea de estado: en el nivel 2 muestra movimientos restantes y tiempo
@@ -168,27 +169,27 @@ void BoardView::Draw() const
         status += " / " + std::to_string(kChallengeMaxMoves) +
                   "   Tiempo: " + std::to_string(static_cast<int>(std::ceil(timeLeft))) + " s";
     }
-    DrawCenteredText(status, 470, 24, DARKGRAY);
+    DrawCenteredText(status, 470, 24, Palette::kDark);
 
     if (board.IsSolved())
     {
-        DrawCenteredText("Resuelto! Puntos: " + std::to_string(GetPointsEarned()), 505, 30, DARKGREEN);
-        DrawCenteredText("ENTER: guardar puntaje   ESC: salir sin guardar", 555, 18, GRAY);
+        DrawCenteredText("Resuelto! Puntos: " + std::to_string(GetPointsEarned()), 505, 30, Palette::kSuccess);
+        DrawCenteredText("ENTER: guardar puntaje   ESC: salir sin guardar", 555, 18, Palette::kMuted);
     }
     else if (lost)
     {
         std::string reason = timeLeft <= 0.0f ? "Se acabó el tiempo" : "Se acabaron los movimientos";
-        DrawCenteredText(reason + ". Partida sin puntaje.", 505, 26, RED);
-        DrawCenteredText("ESC: volver al menú", 555, 18, GRAY);
+        DrawCenteredText(reason + ". Partida sin puntaje.", 505, 26, Palette::kWarning);
+        DrawCenteredText("ESC: volver al menú", 555, 18, Palette::kMuted);
     }
     else
     {
         suggestButton.Draw();
         if (!hint.empty())
         {
-            DrawCenteredText(hint, 542, 18, DARKBLUE);
+            DrawCenteredText(hint, 542, 18, Palette::kDark);
         }
-        DrawCenteredText("Clic en una ficha junto al hueco  |  H: sugerencia  |  ESC: menu", 568, 18, GRAY);
+        DrawCenteredText("Clic en una ficha junto al hueco  |  H: sugerencia  |  ESC: menu", 568, 18, Palette::kMuted);
     }
 }
 
@@ -273,7 +274,7 @@ void BoardView::RequestSuggestion()
     hint = "Sugerencia: haz clic en la ficha resaltada.";
 }
 
-// Quita la marca naranja y el mensaje de sugerencia
+// Quita la marca y el mensaje de sugerencia
 void BoardView::ClearSuggestion()
 {
     suggestedRow = -1;
@@ -281,7 +282,7 @@ void BoardView::ClearSuggestion()
     hint.clear();
 }
 
-// Dibuja una celda individual del tablero
+// Dibuja una celda individual del tablero con los colores de la paleta
 void BoardView::DrawCell(int row, int col) const
 {
     Rectangle area{
@@ -293,22 +294,22 @@ void BoardView::DrawCell(int row, int col) const
     int value = board.GetTile(row, col);
     if (value == Board::kEmpty)
     {
-        // El espacio libre solo se marca con un contorno suave
-        DrawRectangleLinesEx(area, 1, LIGHTGRAY);
+        // El espacio libre solo se marca con un contorno lavanda
+        DrawRectangleLinesEx(area, 1, Palette::kLavender);
         return;
     }
 
-    // Azul si la ficha se puede mover, gris si no
+    // Periwinkle si la ficha se puede mover, orquídea si no
     bool movable = board.IsValidMove(row, col);
-    Color background = movable ? SKYBLUE : LIGHTGRAY;
+    Color background = movable ? Palette::kPeriwinkle : Palette::kOrchid;
     DrawRectangleRec(area, background);
-    DrawRectangleLinesEx(area, 3, DARKGRAY);
+    DrawRectangleLinesEx(area, 3, Palette::kDark);
 
     std::string number = std::to_string(value);
     int width = MeasureText(number.c_str(), kFontSize);
     int textX = static_cast<int>(area.x) + (kCellSize - width) / 2;
     int textY = static_cast<int>(area.y) + (kCellSize - kFontSize) / 2;
-    DrawText(number.c_str(), textX, textY, kFontSize, DARKGRAY);
+    DrawText(number.c_str(), textX, textY, kFontSize, Palette::kDark);
 }
 
 bool BoardView::IsReturnToMenuRequested() const

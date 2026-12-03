@@ -1,5 +1,6 @@
 #include "ViewScores.h"
 #include <string>
+#include "Palette.h" // Colores del ranking
 #include "raylib.h"
 
 namespace
@@ -17,18 +18,18 @@ namespace
 // Dibuja el encabezado y las 10 mejores filas del registro, que ya viene ordenado de mayor a menor
 void ScoresView::Draw(const ScoreRegistry &registry) const
 {
-    ClearBackground(RAYWHITE);
-    DrawCenteredText("TOP 10 PUNTUACIONES", 40, 30, BLACK);
+    ClearBackground(Palette::kLilac);
+    DrawCenteredText("TOP 10 PUNTUACIONES", 40, 30, Palette::kDark);
 
     // Encabezados de columna
-    DrawText("#", 150, 110, 20, DARKGRAY);
-    DrawText("Alias", 200, 110, 20, DARKGRAY);
-    DrawText("Puntos", 450, 110, 20, DARKGRAY);
-    DrawText("Fecha", 600, 110, 20, DARKGRAY);
+    DrawText("#", 150, 110, 20, Palette::kDark);
+    DrawText("Alias", 200, 110, 20, Palette::kDark);
+    DrawText("Puntos", 450, 110, 20, Palette::kDark);
+    DrawText("Fecha", 600, 110, 20, Palette::kDark);
 
     if (registry.First() == nullptr)
     {
-        DrawCenteredText("Aún no hay puntuaciones", 280, 24, GRAY);
+        DrawCenteredText("Aún no hay puntuaciones", 280, 24, Palette::kViolet);
     }
 
     // Recorre la lista y se detiene al llegar a 10 filas
@@ -38,13 +39,13 @@ void ScoresView::Draw(const ScoreRegistry &registry) const
          current != nullptr && position <= kTopCount;
          current = current->next)
     {
-        DrawText(std::to_string(position).c_str(), 150, y, 20, DARKGRAY);
-        DrawText(current->data.alias.c_str(), 200, y, 20, DARKGRAY);
-        DrawText(std::to_string(current->data.points).c_str(), 450, y, 20, DARKGRAY);
-        DrawText(current->data.date.c_str(), 600, y, 20, DARKGRAY);
+        DrawText(std::to_string(position).c_str(), 150, y, 20, Palette::kDark);
+        DrawText(current->data.alias.c_str(), 200, y, 20, Palette::kDark);
+        DrawText(std::to_string(current->data.points).c_str(), 450, y, 20, Palette::kDark);
+        DrawText(current->data.date.c_str(), 600, y, 20, Palette::kDark);
         y += 30;
         ++position;
     }
 
-    DrawCenteredText("ESC: volver al menú", 560, 18, GRAY);
+    DrawCenteredText("ESC: volver al menú", 560, 18, Palette::kMuted);
 }

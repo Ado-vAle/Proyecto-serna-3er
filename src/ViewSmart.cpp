@@ -2,6 +2,7 @@
 #include "ViewSmart.h"
 #include "AlgorithmAstar.h"
 #include "Button.h"
+#include "Palette.h" // Colores del modo inteligente
 #include <utility>
 
 // Prepara la sesión; si el inicio es aleatorio se confirma de una vez
@@ -195,24 +196,24 @@ void SmartView::UpdatePlayback()
 
 void SmartView::Draw() const
 {
-    ClearBackground(RAYWHITE); 
-    DrawCenteredText("MODO INTELIGENTE", 30, 32, DARKBLUE);
+    ClearBackground(Palette::kLilac);
+    DrawCenteredText("MODO INTELIGENTE", 30, 32, Palette::kDark);
     DrawGrid();
 
     if (phase == SmartPhase::Playing)
     {
         int last = static_cast<int>(steps.size()) - 1;
         DrawCenteredText("Paso " + std::to_string(currentStep) + " de " + std::to_string(last),
-                         90, 22, DARKGRAY);
+                         90, 22, Palette::kDark);
         if (currentStep == last)
         {
             DrawCenteredText("Meta alcanzada en " + std::to_string(last) + " movimientos",
-                             435, 20, DARKGREEN);
+                             435, 20, Palette::kSuccess);
         }
         Button(ButtonRect(0, 3), "Anterior").Draw();
         Button(ButtonRect(1, 3), autoPlay ? "Pausa" : "Auto").Draw();
         Button(ButtonRect(2, 3), "Siguiente").Draw();
-        DrawCenteredText("Flechas: paso | ESPACIO: auto | ESC: menu", 520, 18, GRAY);
+        DrawCenteredText("Flechas: paso | ESPACIO: auto | ESC: menu", 520, 18, Palette::kMuted);
     }
     else
     {
@@ -221,15 +222,15 @@ void SmartView::Draw() const
         {
             titulo = "Arma el punto de INICIO";
         }
-        DrawCenteredText(titulo, 80, 22, DARKGRAY);
-        DrawCenteredText("Haz clic en dos casillas para intercambiarlas", 105, 18, GRAY);
-        DrawCenteredText(message, 435, 18, RED);
+        DrawCenteredText(titulo, 80, 22, Palette::kDark);
+        DrawCenteredText("Haz clic en dos casillas para intercambiarlas", 105, 18, Palette::kMuted);
+        DrawCenteredText(message, 435, 18, Palette::kWarning);
         Button(ButtonRect(0, 1), "Confirmar").Draw();
-        DrawCenteredText("ENTER: confirmar | ESC: menu", 520, 18, GRAY);
+        DrawCenteredText("ENTER: confirmar | ESC: menu", 520, 18, Palette::kMuted);
     }
 }
 
-// Dibuja las 9 casillas; la elegida va en amarillo y el vacío sin número
+// Dibuja las 9 casillas; la elegida va en amarillo suave y el vacío casi transparente
 void SmartView::DrawGrid() const
 {
     for (int i = 0; i < kTotalCells; i++)
@@ -237,24 +238,24 @@ void SmartView::DrawGrid() const
         Rectangle celda = CellRect(i);
         Rectangle interior = {celda.x + 3, celda.y + 3, celda.width - 6, celda.height - 6};
 
-        Color fondo = SKYBLUE;
+        Color fondo = Palette::kPeriwinkle;
         if (values[i] == Board::kEmpty)
         {
-            fondo = Fade(LIGHTGRAY, 0.4f);
+            fondo = Fade(Palette::kLavender, 0.4f);
         }
         if (i == selectedCell)
         {
-            fondo = YELLOW;
+            fondo = Palette::kSelected;
         }
         DrawRectangleRec(interior, fondo);
-        DrawRectangleLinesEx(interior, 2, DARKGRAY);
+        DrawRectangleLinesEx(interior, 2, Palette::kDark);
 
         if (values[i] != Board::kEmpty)
         {
             std::string numero = std::to_string(values[i]);
             int x = static_cast<int>(celda.x) + (kCellSize - MeasureText(numero.c_str(), 48)) / 2;
             int y = static_cast<int>(celda.y) + (kCellSize - 48) / 2;
-            DrawText(numero.c_str(), x, y, 48, DARKBLUE);
+            DrawText(numero.c_str(), x, y, 48, Palette::kDark);
         }
     }
 }

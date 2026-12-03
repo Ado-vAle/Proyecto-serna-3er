@@ -1,4 +1,5 @@
 #include "CaptureName.h"
+#include "Palette.h" // Colores de la pantalla de alias
 #include "raylib.h"
 
 namespace
@@ -50,17 +51,18 @@ void AliasInput::Update()
 }
 
 // Renderiza la pantalla de captura de alias
-void AliasInput::Draw() const{
-    ClearBackground(RAYWHITE); // Limpia el fondo con blanco suave de raylib
-    DrawCenteredText("Escribe tu alias", 150, 30, BLACK);
+void AliasInput::Draw() const
+{
+    ClearBackground(Palette::kLilac); // Fondo lila de la paleta
+    DrawCenteredText("Escribe tu alias", 150, 30, Palette::kDark);
 
     // Dibuja el recuadro del campo de texto y muestra lo que el usuario ha escrito
     Rectangle box{200.0f, 260.0f, 400.0f, 50.0f};
-    DrawRectangleLinesEx(box, 2, DARKGRAY);
-    DrawText(text.c_str(), 215, 272, 26, DARKGRAY);
+    DrawRectangleLinesEx(box, 2, Palette::kDark);
+    DrawText(text.c_str(), 215, 272, 26, Palette::kDark);
 
     // Muestra las instrucciones de teclas en la parte inferior
-    DrawCenteredText("ENTER: confirmar   BORRAR: corregir   ESC: cancelar", 360, 18, GRAY);
+    DrawCenteredText("ENTER: confirmar   BORRAR: corregir   ESC: cancelar", 360, 18, Palette::kMuted);
 }
 
 // Indica si el usuario ya confirmó su alias con ENTER
