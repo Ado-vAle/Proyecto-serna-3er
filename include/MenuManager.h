@@ -91,6 +91,9 @@ public:
     // Indica si la meta del modo inteligente es la estándar (false = el usuario la elige)
     bool GoalIsStandard() const;
 
+    // Indica si la partida manual elegida es el nivel 2 (reto con límite de movimientos y tiempo)
+    bool ChallengeLevel() const;
+
 private:
     // Empareja un Button de UI con la función/lambda que se ejecutará al hacer clic
     struct MenuItem
@@ -122,6 +125,7 @@ private:
     ManualOption manualOption;   // Subopción elegida en modo manual
     StartOption startOption;     // Subopción de inicio elegida en modo inteligente
     GoalOption goalOption;       // Subopción de meta elegida en modo inteligente
+    bool challengeLevel;         // true si el jugador eligió el nivel 2 en modo manual
     bool exitRequested;          // Bandera de salida solicitada desde el menú
     Action pendingAction;        // Solicitud pendiente para que main la procese con GetAction()
     std::vector<MenuItem> items; // Colección de botones y callbacks de la pantalla actual

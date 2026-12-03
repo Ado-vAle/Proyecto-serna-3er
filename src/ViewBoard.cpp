@@ -1,15 +1,27 @@
 #include "ViewBoard.h"
+#include <cmath>   // std::ceil para mostrar el tiempo restante
 #include <string>
-#include "AlgorithmAstar.h" // Motor A* usado para sugerir jugadas
+#include <vector>  // std::vector para el camino que devuelve A*
+#include "AlgorithmAstar.h" // Motor A* usado para sugerir jugadas y medir la distancia
 #include "raylib.h"
 
 namespace
 {
-    constexpr int kCellSize = 100;     // Ancho y alto de cada casilla en pixeles
-    constexpr int kOriginX = 250;      // Esquina superior izquierda del tablero (centrado en 800)
+    constexpr int kCellSize = 100;    // Ancho y alto de cada casilla en pixeles
+    constexpr int kOriginX = 250;     // Esquina superior izquierda del tablero
     constexpr int kOriginY = 130;
-    constexpr int kFontSize = 40;      // Tamano de los numeros de las fichas
-    constexpr int kShuffleMoves = 30;  // Movimientos con los que se mezcla la partida
+    constexpr int kFontSize = 40;     // Tamano de los numeros de las fichas
+
+    // Movimientos de mezcla por nivel: a más movimientos, más lejos queda el tablero de la meta
+    constexpr int kEasyShuffleMoves = 10;      // Nivel 1: el tablero empieza cerca de la meta
+    constexpr int kChallengeShuffleMoves = 30; // Nivel 2: profundidad máxima de la mezcla
+
+    // Rango de dificultad del nivel 2: distancia óptima (en movimientos) desde el tablero a la meta
+    constexpr int kChallengeMinDistance = 20; // Ni tan cerca que sea trivial
+    constexpr int kChallengeMaxDistance = 30; // La mezcla de 30 pasos nunca supera este valor
+
+    // Tope de intentos para no repetir mezclas indefinidamente si el rango es muy estrecho
+    constexpr int kMaxShuffleAttempts = 100;
 
     // Dibuja texto centrado horizontalmente en la pantalla de 800 pixeles
     void DrawCenteredText(const std::string &text, int y, int fontSize, Color color)
@@ -17,29 +29,63 @@ namespace
         int width = MeasureText(text.c_str(), fontSize);
         DrawText(text.c_str(), (800 - width) / 2, y, fontSize, color);
     }
+
+    // Mezcla el tablero y repite hasta que A* confirme que la distancia óptima está en el rango.
+    // Cada mezcla parte de la meta, así que el resultado siempre es resoluble.
+    void ShuffleChallengeBoard(Board &board)
+    {
+        for (int attempt = 0; attempt < kMaxShuffleAttempts; ++attempt)
+        {
+            board.ShuffleRandom(kChallengeShuffleMoves);
+
+            // La meta por defecto de Board es la estándar; A* devuelve el camino óptimo
+            std::vector<Board> camino = AStarSolver::Solve(board, Board());
+            int distance = static_cast<int>(camino.size()) - 1; // Pasos mínimos reales
+
+            if (distance >= kChallengeMinDistance && distance <= kChallengeMaxDistance)
+            {
+                return; // Mezcla aceptada
+            }
+        }
+        // Si no se halló en el tope, queda la última mezcla: sigue siendo resoluble
+    }
 }
 
-// Inicializa la vista con el botón Sugerir debajo del contador de movimientos
+// Inicializa la vista; el orden de la lista coincide con el orden de declaración en el encabezado
 BoardView::BoardView(Board &gameBoard)
     : board(gameBoard),
       moves(0),
+      challenge(false),
+      lost(false),
+      timeLeft(kChallengeSeconds),
       returnToMenu(false),
       finishConfirmed(false),
       suggestButton(Rectangle{300.0f, 500.0f, 200.0f, 36.0f}, "Sugerir"),
       suggestedRow(-1),
       suggestedCol(-1) {}
 
-// Mezcla el tablero y reinicia contadores, banderas y sugerencia
-void BoardView::StartGame()
+// Mezcla el tablero según el nivel y reinicia contadores, tiempo y banderas
+void BoardView::StartGame(bool challengeMode)
 {
-    board.ShuffleRandom(kShuffleMoves);
+    if (challengeMode)
+    {
+        ShuffleChallengeBoard(board); // Nivel 2: distancia controlada con A*
+    }
+    else
+    {
+        board.ShuffleRandom(kEasyShuffleMoves); // Nivel 1: mezcla libre
+    }
+
     moves = 0;
+    challenge = challengeMode;
+    lost = false;
+    timeLeft = kChallengeSeconds;
     returnToMenu = false;
     finishConfirmed = false;
     ClearSuggestion();
 }
 
-// Revisa ESC, el botón Sugerir o la tecla H, el resultado y los clics del frame actual
+// Revisa ESC, la victoria, el tiempo del nivel 2, la sugerencia y los clics del frame actual
 void BoardView::Update()
 {
     if (IsKeyPressed(KEY_ESCAPE))
@@ -50,12 +96,31 @@ void BoardView::Update()
 
     if (board.IsSolved())
     {
-        // Con el tablero resuelto los clics no mueven piezas; ENTER confirma el puntaje
+        // Con el tablero resuelto el tiempo se detiene y ENTER confirma el puntaje
         if (IsKeyPressed(KEY_ENTER))
         {
             finishConfirmed = true;
         }
         return;
+    }
+
+    // Si la partida ya se perdió, solo sirve ESC
+    if (lost)
+    {
+        return;
+    }
+
+    // En el nivel 2 el tiempo corre mientras la partida sigue viva
+    if (challenge)
+    {
+        timeLeft -= GetFrameTime();
+        if (timeLeft <= 0.0f)
+        {
+            timeLeft = 0.0f;
+            lost = true;
+            ClearSuggestion();
+            return;
+        }
     }
 
     // Pedir sugerencia no mueve ninguna ficha, por eso se atiende antes que los clics
@@ -71,11 +136,11 @@ void BoardView::Update()
     }
 }
 
-// Dibuja el tablero, la sugerencia activa y los controles inferiores
+// Dibuja el tablero, el marcador de movimientos y tiempo, y el estado de la partida
 void BoardView::Draw() const
 {
     ClearBackground(RAYWHITE);
-    DrawCenteredText("PARTIDA MANUAL", 40, 30, BLACK);
+    DrawCenteredText(challenge ? "NIVEL 2: RETO" : "NIVEL 1: PARTIDA LIBRE", 40, 30, BLACK);
 
     for (int row = 0; row < Board::kRows; ++row)
     {
@@ -96,12 +161,25 @@ void BoardView::Draw() const
         DrawRectangleLinesEx(area, 5, ORANGE);
     }
 
-    DrawCenteredText("Movimientos: " + std::to_string(moves), 470, 24, DARKGRAY);
+    // Línea de estado: en el nivel 2 muestra movimientos restantes y tiempo
+    std::string status = "Movimientos: " + std::to_string(moves);
+    if (challenge)
+    {
+        status += " / " + std::to_string(kChallengeMaxMoves) +
+                  "   Tiempo: " + std::to_string(static_cast<int>(std::ceil(timeLeft))) + " s";
+    }
+    DrawCenteredText(status, 470, 24, DARKGRAY);
 
     if (board.IsSolved())
     {
         DrawCenteredText("Resuelto! Puntos: " + std::to_string(GetPointsEarned()), 505, 30, DARKGREEN);
         DrawCenteredText("ENTER: guardar puntaje   ESC: salir sin guardar", 555, 18, GRAY);
+    }
+    else if (lost)
+    {
+        std::string reason = timeLeft <= 0.0f ? "Se acabó el tiempo" : "Se acabaron los movimientos";
+        DrawCenteredText(reason + ". Partida sin puntaje.", 505, 26, RED);
+        DrawCenteredText("ESC: volver al menú", 555, 18, GRAY);
     }
     else
     {
@@ -130,10 +208,10 @@ int BoardView::CalculatePoints(int moves)
     return points < 100 ? 100 : points;
 }
 
-// Convierte el clic en una casilla y, si el movimiento es válido, lo aplica y borra la sugerencia
+// Convierte el clic en una casilla y, si el movimiento es válido, lo aplica.
+// En el nivel 2, si se llega al límite sin resolver, la partida se pierde.
 void BoardView::ProcessClick()
 {
-    // Calcula la posición relativa al tablero; si cae fuera, no hay nada que hacer
     Vector2 mouse = GetMousePosition();
     int x = static_cast<int>(mouse.x) - kOriginX;
     int y = static_cast<int>(mouse.y) - kOriginY;
@@ -149,11 +227,17 @@ void BoardView::ProcessClick()
         return;
     }
 
-    // Solo cuenta el movimiento si Tablero lo aceptó; la sugerencia ya no aplica después
+    // Solo cuenta el movimiento si Tablero lo aceptó
     if (board.MoveTile(row, col))
     {
         ++moves;
         ClearSuggestion();
+
+        // Llegar al límite sin resolver pierde el nivel 2
+        if (!board.IsSolved() && challenge && moves >= kChallengeMaxMoves)
+        {
+            lost = true;
+        }
     }
 }
 
@@ -227,7 +311,6 @@ void BoardView::DrawCell(int row, int col) const
     DrawText(number.c_str(), textX, textY, kFontSize, DARKGRAY);
 }
 
-// Indica si el usuario pidió volver al menú con ESC
 bool BoardView::IsReturnToMenuRequested() const
 {
     return returnToMenu;

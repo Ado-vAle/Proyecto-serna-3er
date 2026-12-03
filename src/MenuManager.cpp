@@ -15,6 +15,7 @@ MenuManager::MenuManager()
       manualOption(ManualOption::None),
       startOption(StartOption::None),
       goalOption(GoalOption::None),
+      challengeLevel(false),
       exitRequested(false),
       pendingAction(Action::None)
 {
@@ -108,9 +109,13 @@ void MenuManager::BuildButtons()
         break;
 
     case Screen::Manual:
-        AddButton("Nueva partida aleatoria", [this]()
+        AddButton("Nivel 1: partida libre", [this]()
                   {
-            manualOption = ManualOption::NewRandom;
+            challengeLevel = false;
+            pendingAction = Action::NewGame; });
+        AddButton("Nivel 2: reto de movimientos y tiempo", [this]()
+                  {
+            challengeLevel = true;
             pendingAction = Action::NewGame; });
         AddButton("Volver", [this]()
                   { BackToMain(); });
@@ -227,4 +232,9 @@ bool MenuManager::StartIsRandom() const
 bool MenuManager::GoalIsStandard() const
 {
     return goalOption == GoalOption::Standard;
+}
+
+bool MenuManager::ChallengeLevel() const
+{
+    return challengeLevel;
 }

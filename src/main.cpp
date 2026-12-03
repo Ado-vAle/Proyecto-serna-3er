@@ -57,7 +57,7 @@ int main()
             }
             else if (action == Action::ViewScores)
             {
-                registry.Sort();
+                registry.Sort(); // Ordena de mayor a menor para que el Top 10 sea correcto
                 state = State::Scores;
             }
             else if (action == Action::StartSmart)
@@ -76,7 +76,8 @@ int main()
             }
             else if (aliasInput.IsConfirmed())
             {
-                manualView.StartGame();
+                // Nivel 1 o 2 según lo que eligió el jugador en el menú
+                manualView.StartGame(menu.ChallengeLevel());
                 state = State::Game;
             }
         }
