@@ -144,7 +144,7 @@ void MenuManager::BuildButtons()
                   {
             goalOption = GoalOption::UserChoice;
             GoTo(Screen::Summary); });
-        AddButton("Meta estándar (1 2 3 / 4 5 6 / 7 8 _)", [this]()
+        AddButton("Meta estándar ", [this]()
                   {
             goalOption = GoalOption::Standard;
             GoTo(Screen::Summary); });
